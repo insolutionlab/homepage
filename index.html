@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인솔루션랩 insolution lab. · HRD · 경영 컨설팅 전문 기관</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="insolution lab.">
+  <meta property="og:title" content="인솔루션랩 insolution lab. · HRD · 경영 컨설팅 전문 기관">
+  <meta property="og:description" content="인솔루션랩(INSOLUTION LAB.)은 기업과 공공기관의 조직 · 경영 컨설팅, 진단과 코칭, 기업 교육, 과정 개발 및 출판을 수행하는 HRD · 경영 컨설팅 전문 기관입니다.">
+  <meta name="description" content="인솔루션랩(INSOLUTION LAB.)은 기업과 공공기관의 조직 · 경영 컨설팅, 진단과 코칭, 기업 교육, 과정 개발 및 출판을 수행하는 HRD · 경영 컨설팅 전문 기관입니다.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <script>document.documentElement.classList.add('js');</script>
+  
+  <style>
+    :root{
+      --navy:#12305A;
+      --navy-2:#1E4D8F;
+      --navy-ink:#0B1F3A;
+      --navy-night:#071528;
+      --navy-soft:#9DB8E0;
+      --tint:#E8EEF7;
+      --tint-2:#F3F6FA;
+      --line:#A3B4C1;
+      --ink:#24282B;
+      --gray:#5B6470;
+      --white:#fff;
+      --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+      --pill:999px;
+      --r-card:20px;
+      --r-band:32px;
+      --ease:cubic-bezier(.22,.61,.36,1);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;font-feature-settings:"ss06";overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    ul{list-style:none}
+    button,input{font:inherit;color:inherit}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--navy);color:#fff;padding:10px 20px;border-radius:var(--pill);transition:top .2s}
+    .skip:focus{top:16px}
+    :focus-visible{outline:2px solid var(--navy-2);outline-offset:3px}
+
+    .wrap{width:min(calc(100% - 2 * clamp(20px,4vw,40px)),1360px);margin-inline:auto}
+    .sec{padding:112px 0}
+    .tagline{display:block;font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--navy);margin-bottom:8px}
+    .tagline--light{color:var(--navy-soft)}
+    .h2{font-size:clamp(26px,2.6vw,38px);font-weight:700;line-height:1.25;letter-spacing:-.02em}
+    .lead{font-size:17px;line-height:1.7;color:var(--gray)}
+    .sec__head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap}
+    .sec__head p{max-width:640px;margin-top:12px;font-size:15.5px;line-height:1.7;color:var(--gray)}
+    .dark .sec__head p{color:rgba(255,255,255,.72)}
+
+    .btn{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:6px 7px 6px 22px;border-radius:var(--pill);border:1px solid var(--navy);background:var(--navy);color:#fff;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s}
+    .btn .ico{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--navy);transition:transform .25s var(--ease),background-color .2s,color .2s}
+    .btn:hover{background:var(--navy-ink);border-color:var(--navy-ink)}
+    .btn:hover .ico{transform:translateX(3px)}
+    .btn--ghost{background:transparent;border-color:var(--line);color:var(--ink);padding:6px 24px}
+    .btn--ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+    .btn--ghost-light{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;padding:6px 24px}
+    .btn--ghost-light:hover{background:#fff;border-color:#fff;color:var(--navy)}
+    .btn--white{background:#fff;border-color:#fff;color:var(--navy)}
+    .btn--white .ico{background:var(--navy);color:#fff}
+    .btn--white:hover{background:var(--tint);border-color:var(--tint)}
+    .btn--small{min-height:38px;font-size:14px;padding:4px 18px}
+    .btn-row{display:flex;flex-wrap:wrap;gap:14px}
+
+    .tag{display:inline-flex;align-items:center;min-height:24px;padding:2px 12px;border-radius:var(--pill);font-size:13px;font-weight:600;background:var(--tint);color:var(--navy)}
+    .tag--glass{background:rgba(255,255,255,.18);color:#fff}
+    .tag--solid{background:var(--navy);color:#fff}
+
+    .js .rv{opacity:0;transition:opacity .5s ease}
+    .js .rv.in{opacity:1}
+
+    .nav{position:fixed;inset:0 0 auto;height:72px;z-index:50;color:#fff;transition:transform .3s,background-color .3s,color .3s,box-shadow .3s}
+    .nav.is-solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 rgba(36,40,43,.08)}
+    .nav.is-hidden{transform:translateY(-72px)}
+    .nav__in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{font-size:22px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+    .logo b{font-weight:800;color:var(--navy-soft)}
+    .nav.is-solid .logo b{color:var(--navy)}
+    .menu{display:flex;align-items:center;gap:8px}
+    .menu__item{position:relative}
+    .menu__link{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:var(--pill);font-size:16px;font-weight:500;background:none;border:0;cursor:pointer;transition:background-color .2s}
+    .menu__link:hover,.menu__item:focus-within>.menu__link{background:rgba(255,255,255,.14)}
+    .nav.is-solid .menu__link:hover,.nav.is-solid .menu__item:focus-within>.menu__link{background:var(--tint)}
+    .menu__link svg{transition:transform .2s}
+    .menu__item:hover .menu__link svg,.menu__item:focus-within .menu__link svg{transform:rotate(180deg)}
+    .drop{position:absolute;top:calc(100% + 10px);left:0;min-width:240px;padding:12px;border-radius:var(--r-card);background:#fff;color:var(--ink);box-shadow:0 18px 50px rgba(11,31,58,.16);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}
+    .drop::before{content:"";position:absolute;inset:-12px 0 auto;height:12px}
+    .menu__item:hover .drop,.menu__item:focus-within .drop{opacity:1;visibility:visible;transform:none}
+    .drop--wide{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;min-width:460px}
+    .drop__title{padding:8px 14px 4px;font-size:13px;font-weight:700;color:var(--gray);letter-spacing:.04em}
+    .drop a{display:block;padding:9px 14px;border-radius:var(--pill);font-size:15px;transition:background-color .2s,color .2s}
+    .drop a:hover{background:var(--tint);color:var(--navy)}
+    .nav__cta{display:flex;align-items:center;gap:12px}
+    .nav .btn{min-height:44px;font-size:15px;padding:4px 5px 4px 18px}
+    .nav .btn .ico{width:34px;height:34px}
+    .nav:not(.is-solid) .btn{background:#fff;border-color:#fff;color:var(--navy)}
+    .nav:not(.is-solid) .btn .ico{background:var(--navy);color:#fff}
+    .burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:none;cursor:pointer;place-items:center}
+    .burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .25s,background-color .25s}
+    .burger span::before,.burger span::after{content:"";position:absolute;left:0}
+    .burger span::before{top:-6px}.burger span::after{top:6px}
+    .nav.is-open .burger span{background:transparent}
+    .nav.is-open .burger span::before{transform:translateY(6px) rotate(45deg)}
+    .nav.is-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+
+    .shapes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+    .sh{transform-box:fill-box;transform-origin:center}
+    .sh--drift{animation:shDrift 28s ease-in-out infinite alternate}
+    .sh--drift2{animation:shDrift2 32s ease-in-out infinite alternate}
+    .sh--spin{animation:shSpin 28s linear infinite}
+    .sh--spin-r{animation:shSpin 32s linear infinite reverse}
+    .sh--breathe{animation:shBreathe 10s ease-in-out infinite}
+    .sh--rise{animation:shRise 12s linear infinite}
+    .sh--dash{stroke-dasharray:6 14;animation:shDash 24s linear infinite,shSpin 32s linear infinite}
+    .sh--tilt{animation:shTilt 24s ease-in-out infinite alternate}
+    @keyframes shDrift{to{transform:translate(240px,-150px)}}
+    @keyframes shDrift2{to{transform:translate(-260px,180px)}}
+    @keyframes shSpin{to{transform:rotate(360deg)}}
+    @keyframes shBreathe{50%{transform:scale(1.38)}}
+    @keyframes shRise{from{transform:translateY(320px)}to{transform:translateY(-560px)}}
+    @keyframes shDash{to{stroke-dashoffset:-400}}
+    @keyframes shTilt{from{transform:rotate(-24deg) translateX(-40px)}to{transform:rotate(40deg) translateX(60px)}}
+
+    .hero{position:relative;min-height:680px;color:#fff;background:var(--navy-night);overflow:hidden;isolation:isolate}
+    .hero__media{position:absolute;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(120% 90% at 85% 10%,#1B3F73 0%,transparent 55%),linear-gradient(160deg,#0B1F3A 0%,#071528 60%,#0A1C36 100%)}
+    .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;will-change:transform}
+    .blob--a{width:640px;height:640px;top:-200px;right:-120px;background:#1E4D8F;animation:driftA 24s ease-in-out infinite alternate}
+    .blob--b{width:520px;height:520px;bottom:-260px;left:6%;background:#12305A;opacity:.8;animation:driftB 28s ease-in-out infinite alternate}
+    .blob--c{width:360px;height:360px;top:32%;right:30%;background:#3D6FB6;opacity:.3;animation:driftC 20s ease-in-out infinite alternate}
+    @keyframes driftA{to{transform:translate3d(-340px,220px,0) scale(1.25)}}
+    @keyframes driftB{to{transform:translate3d(380px,-220px,0) scale(1.3)}}
+    @keyframes driftC{to{transform:translate3d(-300px,-170px,0) scale(.75)}}
+    .hero__shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(11,31,58,.88) 0%,rgba(16,36,66,.80) 50%,rgba(71,85,105,.74) 100%)}
+    /* 12-05 22:2x 소민님 「여기에 배경으로 영상 넣으라고 했잖아. 그라데이션 남색 회색 깔고」 · 쪽 머리 사진 4장 23.5초 반복 영상 위에 남색→회색 덮개 */
+    .hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s cubic-bezier(.4,0,.2,1)}.hero__video.is-live{opacity:1} /* 12-06 14:3x 소민님 「배경 영상이 주춤주춤 · 세련미 있게」 · 영상 두 겹 · 다음 안을 뒤에서 미리 틀어 두고 재생이 시작되면 1.6초 동안 스며들며 바뀜(빈 화면 · 되감김 없음) */
+    /* 12-06 00:4x 소민님 「대문 영상 바꾸라니까 내가 선택 가능하게 하라고」 · 첫 화면 영상 고르기 단추 · 덮개 진하기는 안마다 미리보기 값 */
+    /* 12-06 01:1x 1안 느리게(4배) · 2안 협업 회의(Mixkit 46680) · 3안 흐르는 물결(Mixkit 101015) */
+    .hero[data-v="1"] .hero__shade{background:linear-gradient(160deg,rgba(11,31,58,.70) 0%,rgba(16,36,66,.62) 50%,rgba(71,85,105,.58) 100%)}
+    .hero[data-v="2"] .hero__shade{background:linear-gradient(160deg,rgba(11,31,58,.82) 0%,rgba(16,36,66,.76) 50%,rgba(71,85,105,.70) 100%)}
+    .hero[data-v="3"] .hero__shade{background:linear-gradient(160deg,rgba(11,31,58,.74) 0%,rgba(16,36,66,.66) 50%,rgba(71,85,105,.62) 100%)}
+    /* 12-06 15:3x 소민님 「대문 영상 우측 하단의 버튼 모두 삭제 · 1,2,3안 순차 · 스샷3 이미지 하단 회전 확인 표시처럼」 · 단추 줄 대신 수행 실적 카드 점(thumb__dots) 꼴 · 지금 영상은 긴 막대 */
+    .vdots{position:absolute;left:32px;bottom:28px;z-index:6;display:flex;gap:6px;pointer-events:none}.vdots i{font-style:normal;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.45);transition:background-color .4s,width .4s}.vdots i.is-on{background:#fff;width:20px;border-radius:4px}.hero.is-gray .vdots i{background:rgba(18,48,90,.25)}.hero.is-gray .vdots i.is-on{background:var(--navy)}@media (max-width:640px){.vdots{left:16px;bottom:16px}}
+    .vpick{position:absolute;right:24px;bottom:24px;z-index:6;display:flex;align-items:center;gap:6px;padding:6px 8px 6px 14px;border-radius:999px;background:rgba(7,21,40,.55);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:13px;color:#fff}
+    .vpick__label{font-weight:600;opacity:.85;margin-right:2px}
+    .vpick button{min-height:32px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+    .vpick button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff}
+    .vpick button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+    .hero.is-gray .vpick{background:rgba(255,255,255,.7);color:var(--navy);border-color:rgba(18,48,90,.25)}
+    .hero.is-gray .vpick button{color:var(--navy);border-color:rgba(18,48,90,.4)}
+    .hero.is-gray .vpick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+    @media (max-width:640px){.vpick{left:50%;right:auto;top:84px;bottom:auto;transform:translateX(-50%);font-size:12px}.vpick button{padding:4px 10px}}
+    .hero__shade,.hero__gray{transition:opacity 4.2s ease}
+    .hero.is-gray .hero__shade{opacity:0}
+    .hero__in{padding:160px 0 48px}
+    .hero__text{max-width:960px;margin-inline:auto;text-align:center}
+    .hero .tagline{color:var(--navy-soft);font-size:14px;letter-spacing:.04em}
+    .hero h1,.hero .hero-h1{font-size:clamp(19.5px,2.94vw,42px);font-weight:700;line-height:1.22;letter-spacing:-.025em}
+    .split__b{letter-spacing:0;color:var(--navy-soft)} 
+    .split__t{display:inline;font-style:normal;transition:opacity .26s ease,color .5s ease}
+    .split.is-swap .split__t{opacity:0}
+    .hero__lead{margin:14px auto 0;max-width:900px;text-align:center;font-size:clamp(15.5px,1.25vw,18px);line-height:1.7;color:rgba(255,255,255,.84);word-break:keep-all;overflow-wrap:normal;text-wrap:balance} 
+    .hero__lead-keep{display:inline-block} 
+    .hero .btn-row{margin-top:30px;justify-content:center}
+    .hero__topics{margin-top:60px}
+    .hero__topics-label{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.7);margin-bottom:12px}
+
+    .split{position:relative;--pad:clamp(56px,6.4vw,96px);--gap:clamp(40px,5.8vw,86px);--dur:5.5s;--curve:cubic-bezier(.45,0,.2,1);padding:var(--pad) 0;text-align:center}
+    .split__a,.split__b{display:block;transition:transform var(--dur) var(--curve),filter var(--dur) var(--curve),opacity var(--dur) var(--curve);will-change:transform,filter}
+    .split.is-open .split__a{transform:translateY(calc(-1 * var(--gap)));filter:blur(14px);opacity:0}
+    .split.is-open .split__b{transform:translateY(var(--gap));filter:blur(14px);opacity:0}
+    
+    .split__logo{position:absolute;left:0;right:0;top:50%;display:block;width:100%;height:auto;margin-inline:auto;overflow:visible;pointer-events:none;visibility:hidden;opacity:0;filter:blur(16px);transform:translateY(-50%) scale(.2);transition:opacity var(--dur) var(--curve),filter var(--dur) var(--curve),transform var(--dur) var(--curve),visibility 0s linear var(--dur)}
+    .split.is-leave .split__logo{visibility:visible;opacity:0;filter:blur(0);transform:translateY(-50%) scale(1);transition:opacity 1.6s cubic-bezier(.4,0,.2,1),visibility 0s linear 1.6s} /* 12-06 14:4x 「CI가 사라지는 효과는 없애」 · 작아짐 · 흐려짐 없이 그 자리에서 옅어짐 */
+    .split.is-open.is-reveal .split__a{transform:translateY(calc(-1 * var(--gap)));filter:blur(0);opacity:1;transition:transform var(--dur) var(--curve),filter 2.4s ease,opacity 2.4s ease}.split.is-open.is-reveal .split__b{transform:translateY(var(--gap));filter:blur(0);opacity:1;transition:transform var(--dur) var(--curve),filter 2.4s ease,opacity 2.4s ease} .split.is-hush .split__a,.split.is-hush .split__b{opacity:0;transition:opacity .8s ease}.split.is-leave .split__a,.split.is-leave .split__b{opacity:0!important} /* 로고가 뜨기 전 · 사라지는 동안 글자는 0 */.split.is-open .split__a,.split.is-open .split__b{transition:transform var(--dur) var(--curve),filter 1.2s ease,opacity 1.2s ease} /* 12-06 15:3x 열 때 글자는 1.2초 만에 감춤 */ @media (max-width:640px){.split.is-open.is-reveal .split__a{transform:translateY(calc(-1 * var(--gap) - var(--rv,16px)))}.split.is-open.is-reveal .split__b{transform:translateY(calc(var(--gap) + var(--rv,16px)))}}
+    .split__logo text{font-family:var(--sans);font-size:96px;font-weight:800;letter-spacing:-2px;fill:none;stroke:#fff;stroke-width:1;stroke-dasharray:.75 2.5;stroke-linecap:round;stroke-linejoin:round}
+    .split__logo text tspan{stroke:var(--navy-soft)}
+    .split.is-open .split__logo{visibility:visible;opacity:1;filter:blur(0);transform:translateY(-50%) scale(1);transition:opacity var(--dur) var(--curve),filter var(--dur) var(--curve),transform var(--dur) var(--curve),visibility 0s}
+
+    .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+    .marquee__track{display:flex;width:max-content;animation:marquee 35s linear infinite}
+    .marquee--slow .marquee__track{animation-duration:70s}
+    .marquee:hover .marquee__track,.marquee:focus-within .marquee__track,.marquee:active .marquee__track,.is-paused .marquee__track{animation-play-state:paused}
+    .marquee__list{display:flex;gap:12px;padding-right:12px}
+    @keyframes marquee{to{transform:translate3d(-50%,0,0)}}
+    .chip{display:inline-flex;align-items:center;min-height:42px;padding:8px 20px;border-radius:var(--pill);border:1px solid rgba(255,255,255,.32);font-size:14.5px;font-weight:500;white-space:nowrap;color:#fff;background:rgba(255,255,255,.04);transition:background-color .2s,border-color .2s}
+    .chip:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.6)}
+
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:56px 72px;align-items:center}
+    .visual{position:relative;border-radius:var(--r-card);overflow:hidden;isolation:isolate}
+    .visual--about{aspect-ratio:5/4;background:radial-gradient(90% 80% at 80% 15%,#2A5A9C 0%,transparent 60%),linear-gradient(150deg,#12305A 0%,#0B1F3A 100%)}
+    .visual--about::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(200deg,rgba(11,31,58,.18) 0%,rgba(11,31,58,.66) 100%)}
+    .visual--about .bigpill,.visual--about .visual__mark{z-index:2}
+    .visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .bigpill{position:absolute;display:inline-flex;align-items:center;justify-content:center;height:clamp(52px,5.4vw,74px);padding:0 clamp(22px,2.6vw,38px);border-radius:var(--pill);font-size:clamp(22px,2.6vw,36px);font-weight:800;letter-spacing:-.02em;animation:float 7s ease-in-out infinite}
+    .bigpill--1{top:14%;left:9%;background:#fff;color:var(--navy);animation-name:pillA}
+    .bigpill--2{top:41%;left:24%;border:2px solid rgba(255,255,255,.75);color:#fff;animation-name:pillB;animation-duration:9s}
+    .bigpill--3{top:68%;left:13%;background:var(--navy-soft);color:var(--navy-ink);animation-name:pillC;animation-duration:8s}
+    @keyframes pillA{50%{transform:translate(42px,-34px) rotate(-5deg)}}
+    @keyframes pillB{50%{transform:translate(-36px,30px) rotate(4deg)}}
+    @keyframes pillC{50%{transform:translate(48px,-26px) rotate(3deg)}}
+    .visual__mark{position:absolute;right:28px;bottom:22px;color:rgba(255,255,255,.55);font-size:14px;font-weight:700;letter-spacing:-.01em}
+    @keyframes float{50%{transform:translateY(-10px)}}
+    .hl{color:var(--navy-2)}
+    .mv{margin-top:24px;display:grid;gap:12px}
+    .mv__row{display:flex;gap:12px;align-items:flex-start}
+    .mv__row .tag{flex:none;margin-top:2px}
+    .mv__row p{font-size:15.5px;line-height:1.6}
+    .about__body{margin-top:20px;font-size:15.5px;line-height:1.75;color:var(--gray)}
+    .about .btn-row{margin-top:30px}
+
+    .dark{background:var(--navy-ink);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+    .dark .shapes{z-index:-1}
+    .tiles{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .tiles--4{grid-template-columns:repeat(4,1fr);gap:20px}
+    .tile{display:flex;flex-direction:column;border-radius:var(--r-card);overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:transform .35s var(--ease),background-color .3s,border-color .3s}
+    .tile:hover{transform:translateY(-4px);background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.25)}
+    .tile__vis{position:relative;aspect-ratio:16/10;overflow:hidden}
+    .tile__vis svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .3s ease,filter .3s ease}
+    .tile:hover .tile__vis svg{transform:scale(1.04);filter:brightness(1.08)}
+    .tile__body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+    .tile__name{font-size:22px;font-weight:700;line-height:1.3;letter-spacing:-.015em}
+    .tiles--4 .tile__name{font-size:18px}
+    .tile__desc{font-size:15px;line-height:1.65;color:rgba(255,255,255,.7);flex:1}
+    .tile__more{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--navy-soft)}
+    .tile__more .ico{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);transition:transform .3s var(--ease),background-color .3s,color .3s}
+    .tile:hover .tile__more .ico{background:#fff;color:var(--navy);transform:translateX(3px)}
+    .tiles + .sec__head{margin-top:96px}
+
+    .art{display:block;width:100%;height:100%}
+    .p1{--bg:#0B1F3A;--c1:#1E4D8F;--c2:#9DB8E0;--c3:#E8EEF7}
+    .p2{--bg:#9DB8E0;--c1:#12305A;--c2:#E8EEF7;--c3:#1E4D8F}
+    .p3{--bg:#E8EEF7;--c1:#12305A;--c2:#9DB8E0;--c3:#1E4D8F}
+    .p4{--bg:#12305A;--c1:#9DB8E0;--c2:#1E4D8F;--c3:#E8EEF7}
+    .p5{--bg:#071528;--c1:#12305A;--c2:#1E4D8F;--c3:#9DB8E0}
+    .p6{--bg:#1E4D8F;--c1:#E8EEF7;--c2:#9DB8E0;--c3:#0B1F3A}
+
+    .quotes{max-width:920px;margin-inline:auto;text-align:center}
+    .qslider{position:relative;margin-top:24px;display:grid}
+    .qslide{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s}
+    .qslide.is-on{opacity:1;visibility:visible}
+    .qslide blockquote{font-size:clamp(19px,2vw,27px);font-weight:600;line-height:1.5;letter-spacing:-.015em;color:var(--ink)}
+    .qslide p{margin-top:16px;font-size:15.5px;line-height:1.7;color:var(--gray)}
+    .qslide .tag{margin-top:20px}
+    .qctl{margin-top:32px;display:flex;align-items:center;justify-content:center;gap:16px}
+    .qbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+    .qbtn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+    .qdots{display:flex;gap:8px}
+    .qdot{width:10px;height:10px;border-radius:var(--pill);border:0;background:#CFD7E0;cursor:pointer;transition:width .3s var(--ease),background-color .2s}
+    .qdot.is-on{width:32px;background:var(--navy)}
+
+    .band{position:relative;border-radius:var(--r-card);background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+    .band::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 140% at 100% 0%,rgba(157,184,224,.35) 0%,transparent 60%),radial-gradient(50% 120% at 0% 100%,rgba(11,31,58,.8) 0%,transparent 70%)}
+    .band .shapes{z-index:-1;opacity:.6}
+    .band__in{display:grid;grid-template-columns:1fr 1fr;gap:28px 96px;align-items:center;padding:40px 56px}
+    .band h2{font-size:clamp(20px,2vw,26px);font-weight:700;line-height:1.35;letter-spacing:-.015em}
+    .band p{font-size:15px;line-height:1.7;color:rgba(255,255,255,.82);margin-bottom:18px}
+    .sec--band{padding:0 0 112px}
+
+    .scard .hashes{display:flex;flex-wrap:wrap;gap:8px 8px;margin:-10px 0 24px}
+    .scard .hashes span{font-size:13px;font-weight:600;color:var(--navy-soft);padding:2px 11px;border:1px solid rgba(255,255,255,.26);border-radius:999px;white-space:nowrap}
+    
+    .stack{display:flex;flex-direction:column;gap:88px;margin-top:40px}
+    .scard{position:sticky;top:104px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:480px;padding:40px 40px 40px 48px;border-radius:var(--r-card);background:var(--navy-ink);color:#fff;box-shadow:0 -10px 40px rgba(7,21,40,.18)}
+    .scard:nth-child(2){top:120px;background:var(--navy)}
+    .scard:nth-child(3){top:136px;background:#0E2748}
+    .scard:nth-child(4){top:152px;background:var(--navy-ink)}
+    .scard:nth-child(5){top:168px;background:var(--navy)}
+    .scard:nth-child(6){top:184px;background:#0E2748}
+    .scard:nth-child(7){top:200px;background:var(--navy-ink)}
+    .scard h3{margin:18px 0 14px;font-size:clamp(22px,2.2vw,30px);font-weight:700;line-height:1.3;letter-spacing:-.02em}
+    .scard p{font-size:15.5px;line-height:1.7;color:rgba(255,255,255,.78);margin-bottom:28px}
+    .scard .btn--white:hover{background:var(--tint)}
+    .scard__vis{position:relative;height:100%;min-height:380px;border-radius:var(--r-card);overflow:hidden;background:radial-gradient(80% 70% at 70% 20%,rgba(157,184,224,.32) 0%,transparent 65%),linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1)}
+    .kw{position:absolute;display:inline-flex;align-items:center;height:48px;padding:0 22px;border-radius:var(--pill);font-size:16.5px;font-weight:700;white-space:nowrap;animation:float 8s ease-in-out infinite}
+    .kw--w{background:#fff;color:var(--navy)}
+    .kw--o{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+    .kw--s{background:var(--navy-soft);color:var(--navy-ink)}
+    .kw--g{background:rgba(255,255,255,.14);color:#fff}
+    .kw--lg{height:62px;padding:0 30px;font-size:22px}
+
+    .fw{border-radius:var(--r-band);border:1px solid #D6DFEA;background:linear-gradient(180deg,#fff 0%,var(--tint-2) 100%);padding:52px 48px}
+    .fw__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+    .fw__lead{margin-top:14px;font-size:15.5px;line-height:1.75;color:var(--gray)}
+    .fw__list{margin-top:28px;display:grid;gap:20px}
+    .fw__item{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+    .fw__char{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:22px;font-weight:700}
+    .fw__name{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:17.5px;font-weight:700}
+    .fw__item p{margin-top:6px;font-size:14.5px;line-height:1.7;color:var(--gray)}
+    .fw__foot{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px}
+    .fw__foot p{font-size:14.5px;font-weight:600;color:var(--navy)}
+    .fw__dia{width:100%;max-width:420px;margin-inline:auto;display:block;overflow:visible}
+    .fw__dia text{font-family:var(--sans)}
+    .fw__ring{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+    .fw__node{transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-in-out infinite}
+    .fw__node:nth-of-type(2){animation-delay:-1.6s}.fw__node:nth-of-type(3){animation-delay:-3.2s}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{50%{transform:scale(1.05)}}
+
+    .gray{background:#F2F4F7}
+    .cases{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:56px 20px}
+    .case{display:flex;flex-direction:column;border-radius:16px;background:#fff;overflow:hidden;border:1px solid #E3E9F1;transition:box-shadow .3s,transform .3s ease}
+    .case:hover{box-shadow:0 20px 50px rgba(11,31,58,.12);transform:translateY(-4px)}
+    .case--wide{grid-column:span 2}
+    .case--wide .thumb{aspect-ratio:8/3}
+    .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy-ink)}
+    .thumb__img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .3s cubic-bezier(.4,0,.2,1),filter .3s ease;will-change:transform,opacity}
+    .case:hover .thumb__img.is-on{filter:brightness(1.06)}
+    .thumb__img.is-on{opacity:1;animation:kenburns 11s ease-in-out forwards}
+    @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.12)}}
+    .thumb__dots{position:absolute;left:14px;bottom:12px;display:flex;gap:5px}
+    .thumb__dots i{font-style:normal;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45);transition:background-color .3s,width .3s}
+    .thumb__dots i.is-on{background:#fff;width:16px;border-radius:3px}
+    .case__body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .case__kind{font-size:13.5px;font-weight:700;color:var(--navy-2);letter-spacing:.01em}
+    .case__title{font-size:16px;font-weight:700;line-height:1.4;letter-spacing:-.01em}
+    .case--wide .case__title{font-size:19px}
+    .case__task{font-size:14px;line-height:1.55;color:var(--gray)}
+    
+    .case__meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;opacity:0;transform:translateY(8px);transition:opacity .4s ease,transform .4s ease}
+    .case:hover .case__meta,.case:focus-within .case__meta{opacity:1;transform:none}
+    .case__meta .tag{font-size:13px;min-height:22px;padding:1px 10px}
+    @media (hover:none){.case__meta{opacity:1;transform:none}}
+
+    .ctiles{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .ctile{display:flex;flex-direction:column;border-radius:var(--r-card);background:#fff;overflow:hidden;border:1px solid #E3E9F1;transition:box-shadow .3s,transform .35s var(--ease)}
+    .ctile:hover{box-shadow:0 20px 50px rgba(11,31,58,.12);transform:translateY(-4px)}
+    .ctile__vis{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--tint-2)}
+    .ctile__vis img{width:100%;height:100%;object-fit:cover;object-position:50% 0;animation:pan 16s ease-in-out infinite alternate;transition:transform .3s ease}
+    .ctile:nth-child(2) .ctile__vis img{animation-delay:-5s}.ctile:nth-child(3) .ctile__vis img{animation-delay:-10s}
+    .ctile:nth-child(4) .ctile__vis img{animation-delay:-3s}.ctile:nth-child(5) .ctile__vis img{animation-delay:-8s}.ctile:nth-child(6) .ctile__vis img{animation-delay:-13s}
+    @keyframes pan{from{object-position:50% 0}to{object-position:50% 22%}}
+    .ctile:hover .ctile__vis img{transform:scale(1.04)}
+    .ctile__vis::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(180deg,transparent,rgba(11,31,58,.18))}
+    .ctile__body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+    .ctile__title{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:-.01em;flex:1}
+    .ctile__sub{font-size:14px;line-height:1.6;color:var(--gray)}
+
+    .books .marquee{margin-top:40px}
+    .cover{position:relative;width:180px;aspect-ratio:3/4;border-radius:10px;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;box-shadow:0 10px 30px rgba(11,31,58,.18);transition:transform .4s var(--ease)}
+    .cover:hover{transform:translateY(-6px)}
+    .cover svg{position:absolute;inset:0;width:100%;height:100%}
+    .cover b{position:relative;font-size:15.5px;font-weight:800;line-height:1.3;letter-spacing:-.02em}
+    .cover span{position:relative;margin-top:6px;font-size:13px;color:rgba(255,255,255,.75)}
+    .cover--l b,.cover--l span{color:var(--navy-ink)}
+    .cover--l span{color:rgba(11,31,58,.7)}
+    .cover::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:rgba(0,0,0,.18)}
+    .records{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .record{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 24px;border-radius:var(--pill);background:var(--tint-2);border:1px solid #E1E8F1}
+    .record b{font-size:15.5px;font-weight:700}
+    .record span{font-size:14px;color:var(--gray)}
+
+    .news{background:var(--tint)}
+    .news__grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px;align-items:center}
+    .news .h2{margin-top:14px}
+    .form__row{display:flex;gap:10px;padding:6px;border-radius:var(--pill);background:#fff;border:1px solid #CFD9E6}
+    .form__row input{flex:1;min-width:0;height:48px;padding:0 22px;border:0;border-radius:var(--pill);background:transparent;font-size:15.5px;outline:none}
+    .form__row:focus-within{border-color:var(--navy)}
+    .form__check{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13.5px;color:var(--gray);cursor:pointer}
+    .form__check input{width:18px;height:18px;accent-color:var(--navy)}
+
+    .closing{position:relative;overflow:hidden;padding:112px 0 150px;background:#fff}
+    .waves{position:absolute;left:0;right:0;bottom:0;height:260px;pointer-events:none}
+    .waves svg{position:absolute;bottom:0;width:200%;height:100%}
+    .waves .w1{animation:wave 22s linear infinite;opacity:.55}
+    .waves .w2{animation:wave 34s linear infinite reverse;opacity:.4}
+    @keyframes wave{to{transform:translate3d(-50%,0,0)}}
+    .cta{position:relative;max-width:1000px;margin-inline:auto;padding:64px 48px;border-radius:var(--r-card);background:var(--navy-ink);color:#fff;text-align:center;overflow:hidden;isolation:isolate}
+    .cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 90% at 100% 0%,rgba(30,77,143,.75),transparent 70%),radial-gradient(40% 80% at 0% 100%,rgba(18,48,90,.9),transparent 70%)}
+    .cta .shapes{z-index:-1}
+    .cta h2{font-size:clamp(24px,2.8vw,36px);font-weight:700;line-height:1.3;letter-spacing:-.02em;max-width:720px;margin-inline:auto}
+    .cta p{margin:18px auto 32px;max-width:620px;font-size:15.5px;line-height:1.75;color:rgba(255,255,255,.8)}
+    .cta .btn-row{justify-content:center}
+
+    .footer{background:var(--navy-night);color:rgba(255,255,255,.78);padding:80px 0 36px}
+    .footer__grid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:40px}
+    .footer .logo{color:#fff}
+    .footer__brand p{margin-top:14px;font-size:14.5px;line-height:1.7;max-width:280px}
+    .footer__title{font-size:13.5px;font-weight:700;color:#fff;margin-bottom:14px}
+    .footer li{margin:8px 0}
+    .footer li a{font-size:14.5px;transition:color .2s}
+    .footer li a:hover{color:#fff}
+    .footer .btn{margin-top:14px}
+    .footer__bottom{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;font-size:13.5px}
+
+    @media (max-width:1100px){
+      .menu__link{padding:0 12px;font-size:15px}
+      .cases{grid-template-columns:repeat(3,1fr)}
+      .tiles--4{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:991px){
+      .sec{padding:88px 0}
+      .sec--band{padding:0 0 88px}
+      .burger{display:grid}
+      .menu{position:fixed;inset:72px 0 auto;max-height:calc(100vh - 72px);overflow:auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 5% 28px;background:#fff;color:var(--ink);box-shadow:0 20px 40px rgba(11,31,58,.12);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+      .nav.is-open{background:#fff;color:var(--ink)}
+      .nav.is-open .menu{opacity:1;visibility:visible;transform:none}
+      .menu__link{width:100%;justify-content:space-between;height:52px;font-size:17px}
+      .menu__link:hover{background:var(--tint)}
+      .drop,.drop--wide{position:static;min-width:0;opacity:1;visibility:visible;transform:none;box-shadow:none;padding:0 0 8px 8px;display:none}
+      .drop--wide.is-open{display:grid;grid-template-columns:1fr}
+      .drop.is-open{display:block}
+      .nav__cta .btn{display:none}
+      .about,.news__grid,.fw__grid,.band__in{grid-template-columns:1fr}
+      .tiles,.ctiles{grid-template-columns:1fr 1fr}
+      .cases{grid-template-columns:1fr 1fr;gap:36px 16px}
+      .records{grid-template-columns:1fr}
+      .scard{grid-template-columns:1fr;min-height:0}
+      .scard__vis{min-height:300px}
+      .footer__grid{grid-template-columns:1fr 1fr}
+      .footer__brand{grid-column:1/-1}
+      .tiles + .sec__head{margin-top:72px}
+    }
+    @media (max-width:767px){
+      .sec{padding:64px 0}
+      .sec--band{padding:0 0 64px}
+      .hero{min-height:0}
+      .hero__in{padding:124px 0 36px}
+      .hero__topics{margin-top:44px}
+      .split{--pad:50px;--gap:40px}
+      .split__logo text{stroke-width:1.6;stroke-dasharray:1.2 3.4}
+      .band__in{padding:32px 24px}
+       .scard{position:relative;top:auto!important;padding:28px 22px}
+      .stack{gap:24px}
+      .fw{padding:32px 20px}
+      .record{display:grid;justify-items:start;gap:8px;padding:0 0 16px;border:0;border-bottom:1px solid #E1E8F1;border-radius:0;background:none}
+      .cta{padding:48px 22px}
+      .footer__bottom{flex-direction:column}
+      .tiles,.tiles--4,.ctiles{grid-template-columns:1fr;gap:16px}
+      .cases{gap:14px}
+      .case__body{padding:12px 13px 14px}
+      .case__title{font-size:14px}
+      .case__task{font-size:13px}
+      .case__kind{font-size:13px}
+      .cover{width:150px}
+    }
+    @media (max-width:479px){
+      .btn{font-size:15px}
+      .form__row{flex-direction:column;padding:0;border:0;background:none}
+      .form__row input{height:52px;background:#fff;border:1px solid #CFD9E6}
+      .form__row input:focus{border-color:var(--navy)}
+      .form__row .btn{justify-content:center}
+      .footer__grid{grid-template-columns:1fr}
+      .kw{height:42px;font-size:14.5px;padding:0 16px}
+      .kw--lg{height:50px;font-size:17px}
+      .cases{grid-template-columns:1fr 1fr;gap:14px 10px}
+      .thumb__dots{left:10px;bottom:8px}
+    }
+    @media (max-width:360px){
+      .btn{white-space:normal;text-align:left;max-width:100%}
+      .band__in>*{min-width:0}
+      .band__in{padding:28px 18px}
+      .cta{padding:40px 16px}
+      .split__logo text{stroke-width:2.1;stroke-dasharray:1.8 3.6}
+      .cases{grid-template-columns:1fr}
+      .case--wide{grid-column:auto}
+      .case--wide .thumb{aspect-ratio:4/3}
+      .bigpill{height:44px;font-size:19px;padding:0 16px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+      .js .rv{opacity:1}
+      .split__logo{display:none}
+      .thumb__img:first-child{opacity:1}
+    }
+
+    .ph{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+    h1,h2,h3,.tile__name,.case__title,.ctile__title,blockquote{text-wrap:balance}
+    p,li{text-wrap:pretty}
+    .tiles>li{display:flex}
+    .tile{flex:1;background:#132E55;border-color:rgba(255,255,255,.12)}
+    .tile:hover{background:#143059;border-color:rgba(157,184,224,.5);transform:translateY(-6px);box-shadow:0 28px 60px -28px rgba(0,0,0,.6)}
+    .tile__vis{aspect-ratio:16/10.4}
+    .tile__vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .5s ease}
+    .tile:hover .tile__vis img{transform:scale(1.07);filter:brightness(1.1)}
+    .tile__vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(19,46,85,0) 52%,rgba(19,46,85,.72) 100%);pointer-events:none}
+    .tile__no{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--navy-soft)}
+    .tile__body{padding:22px 24px 24px;gap:12px}
+    .tile__more{margin-top:4px}
+    .tile__body .tag{align-self:flex-start}
+    .ctile__body .tag{align-self:flex-start}
+    .case--wide .thumb{aspect-ratio:auto;height:0;padding-bottom:calc(37.5% - 7.5px)}
+    :root{--r-card:28px}
+    .case,.ctile{border-radius:var(--r-card)}
+    .scard__vis>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .scard__vis::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(205deg,rgba(11,31,58,.08) 0%,rgba(11,31,58,.6) 100%);pointer-events:none}
+    .scard__vis .kw{z-index:2}
+    img.thumb__img{object-fit:cover}
+    .thumb::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,rgba(11,31,58,0),rgba(11,31,58,.45));pointer-events:none}
+    .thumb__dots{z-index:1}
+    .ctile__vis{aspect-ratio:16/10.4;background:var(--navy-ink)}
+    .ctile__vis img{object-position:50% 50%;animation:none;transition:transform 1.1s var(--ease),filter .5s ease}
+    .ctile:hover .ctile__vis img{transform:scale(1.07);filter:brightness(1.08)}
+    .ctile__vis::after{height:45%;background:linear-gradient(180deg,rgba(11,31,58,0),rgba(11,31,58,.4))}
+    
+    .how{background:#F2F4F7}
+    .how .tiles{margin-top:40px}
+    .how .tile{background:#fff;border-color:#E3E9F1;color:var(--ink)}
+    .how .tile:hover{background:#fff;border-color:#C5D3E5;box-shadow:0 26px 54px -30px rgba(11,31,58,.32)}
+    .how .tile__vis::after{display:none}
+    .how .tile__desc{color:var(--gray)}
+    .how .tile__more{color:var(--navy-2)}
+    .how .tile__more .ico{background:var(--tint)}
+    .how .tile:hover .tile__more .ico{background:var(--navy);color:#fff}
+    .how + .sec--band{padding-top:96px}
+    
+    .scard__vis{display:flex;flex-wrap:wrap;align-content:flex-end;align-items:center;gap:10px;padding:28px}
+    .scard__vis>img{animation:slowzoom 18s ease-in-out infinite alternate}
+    @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+    .scard__vis .kw{position:relative;top:auto!important;left:auto!important;animation:none;height:40px;padding:0 18px;font-size:14.5px;box-shadow:none}
+    .scard__vis .kw--lg{height:40px;padding:0 18px;font-size:14.5px}
+    .scard__vis .kw--w{height:44px;padding:0 20px;font-size:15.5px}
+    .scard__vis .kw--o,.scard__vis .kw--g{background:rgba(10,24,56,.72);border:1px solid rgba(255,255,255,.3);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+    
+    .quotes{max-width:1040px}
+    .qslide blockquote{font-size:clamp(21px,2.3vw,32px);line-height:1.55;letter-spacing:-.02em}
+    
+    .thumb__dots{opacity:0;transition:opacity .3s}
+    .case:hover .thumb__dots{opacity:1}
+    .case:hover,.ctile:hover{box-shadow:0 26px 54px -30px rgba(11,31,58,.32);transform:translateY(-6px)}
+    .tagline{font-size:13px;letter-spacing:.06em}
+    .cover{width:192px;aspect-ratio:3/4.15;border-radius:5px 12px 12px 5px;justify-content:space-between;padding:22px 18px 18px 28px;background:linear-gradient(155deg,#1A3F76 0%,#0B1F3A 100%);box-shadow:0 18px 36px -18px rgba(11,31,58,.55)}
+    .cover::before{width:12px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.06))}
+    .cover::after{content:"";position:absolute;inset:11px 11px 11px 22px;border:1px solid rgba(255,255,255,.24);border-radius:2px 7px 7px 2px;pointer-events:none}
+    .cover b{font-size:18.5px;line-height:1.4;word-break:keep-all}
+    .cover span{margin-top:0;font-size:12px;line-height:1.5}
+    .cover:nth-child(3n+2){background:linear-gradient(155deg,#2B5FA8 0%,#17396B 100%)}
+    .cover:nth-child(3n){background:linear-gradient(155deg,#0E2748 0%,#071528 100%)}
+    .cover--l{background:linear-gradient(155deg,#F1F5FB 0%,#D3DEEE 100%)!important}
+    .cover--l::after{border-color:rgba(11,31,58,.22)}
+    .citem__num,.tile__no,.fcard__num,.way__num,.step__num,.rule__n,.toc__num,.psec__num,.case__no{font-variant-numeric:tabular-nums}
+    .mpause{display:inline-flex;align-items:center;min-height:36px;padding:6px 16px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+    .mpause:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+    .hero .mpause{margin-top:16px;color:#fff}
+    .mpause-row{display:flex;justify-content:flex-end;margin-top:20px}
+    .case__title a:hover{text-decoration:underline}
+    .cover__link{position:absolute;inset:0;z-index:2;border-radius:inherit}
+    .cover__link:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+    .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+    .form__check{align-items:flex-start;line-height:1.6}
+    .form__check input{flex:none;margin-top:3px}
+    .form__check a{text-decoration:underline}
+    .form__err{margin:0 0 18px;padding:14px 18px;border-radius:12px;background:#FDECEC;border:1px solid #E5B4B4;color:#7A1F1F;font-size:15px;line-height:1.6}
+    .form__err a{text-decoration:underline}
+    .form__err[hidden]{display:none}
+    .btn[aria-busy="true"]{opacity:.6;cursor:progress}
+    .band__new{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+    .band__new a{display:inline-flex;min-height:36px;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.4);font-size:14px;color:#fff}
+    .band__new a:hover{background:rgba(255,255,255,.12)}
+    /* 12-05 21:5x 소민님 「로고 뒤에도 배경 이미지 · 가능하면 영상 애니메이션」 · 파스텔 사진이 천천히 다가오며 흐르고 물방울이 떠다님 · 밝은 바탕에 맞춰 알약 글씨 남색 */
+    .visual--live{background:#EAF1FA}
+    .visual--live::before{background:linear-gradient(160deg,rgba(255,255,255,.30) 0%,rgba(234,241,250,.10) 45%,rgba(157,184,224,.28) 100%)}
+    .visual__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transform-origin:60% 40%;animation:kenburns 26s ease-in-out infinite alternate}
+    @keyframes kenburns{0%{transform:scale(1.02) translate(0,0)}100%{transform:scale(1.16) translate(-3%,2%)}}
+    .visual__bloom{position:absolute;z-index:1;border-radius:50%;pointer-events:none;mix-blend-mode:screen;filter:blur(6px)}
+    .visual__bloom--a{width:46%;aspect-ratio:1;top:-8%;left:-6%;background:radial-gradient(circle closest-side,rgba(186,222,255,.85),rgba(186,222,255,0));animation:bloomA 14s ease-in-out infinite alternate}
+    .visual__bloom--b{width:38%;aspect-ratio:1;bottom:-10%;right:-4%;background:radial-gradient(circle closest-side,rgba(255,212,230,.8),rgba(255,212,230,0));animation:bloomB 17s ease-in-out infinite alternate}
+    .visual__bloom--c{width:30%;aspect-ratio:1;top:46%;left:52%;background:radial-gradient(circle closest-side,rgba(255,226,190,.75),rgba(255,226,190,0));animation:bloomC 12s ease-in-out infinite alternate}
+    @keyframes bloomA{0%{transform:translate(0,0) scale(.85)}100%{transform:translate(18%,22%) scale(1.15)}}
+    @keyframes bloomB{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-26%,-18%) scale(.8)}}
+    @keyframes bloomC{0%{transform:translate(0,0) scale(.7)}100%{transform:translate(-30%,-34%) scale(1.2)}}
+    .visual--live .bigpill--1{box-shadow:0 10px 30px rgba(18,48,90,.18)}
+    .visual--live .bigpill--2{border-color:var(--navy);color:var(--navy);background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+    .visual--live .visual__mark{color:rgba(18,48,90,.62)}
+    @media (prefers-reduced-motion:reduce){.visual__img,.visual__bloom{animation:none}}
+    .is-paused .visual__img,.is-paused .visual__bloom{animation-play-state:paused}
+    /* 12-05 21:5x 소민님 「박스 사진들이 너무 우울 · 밝은 파스텔 톤」 · 사진 파일은 파스텔로 다시 굽고(원본 미리보기/보관_사진파스텔전_2155) 남색 덮개는 연한 하늘빛으로 */
+    .tile__vis::after{background:linear-gradient(180deg,rgba(255,255,255,0) 55%,rgba(157,184,224,.22) 100%)!important}
+    .scard__vis::before{background:linear-gradient(205deg,rgba(255,255,255,.04) 0%,rgba(157,184,224,.16) 100%)!important}
+    .thumb::after{background:linear-gradient(180deg,rgba(255,255,255,0),rgba(157,184,224,.18))!important}
+    .ctile__vis::after{background:linear-gradient(180deg,rgba(255,255,255,0),rgba(157,184,224,.16))!important}
+  
+    /* 12-06 04:5x 소민님 「칼럼 칸도 마우스 대면 다른 그림 세 장 번갈아 · 사례 칸처럼」 · 사례 카드 data-thumb 장치를 그대로 씀 */
+    .ctile__vis .thumb__img{position:absolute;inset:0;transition:opacity .3s cubic-bezier(.4,0,.2,1),filter .3s ease}
+    .ctile:hover .ctile__vis .thumb__img.is-on{filter:brightness(1.06)}
+    .ctile:hover .thumb__dots{opacity:1}
+  </style>
+  <style>
+    /* home-20261203 새 부품 · 사업 영역 카드 · 회사 개요 · 대표 메시지 · 바닥글 사업자 정보 · 과정 펼치기 */
+    .footer__biz{margin-top:18px;font-size:13px;line-height:1.7;color:rgba(255,255,255,.6)}
+    .footer__biz div{display:flex;gap:8px}
+    .footer__biz dt{flex:none;color:rgba(255,255,255,.78)}
+    .biz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
+    .biz__card{display:flex;flex-direction:column;padding:28px 24px;border:1px solid var(--line,#E3E7ED);border-radius:20px;background:#fff;color:var(--ink,#111);text-decoration:none;transition:border-color .2s,transform .2s}
+    a.biz__card:hover{border-color:var(--navy);transform:translateY(-2px)}
+    .biz__no{font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.04em}
+    .biz__name{margin-top:10px;font-size:20px;font-weight:700;line-height:1.4}
+    .biz__desc{margin-top:10px;font-size:15px;line-height:1.7;color:var(--gray,#4B5563)}
+    .biz__dl{margin-top:16px;font-size:14px;line-height:1.65}
+    .biz__dl dt{font-weight:700;margin-top:10px;color:var(--ink,#111)}
+    .biz__dl dd{color:var(--gray,#4B5563)}
+    .biz__go{margin-top:auto;padding-top:18px;font-size:14px;font-weight:700;color:var(--navy)}
+    .dark .biz__card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#fff}
+    .dark .biz__desc,.dark .biz__dl dd{color:rgba(255,255,255,.74)}
+    .dark .biz__dl dt,.dark .biz__no,.dark .biz__go{color:#fff}
+    .sec--worry{position:relative;isolation:isolate;background:linear-gradient(180deg,#F3F6FA 0%,#FBFCFE 38%,#fff 100%)}
+    .sec--worry::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(420px 420px at 8% 18%,rgba(157,184,224,.32),transparent 70%),radial-gradient(360px 360px at 92% 12%,rgba(246,196,160,.26),transparent 70%),radial-gradient(520px 520px at 78% 88%,rgba(163,184,245,.24),transparent 70%),radial-gradient(300px 300px at 30% 92%,rgba(150,216,204,.20),transparent 70%)}
+    .sec--worry::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 600' preserveAspectRatio='none'%3E%3Cpath d='M-20 420C240 300 420 520 720 400S1200 220 1460 330' fill='none' stroke='%239DB8E0' stroke-opacity='.35' stroke-width='1.5'/%3E%3Cpath d='M-20 480C300 380 520 580 820 460S1240 300 1460 400' fill='none' stroke='%23A3B8F5' stroke-opacity='.25' stroke-width='1'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+    .biz--worry .biz__card{background:rgba(255,255,255,.94);border-color:#DCE4EF;box-shadow:0 10px 30px rgba(18,48,90,.06)}
+    .biz--worry .biz__no{font-size:12.5px}
+    .biz--worry .biz__name{font-size:19px;color:var(--navy-ink)}
+    .biz__how{margin-top:16px;padding-top:14px;border-top:1px solid #E3E9F1;font-size:14.5px;line-height:1.65;color:var(--navy)}
+    .biz--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media(max-width:1024px){.biz,.biz--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.biz,.biz--3{grid-template-columns:1fr}}
+    .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;margin-top:20px;align-items:stretch}
+    .flow__step{padding:16px 18px;border-radius:14px;background:var(--tint,#F3F6FA);font-size:14.5px;line-height:1.6}
+    .flow__step b{display:block;font-size:12.5px;color:var(--navy);margin-bottom:4px}
+    .dark .flow__step{background:rgba(255,255,255,.08)}
+    .dark .flow__step b{color:#fff}
+    .flow .btn{align-self:center}
+    @media(max-width:900px){.flow{grid-template-columns:1fr}}
+    .ov{margin-top:32px;border-top:2px solid var(--ink,#111)}
+    .ov__row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;border-bottom:1px solid var(--line,#E3E7ED);padding:18px 4px;font-size:16px;line-height:1.6}
+    .ov__row dt{font-weight:700}
+    @media(max-width:640px){.ov__row{grid-template-columns:1fr;gap:4px}}
+    .msg{max-width:860px}
+    .msg p{margin-top:18px;font-size:clamp(17px,1.5vw,19px);line-height:1.85}
+    .msg__sign{margin-top:28px;font-weight:700}
+    .hero__sub{margin:12px auto 0;max-width:760px;text-align:center;word-break:keep-all;text-wrap:balance;font-size:clamp(15px,1.25vw,18px);line-height:1.6;color:rgba(255,255,255,.7)}
+    .more{margin-top:4px}
+    .more>summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-weight:700;color:var(--navy);list-style:none}
+    .more>summary::-webkit-details-marker{display:none}
+    .more>summary::after{content:"+";margin-left:8px}
+    .more[open]>summary::after{content:"−"}
+    .case__meta{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 12px;margin-top:10px;font-size:14px;line-height:1.6}
+    .case__meta:not(:has(dt)){display:flex;flex-wrap:wrap;gap:6px}.case__meta .tag{white-space:nowrap} /* 12-06 04:2x 소민님 「커서 대면 등장하는 알약 글자는 한 줄로 · 두 줄 말고」 · 알약만 든 칸에 72px 두 칸 표가 걸려 접히던 것 */
+    .case__meta dt{font-weight:700;color:var(--navy)}
+    .case__meta dd{color:var(--gray,#4B5563)}
+    .cmeta{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:13px;color:var(--gray,#4B5563)}
+    .clients{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+    .visual--abstract{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2,#1E4D8F) 55%,#8FA9CF 100%)}
+    [hidden]{display:none!important}
+    .biz>li{display:flex}
+    .biz>li>.biz__card{flex:1}
+    /* 12-05 21:3x 소민님 · 대문 남색 ↔ 회색 8초마다 물들며 바뀜(무한) · 두 바탕 모두 물방울 · insolution 테두리 남색 */
+    /* 12-05 21:4x 소민님 「얼룩 · 우울 → 서서히 예쁘고 동그랗게 · 발랄」 · 글씨 가운데서 둥근 원이 부드럽게 퍼짐 · 글씨 색은 원이 지나가는 때 바뀜 · 물방울은 밝은 색 동그라미 */
+    .hero__gray{position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(243,244,246,.90) 0%,rgba(229,231,235,.86) 55%,rgba(209,213,219,.82) 100%);opacity:0;pointer-events:none}
+    .hero.is-gray .hero__gray{opacity:1}
+    .hero.wc-fade .hero__gray,.hero.wc-fade .hero__shade{transition:opacity 1.6s ease}
+    .ink,.drips{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+    .ink{transition:opacity 3s ease}
+    .ink.is-fade{opacity:0}
+    .drip{position:absolute;border-radius:50%;--c:127,178,240;opacity:0;transform:translate(-50%,-50%) scale(.15);background:radial-gradient(circle closest-side,rgba(var(--c),.30) 0,rgba(var(--c),.24) 72%,rgba(var(--c),.10) 90%,rgba(var(--c),0) 100%);animation:drip 14s cubic-bezier(.37,0,.63,1) forwards}
+    .spl{position:absolute;border-radius:50%;background:rgba(var(--c),.9);transform:translate(-50%,-50%) scale(0);animation:spl 2.6s cubic-bezier(.2,.9,.3,1) forwards}
+    @keyframes spl{0%{transform:translate(-50%,-50%) translate(0,0) scale(0);opacity:1}18%{transform:translate(-50%,-50%) translate(var(--dx),var(--dy)) scale(1);opacity:1}100%{transform:translate(-50%,-50%) translate(var(--dx),var(--dy)) scale(1.6);opacity:0}}
+    @keyframes drip{0%{transform:translate(-50%,-50%) scale(.3);opacity:0}35%{opacity:.8}70%{opacity:.6}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
+    .hero h1,.hero .split__t,.hero .hero__lead,.hero .hero__sub,.hero .hero__topics-label,.hero .mpause,.nav .logo,.nav .menu__link{transition:color 2.4s ease}
+    .hero .btn-row .btn{transition:color .5s ease,background-color .5s ease,border-color .5s ease}
+    .split__logo text{stroke:var(--navy-2);transition:stroke .5s ease}
+    .split__logo text tspan{stroke:var(--navy-soft)}
+    .split.is-l h1,.split.is-l .split__t{color:var(--navy-ink)!important}
+    .split.is-l .split__logo text{stroke:var(--navy)}
+    .hero__lead.is-l{color:var(--navy-ink)}
+    .hero__sub.is-l,.hero__topics-label.is-l{color:#4B5563}
+    .hero .btn--white.is-l{background:var(--navy);border-color:var(--navy);color:#fff}
+    .hero .btn--white.is-l .ico{background:#fff;color:var(--navy)}
+    .hero .btn--ghost-light.is-l{color:var(--navy);border-color:var(--navy)}
+    .hero .mpause.is-l{color:var(--navy)}
+    body.hero-light .nav:not(.is-solid) .logo,body.hero-light .nav:not(.is-solid) .menu__link,body.hero-light .nav:not(.is-solid):not(.is-open) .burger{color:var(--navy-ink)}
+    .nav .burger{transition:color .5s ease}
+    @media (prefers-reduced-motion:reduce){.drips{display:none}}
+    /* 12-05 22:4x 소민님 「떠다니는 애니메이션 너무 촌스러워 · 빈 책걸상 이미지 매우 안 좋아 · 세 개의 이미지를 동시에 5초 간격으로」 · 「글자들 그림 도식들 바탕에 배경 영상 깔아야 해 반드시」 */
+    .scene__vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+    .scene{position:relative;border-radius:28px;overflow:hidden;isolation:isolate;padding:clamp(18px,3vw,36px)}
+    .scene::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(160deg,rgba(255,255,255,.72) 0%,rgba(241,245,252,.58) 55%,rgba(226,234,248,.66) 100%)}
+    .scene>svg{position:relative;z-index:2}
+    .scene--fw::before{background:linear-gradient(160deg,rgba(11,31,58,.66) 0%,rgba(18,48,90,.52) 55%,rgba(11,31,58,.7) 100%)}
+    .scene--fw .fw__dia text{filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+    @media (prefers-reduced-motion:reduce){.scene--fw{background:#12305A}}
+    @media (prefers-reduced-motion:reduce){.scene__vid{display:none}.scene{background:#EEF3FA}}
+    .visual--brand{background:#EAF1FA}
+    .visual--brand::before{background:linear-gradient(200deg,rgba(255,255,255,.20) 0%,rgba(234,241,250,.30) 50%,rgba(18,48,90,.30) 100%)}
+    .visual--brand .visual__mark{z-index:2;color:rgba(255,255,255,.9)}
+    /* 12-06 01:1x 소민님 「인과 솔루션 랩 모두 알약 프레임 안에 넣어 · 프레임 내부는 투명하게」 · 흰 상자 없이 낱말마다 알약 틀 · 속은 비침 */
+    .brand__words{position:absolute;left:8%;bottom:14%;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+    .brand__w{display:block;overflow:hidden;padding:4px 0;line-height:1}
+    .brand__w b{display:inline-block;padding:.16em .64em .2em;font-size:clamp(28px,3.4vw,48px);font-weight:800;letter-spacing:-.02em;color:var(--navy);border:2px solid rgba(11,31,58,.82);border-radius:999px;background:transparent;text-shadow:0 0 8px rgba(255,255,255,.85),0 1px 2px rgba(255,255,255,.6);box-shadow:0 6px 18px rgba(11,31,58,.16),0 0 0 3px rgba(255,255,255,.28)}
+    .brand__w:nth-child(2) b{color:var(--navy-2,#1E4D8F);border-color:rgba(30,77,143,.85)}
+    .brand__w:nth-child(3) b{color:#2F6FC4;border-color:rgba(47,111,196,.85)}
+    .scene__vid--over{z-index:0;mix-blend-mode:multiply;opacity:.38}
+    .visual--brand.is-in .brand__w b{animation:wordUp .9s cubic-bezier(.2,.8,.2,1) both}
+    .visual--brand.is-in .brand__w:nth-child(2) b{animation-delay:.14s}
+    .visual--brand.is-in .brand__w:nth-child(3) b{animation-delay:.28s}
+    @keyframes wordUp{from{transform:translateY(105%);opacity:0}to{transform:none;opacity:1}}
+    .hero .split__t{transition:opacity .26s ease,color 2.4s ease}
+    .biz__pic{display:block;margin:18px -24px -28px;height:72px;overflow:hidden;border-radius:0 0 19px 19px}
+    .biz__pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+    .biz__card:hover .biz__pic img{transform:scale(1.06)}
+  
+    /* 12-06 소민님 「책 이미지 촌스럽다 · 글로만」 · 연구와 출판 띠 표지 그림을 없애고 글 목록으로 둠 */
+    .books .marquee{-webkit-mask-image:none;mask-image:none;width:min(calc(100% - 2 * clamp(20px,4vw,40px)),1360px);margin-inline:auto}
+    .books .marquee__track{animation:none;width:auto;display:block}
+    .books #covers-copy{display:none}
+    .books #covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;padding:0}
+    .books .cover,.books .cover--l{width:auto;aspect-ratio:auto;background:none!important;box-shadow:none;border-radius:0;padding:18px 0;border-top:1px solid rgba(11,31,58,.14);color:var(--navy-ink);display:flex;flex-direction:column;justify-content:flex-start;gap:6px;transform:none;overflow:visible}
+    .books .cover::before,.books .cover::after{display:none}
+    .books .cover b{font-size:17px;line-height:1.45;color:var(--navy-ink)}
+    .books .cover span{margin-top:0;font-size:13.5px;color:rgba(11,31,58,.62)}
+    .books .cover:hover{transform:none}
+    .books .cover:hover b{text-decoration:underline;text-underline-offset:4px}
+    .books .cover__link:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+    @media (max-width:991px){.books #covers{grid-template-columns:1fr 1fr}}
+    @media (max-width:767px){.books #covers{grid-template-columns:1fr}}
+  </style>
+
+  <style>/* 12-06 02:1x 소민님 「대문 이미지, 페이지 별 메인 이미지, 스샷3을 제외한 모든 그림들의 세로 높이 절반」 · IN SOLUTION LAB 그림은 가로세로 절반 */
+    .tile__vis{height:auto!important;aspect-ratio:435 / 141.5!important}
+    .ctile__vis{height:auto!important;aspect-ratio:435 / 141.5!important}
+    .scard__vis{height:auto!important;aspect-ratio:616 / 200.0!important}
+    .thumb{height:auto!important;aspect-ratio:668 / 121.5!important}
+    .visual--brand{width:100%!important;height:auto!important;aspect-ratio:5 / 4!important}
+    @media (min-width:768px){.about{grid-template-columns:480px 1fr!important;gap:56px 56px!important}} /* 12-06 02:2x 소민님 「글자 크기에 맞춰서 그림 크기 다소 확대 · 우측 글자들을 좌측으로」 */
+    @media (max-width:767.98px){.tile__vis{aspect-ratio:348 / 113.0!important}.ctile__vis{aspect-ratio:348 / 113.0!important}.scard__vis{aspect-ratio:306 / 150.0!important}.thumb{aspect-ratio:348 / 61.5!important}}
+    .tile__vis,.ctile__vis,.scard__vis,.thumb{overflow:hidden}
+  </style>
+
+  <style>/* 12-06 02:2x 비율 규칙이 안 먹던 칸은 높이 값으로 · 지금 높이의 절반 */
+    .scard__vis{aspect-ratio:auto!important;height:200px!important;min-height:0!important;width:auto} .scard__vis img,.scard__vis video{width:100%!important;height:100%!important;object-fit:cover} .thumb{aspect-ratio:auto!important;height:121px!important;min-height:0!important;width:auto;flex:none!important} .thumb img,.thumb video{width:100%!important;height:100%!important;object-fit:cover}
+    @media (max-width:767.98px){.scard__vis{height:150px!important} .thumb{height:61px!important}}
+    /* 12-06 04:3x 소민님 「문제의 근원을 짚어 내재화로 연결하는 -> 문제의 근본원인을 짚어 내재화로 연결하는 (현재보다 1포인트 작게 축소)」 */
+    #about-title{font-size:calc(clamp(26px,2.6vw,38px) - 1pt)}
+  </style>
+
+  <style>.thumb,.case--wide .thumb{padding-bottom:0!important;height:121px!important;flex:none!important}@media (max-width:767.98px){.thumb,.case--wide .thumb{height:61px!important}}
+    /* 12-06 03:3x 대체 문구로 mv 이름표가 길어져 본문 시작이 들쭉날쭉 · 768 폭 넘침 856/768 · 이름표 칸 폭 고정 · 이름표 줄바꿈 허용 · 좁은 폭은 위아래로 */
+    .mv__row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:14px;align-items:start}
+    .mv__row .tag{white-space:normal;justify-self:start;max-width:100%;line-height:1.35;text-align:left}
+    @media (max-width:640px){.mv__row{grid-template-columns:1fr;gap:6px}}
+
+    /* 12-06 04:1x 소민님 「멋대로 줄바꿈 하지마 · 두 문장 사이에서만 줄바꿈해 2줄」 · 넓은 화면은 문장마다 한 줄(nowrap) · 폭 따라 글자 줄임 */
+    .p2line{max-width:none!important;font-size:clamp(12px,1.18vw,17px)!important;line-height:1.75}
+    .p2line span{display:block}
+    @media (min-width:768px){.p2line span{white-space:nowrap}}
+
+    /* 12-06 04:1x 소민님 「바로 위 영역과 구획 나눔이 안 된다 · 그레이 색 계열로 배경 색 채워」 · 역량과 방법론 칸 */
+    .about-gray{background:#E6EAF0}
+    /* 12-06 04:2x 소민님 「스샷1의 영역을 스샷2 영역 위로 · 스샷3영역을 스샷4 영역 아래로」 · 역량 칸이 회색 사례 칸 밑으로 와 한 단계 진한 회색으로 구분 · 2027 띠는 마무리 물결 뒤라 소식지와 같은 바탕으로 잇고 위 여백 */
+    .closing + .sec--band{background:var(--tint);padding-top:40px}
+</style>
+  <link rel="stylesheet" href="apple-cards.css">
+  <link rel="stylesheet" href="ci.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arr" viewBox="0 0 16 16"><path d="M3 8h9.5M8.8 4.2 12.6 8l-3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="caret" viewBox="0 0 12 12"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+    <symbol id="art-nodes" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g stroke="var(--c1)" stroke-width="2" fill="none" opacity=".9"><path d="M80 210 160 90 250 170 330 70M160 90 250 60M250 170 330 230M80 210 250 170"/></g><g fill="var(--c2)"><circle cx="80" cy="210" r="12"/><circle cx="250" cy="170" r="16"/><circle cx="330" cy="70" r="10"/></g><g fill="var(--c3)"><circle cx="160" cy="90" r="9"/><circle cx="250" cy="60" r="7"/><circle cx="330" cy="230" r="9"/></g><circle cx="250" cy="170" r="34" fill="none" stroke="var(--c2)" stroke-width="1.5" stroke-dasharray="3 7"/></symbol>
+    <symbol id="art-wave" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M-10 190c50-60 90-60 140 0s90 60 140 0 90-60 140 0" stroke="var(--c1)"/><path d="M-10 150c50-60 90-60 140 0s90 60 140 0 90-60 140 0" stroke="var(--c2)" opacity=".8"/><path d="M-10 230c50-60 90-60 140 0s90 60 140 0 90-60 140 0" stroke="var(--c3)" opacity=".55"/></g><circle cx="300" cy="80" r="34" fill="var(--c2)" opacity=".9"/></symbol>
+    <symbol id="art-steps" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g><rect x="50" y="200" width="54" height="70" rx="8" fill="var(--c1)"/><rect x="124" y="160" width="54" height="110" rx="8" fill="var(--c2)"/><rect x="198" y="120" width="54" height="150" rx="8" fill="var(--c1)"/><rect x="272" y="70" width="54" height="200" rx="8" fill="var(--c3)"/></g><path d="M60 170 150 130 225 95 300 40" fill="none" stroke="var(--c2)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/><circle cx="300" cy="40" r="9" fill="var(--c2)"/></symbol>
+    <symbol id="art-ring" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g fill="none" stroke-width="2"><circle cx="200" cy="150" r="120" stroke="var(--c1)" opacity=".7"/><circle cx="200" cy="150" r="86" stroke="var(--c2)" opacity=".8" stroke-dasharray="4 10"/><circle cx="200" cy="150" r="52" stroke="var(--c3)"/></g><circle cx="200" cy="150" r="20" fill="var(--c2)"/><circle cx="286" cy="150" r="9" fill="var(--c3)"/><circle cx="130" cy="60" r="6" fill="var(--c1)"/></symbol>
+    <symbol id="art-grid" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g fill="var(--c1)"><circle cx="60" cy="60" r="5"/><circle cx="120" cy="60" r="5"/><circle cx="180" cy="60" r="5"/><circle cx="240" cy="60" r="5"/><circle cx="300" cy="60" r="5"/><circle cx="60" cy="120" r="5"/><circle cx="120" cy="120" r="5"/><circle cx="180" cy="120" r="5"/><circle cx="60" cy="180" r="5"/><circle cx="120" cy="180" r="5"/><circle cx="60" cy="240" r="5"/><circle cx="120" cy="240" r="5"/><circle cx="180" cy="240" r="5"/><circle cx="240" cy="240" r="5"/><circle cx="300" cy="240" r="5"/><circle cx="360" cy="240" r="5"/></g><circle cx="270" cy="160" r="78" fill="var(--c2)"/><circle cx="270" cy="160" r="42" fill="var(--c3)" opacity=".9"/><rect x="330" y="80" width="40" height="40" rx="8" fill="var(--c1)"/></symbol>
+    <symbol id="art-blocks" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g><rect x="70" y="80" width="90" height="90" rx="14" fill="var(--c1)" transform="rotate(-8 115 125)"/><rect x="170" y="120" width="110" height="110" rx="16" fill="var(--c2)" transform="rotate(6 225 175)"/><rect x="270" y="60" width="70" height="70" rx="12" fill="var(--c3)" transform="rotate(14 305 95)"/><rect x="110" y="200" width="60" height="60" rx="10" fill="var(--c3)" opacity=".8" transform="rotate(-14 140 230)"/></g><path d="M60 260h280" stroke="var(--c1)" stroke-width="2" opacity=".6"/></symbol>
+    <symbol id="art-docs" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><rect x="150" y="80" width="150" height="190" rx="12" fill="var(--c1)"/><rect x="130" y="60" width="150" height="190" rx="12" fill="var(--c2)"/><rect x="110" y="40" width="150" height="190" rx="12" fill="var(--c3)"/><g stroke="var(--c1)" stroke-width="3" stroke-linecap="round" fill="none"><path d="M135 80h80M135 104h100M135 128h60M135 152h100M135 176h76"/></g><circle cx="320" cy="60" r="18" fill="var(--c2)"/></symbol>
+    <symbol id="art-speech" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><circle cx="160" cy="140" r="86" fill="var(--c1)"/><circle cx="250" cy="160" r="86" fill="var(--c2)" opacity=".85"/><g stroke="var(--c3)" stroke-width="3" stroke-linecap="round" fill="none"><path d="M120 130h60M120 150h40"/><path d="M230 150h60M230 170h40" stroke="var(--c1)"/></g><circle cx="330" cy="60" r="8" fill="var(--c3)"/><circle cx="70" cy="240" r="6" fill="var(--c3)"/></symbol>
+    <symbol id="art-rise" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><path d="M40 240 120 190 190 210 260 130 340 90V270H40z" fill="var(--c1)" opacity=".55"/><path d="M40 240 120 190 190 210 260 130 340 90" fill="none" stroke="var(--c2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><g fill="var(--c3)"><circle cx="120" cy="190" r="7"/><circle cx="190" cy="210" r="7"/><circle cx="260" cy="130" r="7"/><circle cx="340" cy="90" r="10"/></g><path d="M40 270h320" stroke="var(--c2)" stroke-width="1.5" opacity=".6"/></symbol>
+    <symbol id="art-orbit" viewBox="0 0 400 300"><rect width="400" height="300" fill="var(--bg)"/><g fill="none" stroke-width="1.5"><ellipse cx="200" cy="150" rx="150" ry="60" stroke="var(--c1)"/><ellipse cx="200" cy="150" rx="150" ry="60" stroke="var(--c2)" transform="rotate(60 200 150)" opacity=".8"/><ellipse cx="200" cy="150" rx="150" ry="60" stroke="var(--c3)" transform="rotate(-60 200 150)" opacity=".6"/></g><circle cx="200" cy="150" r="26" fill="var(--c2)"/><circle cx="350" cy="150" r="8" fill="var(--c3)"/><circle cx="125" cy="280" r="6" fill="var(--c1)"/><circle cx="275" cy="20" r="6" fill="var(--c3)"/></symbol>
+
+    <symbol id="shapes-dark" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice">
+      <circle class="sh sh--drift" cx="1180" cy="160" r="150" fill="none" stroke="#9DB8E0" stroke-width="1.4" opacity=".3"/>
+      <circle class="sh sh--drift2" cx="560" cy="120" r="90" fill="none" stroke="#9DB8E0" stroke-width="1.2" opacity=".22"/>
+      <circle class="sh sh--breathe" cx="1240" cy="520" r="60" fill="#1E4D8F" opacity=".28"/>
+      <circle class="sh sh--spin sh--dash" cx="260" cy="640" r="210" fill="none" stroke="#9DB8E0" stroke-width="1.2" opacity=".2"/>
+      <rect class="sh sh--tilt" x="980" y="560" width="140" height="140" rx="26" fill="none" stroke="#9DB8E0" stroke-width="1.2" opacity=".24"/>
+      <rect class="sh sh--drift2" x="140" y="120" width="60" height="60" rx="14" fill="#9DB8E0" opacity=".12"/>
+      <path class="sh sh--drift" d="M0 420 C 200 360 400 480 600 420 S 1000 360 1200 420 1440 420 1440 420" fill="none" stroke="#9DB8E0" stroke-width="1" opacity=".16"/>
+      <circle class="sh sh--rise" cx="720" cy="760" r="6" fill="#E8EEF7" opacity=".4"/>
+      <circle class="sh sh--rise" cx="1400" cy="700" r="4" fill="#E8EEF7" opacity=".35" style="animation-delay:-14s"/>
+      <circle class="sh sh--rise" cx="80" cy="800" r="5" fill="#E8EEF7" opacity=".3" style="animation-delay:-26s"/>
+    </symbol>
+  </svg>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a class="logo" href="index.html" aria-label="인솔루션랩 홈"><img class="logo__ci logo__ci--light" src="img/ci/ci_light.svg" alt="인솔루션랩 INSOLUTIONLAB." width="293" height="127"><img class="logo__ci logo__ci--dark" src="img/ci/ci_dark.svg" alt="" width="293" height="127"></a>
+      <nav aria-label="주 메뉴">
+        <ul class="menu" id="menu">
+          <li class="menu__item">
+            <button class="menu__link" type="button" aria-expanded="false" aria-controls="drop-biz">사업 영역<svg width="12" height="12"><use href="#caret"/></svg></button>
+            <div class="drop drop--wide" id="drop-biz">
+              <div>
+                <p class="drop__title">사업 영역</p>
+                <a href="services.html#consulting">조직 · 경영 컨설팅</a>
+                <a href="services.html#education">기업 교육</a>
+                <a href="services.html#publishing">과정 개발 및 출판</a>
+              </div>
+              <div>
+                <p class="drop__title">기업 교육 분야</p>
+                <a href="services.html#job">직무</a>
+                <a href="services.html#leadership">리더십</a>
+                <a href="services.html#communication">소통</a>
+                <a href="services.html#ai">AI 실무</a>
+                <a href="services.html#sales">영업</a>
+              </div>
+            </div>
+          </li>
+          <li class="menu__item">
+            <button class="menu__link" type="button" aria-expanded="false" aria-controls="drop-cases">수행 실적<svg width="12" height="12"><use href="#caret"/></svg></button>
+            <div class="drop" id="drop-cases">
+              <a href="cases.html#consulting">조직 · 경영 컨설팅 주요 사례</a>
+              <a href="cases.html#education">기업 및 기관 맞춤 교육 실행 사례</a>
+            </div>
+          </li>
+          <li class="menu__item">
+            <button class="menu__link" type="button" aria-expanded="false" aria-controls="drop-insight">Lab. Archive<svg width="12" height="12"><use href="#caret"/></svg></button>
+            <div class="drop" id="drop-insight">
+              <a href="칼럼/index.html">전문가 칼럼</a>
+              <a href="insights.html#books">연구와 출판</a>
+              <a href="insights.html#resources">브로슈어 신청</a>
+            </div>
+          </li>
+          <li class="menu__item">
+            <button class="menu__link" type="button" aria-expanded="false" aria-controls="drop-about">회사 소개<svg width="12" height="12"><use href="#caret"/></svg></button>
+            <div class="drop" id="drop-about">
+              <a href="about.html#overview">회사 개요</a>
+              <a href="about.html#framework">IN-framework</a>
+              <a href="about.html#5w">실행 방법론(5W)</a>
+              <a href="about.html#principles">수행 원칙</a>
+              <a href="about.html#people">전문가 그룹</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn" href="contact.html">문의하기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+        <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" data-v="1" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video is-live" autoplay muted loop playsinline preload="auto" poster="img/video/hero_lux1_poster.jpg"><source src="img/video/hero_lux1.webm" type="video/webm"><source src="img/video/hero_lux1.mp4" type="video/mp4"></video><video class="hero__video" muted loop playsinline preload="auto"><source type="video/webm"><source type="video/mp4"></video>
+        <span class="blob blob--a"></span><span class="blob blob--b"></span><span class="blob blob--c"></span>
+        <svg class="shapes" aria-hidden="true"><use href="#shapes-dark"/></svg>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__gray" aria-hidden="true"></div>
+      <div class="vdots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+      <div class="ink" aria-hidden="true"></div>
+      <div class="drips" aria-hidden="true"></div>
+      <div class="wrap hero__in">
+        <div class="hero__text" data-rv>
+          <div class="split" id="split">
+            <h1 id="hero-title" class="split__base"><span class="split__a"><span class="split__t">깊이 있게 진단하고</span></span> <span class="split__b"><span class="split__t">현업에 꼭 맞는 해법을 설계합니다</span></span></h1>
+            <svg class="split__logo" viewBox="534 319 293 127" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 538.828125 442.46875 L 537.082031 442.46875 L 537.082031 411.601562 L 538.828125 411.601562 Z M 538.828125 442.46875 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 546.074219 411.601562 L 566.59375 440.347656 L 566.59375 411.601562 L 568.339844 411.601562 L 568.339844 442.464844 L 565.65625 442.464844 L 545.617188 414.394531 L 545.617188 442.464844 L 543.871094 442.464844 L 543.871094 411.601562 Z M 546.074219 411.601562 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 581.523438 425.371094 C 579.324219 424.644531 577.589844 423.644531 576.316406 422.375 C 575.042969 421.101562 574.40625 419.554688 574.40625 417.734375 C 574.40625 415.960938 575.042969 414.433594 576.316406 413.152344 C 577.589844 411.867188 579.136719 411.230469 580.957031 411.230469 C 582.746094 411.230469 584.289062 411.867188 585.582031 413.152344 C 586.28125 413.835938 586.769531 414.601562 587.046875 415.441406 L 585.472656 416.054688 C 585.242188 415.429688 584.859375 414.855469 584.339844 414.328125 C 583.40625 413.398438 582.277344 412.933594 580.957031 412.933594 C 579.632812 412.933594 578.5 413.398438 577.5625 414.328125 C 576.621094 415.261719 576.152344 416.394531 576.152344 417.734375 C 576.152344 419.058594 576.617188 420.191406 577.550781 421.140625 C 578.421875 422 579.632812 422.78125 581.171875 423.496094 C 583.648438 424.296875 585.726562 425.539062 587.417969 427.230469 C 589.191406 429.003906 590.078125 431.152344 590.078125 433.667969 C 590.078125 436.203125 589.1875 438.363281 587.40625 440.152344 C 585.625 441.941406 583.472656 442.835938 580.957031 442.835938 C 578.421875 442.835938 576.269531 441.933594 574.492188 440.132812 C 573.050781 438.703125 572.191406 437.046875 571.917969 435.152344 L 573.554688 434.5625 C 573.730469 436.238281 574.445312 437.691406 575.695312 438.929688 C 577.148438 440.382812 578.90625 441.113281 580.957031 441.113281 C 583.007812 441.113281 584.757812 440.382812 586.21875 438.929688 C 587.671875 437.476562 588.398438 435.71875 588.398438 433.667969 C 588.398438 431.628906 587.671875 429.886719 586.21875 428.433594 C 584.933594 427.148438 583.371094 426.132812 581.523438 425.371094 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 608.460938 412.933594 C 604.589844 412.933594 601.28125 414.304688 598.527344 417.054688 C 595.777344 419.808594 594.402344 423.117188 594.402344 426.988281 C 594.402344 430.875 595.777344 434.191406 598.527344 436.945312 C 601.28125 439.695312 604.589844 441.070312 608.460938 441.070312 C 612.347656 441.070312 615.664062 439.695312 618.414062 436.945312 C 621.167969 434.191406 622.539062 430.875 622.539062 426.988281 C 622.539062 423.117188 621.167969 419.808594 618.414062 417.054688 C 615.664062 414.304688 612.347656 412.933594 608.460938 412.933594 M 619.667969 415.800781 C 622.757812 418.894531 624.308594 422.625 624.308594 426.988281 C 624.308594 431.371094 622.757812 435.105469 619.667969 438.199219 C 616.578125 441.292969 612.839844 442.835938 608.460938 442.835938 C 604.09375 442.835938 600.367188 441.292969 597.273438 438.199219 C 594.179688 435.105469 592.632812 431.371094 592.632812 426.988281 C 592.632812 422.625 594.179688 418.894531 597.273438 415.800781 C 600.367188 412.710938 604.09375 411.164062 608.460938 411.164062 C 612.839844 411.164062 616.578125 412.710938 619.667969 415.800781 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 628.105469 442.46875 L 628.105469 411.601562 L 629.851562 411.601562 L 629.851562 440.71875 L 641.617188 440.71875 L 641.617188 442.46875 Z M 628.105469 442.46875 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 662.808594 411.601562 L 664.558594 411.601562 L 664.558594 433.777344 C 664.234375 436.136719 663.253906 438.136719 661.609375 439.78125 C 659.644531 441.746094 657.273438 442.730469 654.492188 442.730469 C 651.699219 442.730469 649.320312 441.746094 647.355469 439.78125 C 645.390625 437.816406 644.40625 435.445312 644.40625 432.664062 L 644.40625 411.601562 L 646.15625 411.601562 L 646.15625 432.664062 C 646.15625 434.953125 646.96875 436.910156 648.597656 438.539062 C 650.226562 440.164062 652.191406 440.980469 654.492188 440.980469 C 656.792969 440.980469 658.753906 440.164062 660.375 438.539062 C 662 436.910156 662.808594 434.953125 662.808594 432.664062 Z M 662.808594 411.601562 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 677.242188 413.347656 L 677.242188 442.464844 L 675.515625 442.464844 L 675.515625 413.347656 L 667.703125 413.347656 L 667.703125 411.601562 L 685.054688 411.601562 L 685.054688 413.347656 Z M 677.242188 413.347656 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 690.160156 442.46875 L 688.417969 442.46875 L 688.417969 411.601562 L 690.160156 411.601562 Z M 690.160156 442.46875 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 710 412.933594 C 706.132812 412.933594 702.820312 414.304688 700.070312 417.054688 C 697.320312 419.808594 695.945312 423.117188 695.945312 426.988281 C 695.945312 430.875 697.320312 434.191406 700.070312 436.945312 C 702.820312 439.695312 706.132812 441.070312 710 441.070312 C 713.886719 441.070312 717.203125 439.695312 719.957031 436.945312 C 722.707031 434.191406 724.082031 430.875 724.082031 426.988281 C 724.082031 423.117188 722.707031 419.808594 719.957031 417.054688 C 717.203125 414.304688 713.886719 412.933594 710 412.933594 M 721.210938 415.800781 C 724.300781 418.894531 725.851562 422.625 725.851562 426.988281 C 725.851562 431.371094 724.300781 435.105469 721.210938 438.199219 C 718.117188 441.292969 714.382812 442.835938 710 442.835938 C 705.636719 442.835938 701.90625 441.292969 698.816406 438.199219 C 695.722656 435.105469 694.175781 431.371094 694.175781 426.988281 C 694.175781 422.625 695.722656 418.894531 698.816406 415.800781 C 701.90625 412.710938 705.636719 411.164062 710 411.164062 C 714.382812 411.164062 718.117188 412.710938 721.210938 415.800781 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 731.785156 411.601562 L 752.304688 440.347656 L 752.304688 411.601562 L 754.054688 411.601562 L 754.054688 442.464844 L 751.367188 442.464844 L 731.328125 414.394531 L 731.328125 442.464844 L 729.582031 442.464844 L 729.582031 411.601562 Z M 731.785156 411.601562 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 758.871094 442.46875 L 758.871094 411.601562 L 760.621094 411.601562 L 760.621094 440.71875 L 772.386719 440.71875 L 772.386719 442.46875 Z M 758.871094 442.46875 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 790.414062 427.164062 L 785.722656 414.21875 L 781.007812 427.164062 Z M 786.617188 411.601562 L 797.8125 442.46875 L 795.980469 442.46875 L 791.046875 428.890625 L 780.375 428.890625 L 775.355469 442.46875 L 773.5 442.46875 L 784.828125 411.601562 Z M 786.617188 411.601562 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 809.210938 440.71875 C 811.492188 440.71875 813.441406 439.90625 815.058594 438.285156 C 816.671875 436.664062 817.480469 434.703125 817.480469 432.402344 C 817.480469 430.101562 816.671875 428.136719 815.058594 426.507812 C 813.441406 424.878906 811.492188 424.066406 809.210938 424.066406 L 802.070312 424.066406 L 802.070312 440.71875 Z M 802.070312 413.324219 L 802.070312 422.320312 L 809.929688 422.320312 C 811.195312 422.1875 812.140625 421.808594 812.769531 421.183594 C 813.65625 420.296875 814.101562 419.210938 814.101562 417.929688 C 814.101562 416.664062 813.652344 415.582031 812.757812 414.679688 C 811.863281 413.777344 810.777344 413.324219 809.515625 413.324219 Z M 813.226562 423.105469 C 814.359375 423.582031 815.398438 424.304688 816.347656 425.265625 C 818.3125 427.230469 819.292969 429.609375 819.292969 432.402344 C 819.292969 435.183594 818.3125 437.554688 816.347656 439.519531 C 814.699219 441.164062 812.699219 442.144531 810.347656 442.46875 L 800.324219 442.46875 L 800.324219 411.601562 L 809.539062 411.601562 C 811.296875 411.601562 812.792969 412.21875 814.023438 413.457031 C 815.25 414.695312 815.863281 416.183594 815.863281 417.929688 C 815.863281 419.679688 815.246094 421.167969 814.011719 422.40625 C 813.75 422.683594 813.488281 422.914062 813.226562 423.105469 "/><path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round" d="M 822.996094 439.78125 C 823.335938 440.113281 823.507812 440.523438 823.507812 441.003906 C 823.507812 441.484375 823.335938 441.890625 822.996094 442.226562 C 822.652344 442.558594 822.25 442.726562 821.78125 442.726562 C 821.304688 442.726562 820.890625 442.558594 820.550781 442.226562 C 820.207031 441.890625 820.035156 441.484375 820.035156 441.003906 C 820.035156 440.523438 820.207031 440.113281 820.550781 439.78125 C 820.890625 439.445312 821.304688 439.277344 821.78125 439.277344 C 822.25 439.277344 822.652344 439.445312 822.996094 439.78125 "/><path fill="#008EED" d="M 639.230469 322.105469 L 639.230469 388.421875 L 662.332031 388.421875 L 662.332031 345.207031 C 662.332031 332.449219 651.988281 322.105469 639.230469 322.105469 "/><path fill="#008EED" d="M 696.796875 322.105469 L 696.796875 388.421875 L 719.898438 388.421875 L 719.898438 345.207031 C 719.898438 332.449219 709.554688 322.105469 696.796875 322.105469 "/><path fill="#008EED" d="M 668.015625 345.207031 L 668.015625 388.421875 L 691.117188 388.421875 L 691.117188 322.105469 C 678.355469 322.105469 668.015625 332.449219 668.015625 345.207031 "/></svg>
+          </div>
+          <p class="hero__lead rv">인솔루션랩은 기업과 공공기관을 대상으로 조직·경영 컨설팅, 진단과<br>코칭, 교육, 과정 개발을 수행하는 HRD·경영 컨설팅 전문 기관입니다.</p>
+          <p class="hero__sub rv">문제 안에서 해법의 본질을 탐구하고, 사람 안에서 변화의 길을 엽니다.</p>
+          <div class="btn-row rv">
+            <a class="btn btn--white" href="contact.html">컨설팅 · 교육 문의<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            <a class="btn btn--ghost-light" href="services.html">사업 영역 보기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="numbers" aria-labelledby="numbers-title" hidden data-ready="false">
+      <!-- 숫자 띠 · 장부로 검증한 값과 기준일 · 셈 범위가 올 때까지 숨김(SOL 2차 결정 5 · Do 후보 8 · 25 · 26 · 27) -->
+      <div class="wrap"><span class="tagline" id="numbers-title">인솔루션랩 실행 지표</span><div class="biz biz--3"><div class="biz__card"><p class="biz__name">함께한 기업 · 기관</p><p class="biz__desc" data-value=""></p><p class="biz__dl">집계 기준일 · 산정 범위</p></div><div class="biz__card"><p class="biz__name">누적 수행 회차</p><p class="biz__desc" data-value=""></p><p class="biz__dl">집계 기준일 · 산정 범위</p></div><div class="biz__card"><p class="biz__name">누적 교육 인원</p><p class="biz__desc" data-value=""></p><p class="biz__dl">집계 기준일 · 산정 범위</p></div></div></div>
+    </section>
+
+    <section class="sec sec--worry" id="biz" aria-labelledby="biz-title">
+      <!-- 12-05 21:5x 소민님 「고객의 고민을 먼저 공감하고 확인하는 칸」 · 문구 Do(05_기록/홈페이지_고객고민회의_20261205/Do_1차.txt) · 배경 연한 파스텔 원(La 1차 안) -->
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div>
+            <span class="tagline rv">현장의 과제</span>
+            <!-- 12-06 05:1x 소민님 고른 글 그대로 · Do 1안 바탕 -->
+            <h2 class="h2 rv" id="biz-title">현장의 고민이 깊어질수록 어디서부터 풀어야 할지 막막해집니다.<br>인솔루션랩은 조직의 기준을 세우고 구성원의 성장을 돕습니다</h2>
+            <p class="rv p2line"><span>직무 기준과 평가 면담, 리더 소통부터 실무 역량과 사내 노하우까지 조직의 고민은 한데 얽혀 있습니다.</span><span>인솔루션랩은 현안을 함께 살피고 통합적 관점을 바탕으로 맞춤형 솔루션을 제시하며 조직과 구성원의 변화와 지속가능한 성장을 지원합니다.</span></p>
+          </div>
+          <a class="btn btn--ghost rv" href="services.html">솔루션 전체 보기</a>
+        </div>
+        <ul class="biz biz--worry" data-rv>
+          <li class="rv"><a class="biz__card" href="services.html#consulting">
+            <span class="biz__no">01 · 조직 · 경영 컨설팅</span>
+            <h3 class="biz__name">업무 기준이 모호해 성과 평가와 온보딩의 실행이 흔들립니다</h3>
+            <p class="biz__desc">직무와 역량 기준이 뚜렷하지 않으면 평가 면담의 설득력이 떨어지고 신규 입사자의 적응도 늦어집니다. 제도를 손보려 해도 현업과 어긋나지 않는 실행 기준을 세우기가 쉽지 않습니다.</p>
+            <p class="biz__how">조직 현황에 맞추어 직무 역량 체계와 인재상, 상시 성과관리와 면담 제도, 온보딩 매뉴얼까지 현장에 맞는 실행 제도를 함께 설계합니다.</p>
+            <span class="biz__go">시스템 설계 상세 보기 →</span>
+            <span class="biz__pic" aria-hidden="true"><img src="img/photo/worry_1.webp" width="800" height="200" alt="" loading="lazy" decoding="async"></span>
+          </a></li>
+          <li class="rv"><a class="biz__card" href="contact.html">
+            <span class="biz__no">02 · 진단과 코칭</span>
+            <h3 class="biz__name">리더와 팀이 겉도는데 정확한 원인을 짚기 어렵습니다</h3>
+            <p class="biz__desc">임원과 핵심인재의 역량을 키우거나 저성과자의 업무 몰입을 높여야 할 때, 현상만 보고 접근하면 대화가 어긋나기 쉽습니다. 팀 안의 소통 갈등 역시 구성원 각자의 성향과 일하는 방식을 객관적으로 읽지 못하면 해법을 찾기 어렵습니다.</p>
+            <p class="biz__how">체계적인 진단과 코칭을 바탕으로 리더와 팀의 맞춤형 행동 변화를 이끕니다.</p>
+            <span class="biz__go">진단 · 코칭 상세 보기 →</span>
+            <span class="biz__pic" aria-hidden="true"><img src="img/photo/worry_2.webp" width="800" height="200" alt="" loading="lazy" decoding="async"></span>
+          </a></li>
+          <li class="rv"><a class="biz__card" href="services.html#education">
+            <span class="biz__no">03 · 기업 교육</span>
+            <h3 class="biz__name">교육은 마쳤는데 현업의 일하는 방식은 그대로입니다</h3>
+            <p class="biz__desc">현업과 동떨어진 내용을 다루면 교육이 끝나는 순간 실행도 멈춥니다. 보안 환경의 제약을 받는 조직에서 AI 실무 전환부터 직무, 리더십, 소통, 영업 역량까지 실제 업무 과제로 풀어내기는 더욱 어렵습니다.</p>
+            <p class="biz__how">직무와 리더십, 소통과 AI 실무, 영업 영역에서 조직의 현업 과제에 맞춘 교육과 워크숍을 운영하고 바로 적용할 실행안을 남깁니다.</p>
+            <span class="biz__go">맞춤 교육 상세 보기 →</span>
+            <span class="biz__pic" aria-hidden="true"><img src="img/photo/worry_3.webp?v=2" width="800" height="200" alt="" loading="lazy" decoding="async"></span>
+          </a></li>
+          <li class="rv"><a class="biz__card" href="services.html#publishing">
+            <span class="biz__no">04 · 과정 개발 및 출판</span>
+            <h3 class="biz__name">현장 노하우를 사내 교육과정과 교재로 남기기 어렵습니다</h3>
+            <p class="biz__desc">우수 인력의 경험과 직무 노하우가 개인의 머릿속에만 머물면 담당자가 바뀔 때마다 업무 품질이 흔들립니다. 조직에 맞는 사내 교육과정과 이러닝 콘텐츠, 실무 교재를 자체 인력만으로 설계하고 집필하기는 쉽지 않습니다.</p>
+            <p class="biz__how">NCS 기반 교육과정과 이러닝 콘텐츠 개발부터 조직 맞춤형 교재 · 매뉴얼 제작, 전문 도서 출간과 칼럼 연재까지 현장 지식을 조직 자산으로 만듭니다.</p>
+            <span class="biz__go">과정 개발 · 출판 보기 →</span>
+            <span class="biz__pic" aria-hidden="true"><img src="img/photo/worry_4.webp?v=2" width="800" height="200" alt="" loading="lazy" decoding="async"></span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="sec dark" aria-labelledby="help-title">
+      <svg class="shapes" aria-hidden="true"><use href="#shapes-dark"/></svg>
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div>
+            <span class="tagline tagline--light rv" id="help-title">맞춤형 통합 솔루션 및 영역별 전문 솔루션</span>
+            <h2 class="h2 rv">조직이 직면한 과제에 맞추어 진단 · 컨설팅 · 교육 · 코칭 등을 통합 설계합니다</h2>
+            <p class="rv">사전 현업 분석을 출발점으로 제도·역량 설계와 현장 실행, 사후 정착까지 전 과정을 책임있게 수행합니다.</p>
+          </div>
+          <a class="btn btn--ghost-light rv" href="services.html">솔루션 전체 보기</a>
+        </div>
+        <ul class="tiles" data-rv>
+          <li class="rv"><a class="tile" href="services.html#consulting">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_custom.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">01</span><h3 class="tile__name">성과관리</h3><p class="tile__desc">목표 수립부터 상시 점검, 평가 면담과 저성과자 관리까지 공정하고 일관된 성과관리 체계를 구축합니다.</p><span class="tag tag--glass">조직 · 경영 컨설팅, 기업 교육</span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#leadership">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_lead.webp?v=2" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">02</span><h3 class="tile__name">리더십 육성</h3><p class="tile__desc">신임 리더부터 임원까지 계층별 역할 기준을 세우고, 진단과 코칭으로 리더십 실행력을 높입니다.</p><span class="tag tag--glass">진단과 코칭, 기업 교육</span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#communication">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_comm.webp?v=2" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">03</span><h3 class="tile__name">조직문화와 조직개발</h3><p class="tile__desc">구성원 간 인식 차이와 갈등을 진단하고, 참여형 워크숍과 제도 설계로 건강한 조직문화를 만듭니다.</p><span class="tag tag--glass">조직 · 경영 컨설팅, 진단과 코칭, 기업 교육</span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#ai">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_ai.webp?v=2" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">04</span><h3 class="tile__name">AI 실무 전환</h3><p class="tile__desc">보안과 사내 계정 환경에 맞춘 프롬프트 설계와 업무 자동화로 부서별 AI 활용 기준을 세웁니다.</p><span class="tag tag--glass">조직 · 경영 컨설팅, 기업 교육, 과정 개발 및 출판</span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#sales">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_sales.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">05</span><h3 class="tile__name">영업 성과</h3><p class="tile__desc">고객 질문 전략과 B2B 제안서 작성, 세일즈 활동관리 체계를 다듬어 현장 영업 역량을 높입니다.</p><span class="tag tag--glass">기업 교육, 과정 개발 및 출판</span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#job">
+            <div class="tile__vis" aria-hidden="true"><img width="1100" height="688" src="img/photo/edu_job.webp?v=2" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><span class="tile__no">06</span><h3 class="tile__name">직무 역량</h3><p class="tile__desc">문제해결과 기획, 보고서와 공문서, 구조화 면접과 고객 응대까지 현업 직무의 기본기를 세웁니다.</p><span class="tag tag--glass">조직 · 경영 컨설팅, 기업 교육, 과정 개발 및 출판</span></div>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec how" aria-label="프로젝트 수행 절차">
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div>
+            <span class="tagline rv">프로젝트 수행 절차</span>
+            <h2 class="h2 rv">인솔루션랩은 고객의 고민을 경청하고 공감하며<br>당면 과제를 성장 동력으로 전환하고 실질적인 변화와 도약을 지원합니다.</h2>
+          </div>
+        </div>
+        <ul class="tiles tiles--4" data-rv>
+          <li class="rv"><a class="tile" href="services.html#program">
+            <div class="tile__vis" aria-hidden="true"><img width="900" height="563" src="img/photo/how_prog.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><h3 class="tile__name">성과로 연결되는 실전 교육 프로그램</h3><p class="tile__desc">현장의 과제를 교육 내용에 그대로 담아, 배운 것을 바로 일에 쓰도록 설계합니다.</p><span class="tile__more">자세히 보기<span class="ico"><svg width="12" height="12"><use href="#arr"/></svg></span></span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#talk">
+            <div class="tile__vis" aria-hidden="true"><img width="900" height="563" src="img/photo/how_talk.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><h3 class="tile__name">전문가의 통찰을 담은 인사이트 강연</h3><p class="tile__desc">변화의 흐름과 조직의 과제를 짚어 주는 강연으로 생각의 방향을 함께 세웁니다.</p><span class="tile__more">자세히 보기<span class="ico"><svg width="12" height="12"><use href="#arr"/></svg></span></span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#workshop">
+            <div class="tile__vis" aria-hidden="true"><img width="900" height="563" src="img/photo/how_work.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><h3 class="tile__name">몰입과 변화를 이끄는 맞춤형 워크숍</h3><p class="tile__desc">참여자가 직접 묻고 답하며 결론을 만드는 워크숍으로 변화를 이끕니다.</p><span class="tile__more">자세히 보기<span class="ico"><svg width="12" height="12"><use href="#arr"/></svg></span></span></div>
+          </a></li>
+          <li class="rv"><a class="tile" href="services.html#coaching">
+            <div class="tile__vis" aria-hidden="true"><img width="900" height="563" src="img/photo/how_coach.webp" alt="" loading="lazy" decoding="async"></div>
+            <div class="tile__body"><h3 class="tile__name">비즈니스 성장을 가속하는 전략 코칭 &amp; 컨설팅</h3><p class="tile__desc">리더와 조직의 과제를 함께 진단하고 실행 구조를 설계합니다.</p><span class="tile__more">자세히 보기<span class="ico"><svg width="12" height="12"><use href="#arr"/></svg></span></span></div>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 12-06 04:5x 소민님 「시그니처 프로그램 글자 위에 여백 없어 여백 간격 만들어」 · padding-top:0 풀어 기본 칸 여백 -->
+    <section class="sec" aria-labelledby="feat-title">
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div><h2 class="h2 rv" id="feat-title">Signature Programs</h2></div>
+          <a class="btn btn--ghost rv" href="services.html#featured">Signature Programs 상세 보기</a>
+        </div>
+        <div class="stack">
+          <article class="scard">
+            <div>
+              <span class="tag tag--glass">직무 · 문제해결</span>
+              <h3>전략적 사고와 문제해결 5단계 · 관점 분석부터 현장 실행까지</h3>
+              <p>현상과 문제를 구분하고 현재 상태와 바라는 상태의 차이를 명확하게 정의하여 바람직한 현장 실행 계획을 도출합니다.</p><p class="hashes"><span>일 풀이 순서</span><span>원인 파고들기</span><span>갈래로 쪼개기</span><span>덜고 더한 대안</span></p>
+              <a class="btn btn--white" href="services.html#featured-01">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_1.webp" alt="" loading="lazy" decoding="async"><span class="kw kw--w kw--lg" style="top:12%;left:10%">관점과 주체</span><span class="kw kw--o" style="top:34%;left:50%;animation-delay:-2s">원인 정의</span><span class="kw kw--s" style="top:52%;left:8%;animation-delay:-4s">목표 수립</span><span class="kw kw--g kw--lg" style="top:70%;left:36%;animation-delay:-1s">방안 구조화</span><span class="kw kw--o" style="top:20%;left:62%;animation-delay:-3s">현장 실행</span></div>
+          </article>
+          <article class="scard">
+            <div>
+              <span class="tag tag--glass">리더십</span>
+              <h3>팀장 「전체는 부분의 합보다 크다 · 고성과 팀을 만드는 팀장 리더십」</h3>
+              <p>고성과 팀의 요소를 팀에 적용하여 협업 구조와 분위기를 점검하고 부족한 지점을 찾아 즉시 실천 가능한 최적의 솔루션을 도출합니다.</p><p class="hashes"><span>팀장 리더십</span><span>심리적 안정감</span><span>포용과 협력</span><span>팀 협업</span></p>
+              <a class="btn btn--white" href="services.html#featured-02">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_2.webp" alt="" loading="lazy" decoding="async"><span class="kw kw--w kw--lg" style="top:12%;left:10%">팀장 리더십</span><span class="kw kw--o" style="top:34%;left:50%;animation-delay:-2s">심리적 안정감</span><span class="kw kw--s" style="top:52%;left:8%;animation-delay:-4s">포용과 협력</span><span class="kw kw--g kw--lg" style="top:70%;left:36%;animation-delay:-1s">팀워크</span></div>
+          </article>
+          <article class="scard">
+            <div>
+              <span class="tag tag--glass">소통</span>
+              <h3>내 말의 영향력을 높이는 조직 내 소통의 기술 · 같은 말, 다른 온도</h3>
+              <p>위치와 세대에 따른 소통 차이를 이해하고 모호한 요청과 전달을 명확한 표현으로 바꿉니다.</p><p class="hashes"><span>설득 화법</span><span>인정과 이어가기</span><span>두괄식 표현</span><span>명확한 업무 요청</span></p>
+              <a class="btn btn--white" href="services.html#featured-03">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_3.webp" alt="" loading="lazy" decoding="async"><span class="kw kw--w kw--lg" style="top:12%;left:10%">같은 말, 다른 온도</span><span class="kw kw--o" style="top:34%;left:50%;animation-delay:-2s">먼저 인정하고 이어 말하기</span><span class="kw kw--s" style="top:52%;left:8%;animation-delay:-4s">두괄식 표현법</span><span class="kw kw--g kw--lg" style="top:70%;left:36%;animation-delay:-1s">목적 기한 산출물 방식</span></div>
+          </article>
+          <article class="scard">
+            <div>
+              <span class="tag tag--glass">면담</span>
+              <h3>목표 수립에서 성과 평가까지, 공정한 평가자를 위한 면담 스킬</h3>
+              <p>목표 수립부터 최종 평가까지 시기별 면담의 목적과 차이를 익히고 면담 흐름과 첫 문장을 준비합니다.</p><p class="hashes"><span>평가자 교육</span><span>목표 수립 면담</span><span>구체적 목표 설정</span><span>행동 사실 기록</span></p>
+              <a class="btn btn--white" href="services.html#featured-04">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_4.webp" alt="" loading="lazy" decoding="async"><span class="kw kw--w kw--lg" style="top:12%;left:10%">목표 수립</span><span class="kw kw--o" style="top:34%;left:50%;animation-delay:-2s">중간 점검</span><span class="kw kw--s" style="top:52%;left:8%;animation-delay:-4s">최종 평가</span><span class="kw kw--g kw--lg" style="top:70%;left:36%;animation-delay:-1s">상황 행동 영향 피드백</span></div>
+          </article>
+<article class="scard">
+            <div>
+              <span class="tag tag--glass">AI 실무</span>
+              <h3>리더를 위한 생성형 AI Driven 성과관리 · 의사결정 · 변화관리</h3>
+              <p>업무 기록 요약과 편향 점검으로 성과 대화를 준비하고 AI 역할 실습으로 성과 관리와 성과 면담 역량을 향상합니다.</p><p class="hashes"><span>리더 AI 활용</span><span>AI 성과관리</span><span>AI 의사결정</span><span>조직 변화관리</span></p>
+              <a class="btn btn--white" href="services.html#featured-05">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="1125" height="900" src="img/photo/feat_5.webp" alt="" loading="lazy" decoding="async">
+              <span class="kw kw--w kw--lg" style="top:12%;left:10%">생성형 AI</span>
+              <span class="kw kw--o" style="top:34%;left:46%;animation-delay:-2s">성과관리</span>
+              <span class="kw kw--s" style="top:52%;left:8%;animation-delay:-4s">변화관리</span>
+              <span class="kw kw--g kw--lg" style="top:70%;left:34%;animation-delay:-1s">의사결정</span>
+            </div>
+          </article>
+<article class="scard">
+            <div>
+              <span class="tag tag--glass">AI 실무</span>
+              <h3>AI 시대 업무분장 리더십 · 배분을 넘어 설계로, <span style="white-space:nowrap">팀 R&amp;R 리디자인</span></h3>
+              <p>팀 업무를 살펴 AI에게 위임할 일과 사람이 맡을 일로 나누는 실무 판단 기준을 세웁니다.</p><p class="hashes"><span>업무 분장 리더십</span><span>팀 역할 설계</span><span>AI 업무 위임</span><span>위임 면담</span></p>
+              <a class="btn btn--white" href="services.html#featured-06">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_6.webp" alt="" loading="lazy" decoding="async">
+              <span class="kw kw--s kw--lg" style="top:14%;left:30%">팀 R&amp;R</span>
+              <span class="kw kw--o" style="top:38%;left:8%;animation-delay:-3s">업무분장</span>
+              <span class="kw kw--w" style="top:50%;left:50%;animation-delay:-1.5s">리디자인</span>
+              <span class="kw kw--g kw--lg" style="top:70%;left:14%;animation-delay:-5s">AI 시대 리더십</span>
+            </div>
+          </article>
+<article class="scard">
+            <div>
+              <span class="tag tag--glass">AI 실무</span>
+              <h3>Gen AI 기반 HR 업무 혁신 실무 · 채용 · 교육 · 성과에서 규정 안내 시스템 구축까지</h3>
+              <p>AI 시대의 인사 업무 변화에 맞춰 활용 기준을 세우고 채용 면접과 교육 기획, 성과 피드백 문서를 생성형 AI 도구를 활용하여 다시 설계 하며 생성형 AI 도구를 활용하여 HR 자동화 시스템을 설계하고 사내 규정 안내 체계를 구축합니다.</p><p class="hashes"><span>인사 AI 활용</span><span>채용 면접 질문</span><span>성과 피드백</span><span>인사 업무 효율화</span></p>
+              <a class="btn btn--white" href="services.html#featured-07">과정 보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+            <div class="scard__vis" aria-hidden="true"><img width="2000" height="700" src="img/photo/feat_7.webp" alt="" loading="lazy" decoding="async">
+              <span class="kw kw--w kw--lg" style="top:12%;left:12%">Gen AI</span>
+              <span class="kw kw--o" style="top:30%;left:56%;animation-delay:-2.5s">채용</span>
+              <span class="kw kw--s" style="top:46%;left:20%;animation-delay:-4.5s">교육</span>
+              <span class="kw kw--o" style="top:58%;left:56%;animation-delay:-1s">평가 규정</span>
+              <span class="kw kw--g kw--lg" style="top:74%;left:10%;animation-delay:-3.5s">안내 봇</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="logos" aria-labelledby="logos-title" hidden data-ready="false">
+      <!-- 값이 오기 전에는 숨김 · 빈칸 글을 화면에 띄우지 않음(SOL 2차 결정 5 · 6) -->
+      <div class="wrap"><div class="sec__head"><h2 class="h2" id="logos-title">함께한 기업 및 기관</h2></div></div>
+    </section>
+
+    <section class="sec" id="reviews" aria-labelledby="reviews-title" hidden data-ready="false">
+      <!-- 값이 오기 전에는 숨김 · 빈칸 글을 화면에 띄우지 않음(SOL 2차 결정 5 · 6) -->
+      <div class="wrap"><div class="sec__head"><h2 class="h2" id="reviews-title">과정 참여 후기</h2></div></div>
+    </section>
+
+
+    <section class="sec gray" aria-labelledby="col-title"><!-- 12-06 05:0x 소민님 「영역 구분을 위해 전문가 칼럼 배경은 수행 실적 톤」 ·  12-06 04:4x 소민님 「전문가 칼럼 글자 위에 여백이 너무 없다」 · 옛 자리의 위 여백 0 풀어 기본 여백 -->
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div>
+            <span class="tagline rv">전문가 칼럼</span>
+            <h2 class="h2 rv" id="col-title">일과 조직을 다시 보는 관점</h2>
+            <p class="rv">인솔루션랩 전문가 그룹이 현장 과제를 풀며 정리한 실무 관점과 기준을 전합니다.</p>
+          </div>
+          <a class="btn btn--ghost rv" href="칼럼/index.html">칼럼 전체보기</a>
+        </div>
+        <!-- 12-06 04:3x 소민님 「가장 먼저 보이는 칼럼 즉 좌측 상단의 칼럼이 칼럼 14가 아닌, 칼럼 1로」 · 댓글 c7efb2cb 「배경 이미지는 기존 이미지 그대로」 · 글과 링크만 01, 그림 col_14 그대로 -->
+        <ul class="ctiles" data-rv>
+          <li class="ctile rv" data-thumb><a href="칼럼/01.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_14.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_01.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_02.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">AI 실무</span><span class="tag">전문가 칼럼 01</span><h3 class="ctile__title">목적지를 정하는 사람, 판정하는 사람</h3><p class="ctile__sub">AI와 일하는 역량은 지시문을 다듬는 기술보다 무엇을 원하는지 정하고 돌아온 결과를 판정하는 눈에서 나온다.</p></div>
+          </a></li>
+          <li class="ctile rv" data-thumb><a href="칼럼/13.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_13.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_03.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_04.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">영업</span><span class="tag">전문가 칼럼 13</span><h3 class="ctile__title">친화력을 흉내 내는 영업은 왜 지치는가</h3><p class="ctile__sub">모든 고객과 살갑게 통하는 만능의 성격은 없으며 지속 가능한 성과는 자신의 선호 환경을 파악해 고유한 역할을 설계하는 일에서 나온다.</p></div>
+          </a></li>
+          <li class="ctile rv" data-thumb><a href="칼럼/10.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_10.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_06.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_07.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">리더십</span><span class="tag">전문가 칼럼 10</span><h3 class="ctile__title">답을 찾기 전에 누구의 문제인지 묻는다</h3><p class="ctile__sub">빠른 해결은 방법을 서두르는 데서가 아니라 서로 다른 시야와 기준을 맞추는 데서 시작된다.</p></div>
+          </a></li>
+          <li class="ctile rv" data-thumb><a href="칼럼/09.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_09.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_11.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_12.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">AI 실무</span><span class="tag">전문가 칼럼 09</span><h3 class="ctile__title">AI 비서는 적어 둔 만큼만 일한다</h3><p class="ctile__sub">일을 나누고 기준을 문서로 쌓고 길잡이를 세운 사람에게 AI는 비로소 비서가 된다.</p></div>
+          </a></li>
+          <li class="ctile rv" data-thumb><a href="칼럼/08.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_08.webp?v=2" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_15.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_16.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">소통</span><span class="tag">전문가 칼럼 08</span><h3 class="ctile__title">경력 입사자의 첫 석 달은 묻는 방식이 결정한다</h3><p class="ctile__sub">새 조직에서 먼저 자리를 잡는 사람은 아는 것을 증명하는 사람이 아니라 모르는 것을 정확하게 묻는 사람이다.</p></div>
+          </a></li>
+          <li class="ctile rv" data-thumb><a href="칼럼/05.html">
+            <div class="ctile__vis" aria-hidden="true">
+              <img width="900" height="563" class="thumb__img is-on" src="img/photo/col_05.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_17.webp" alt="" loading="lazy" decoding="async">
+              <img width="900" height="563" class="thumb__img" src="img/photo/col_01.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="ctile__body"><span class="tag">직무</span><span class="tag">전문가 칼럼 05</span><h3 class="ctile__title">독자는 당신이 한 일이 아니라 남은 거리를 읽는다</h3><p class="ctile__sub">잘 쓴 비즈니스 문서는 지금과 목표 사이의 간격을 숫자로 드러내 독자를 움직이게 한다.</p></div>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 12-06 04:5x 소민님 「수행 실적을 전문가 칼럼 아래로 이동」 -->
+    <section class="sec" id="cases" data-bg="white-0502" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="sec__head" data-rv>
+          <div>
+            <span class="tagline rv">수행 실적</span>
+            <h2 class="h2 rv" id="cases-title">산업·과제별 프로젝트 사례</h2>
+            <p class="rv">기업과 공공기관 현장에서 수행한 주요 컨설팅 및 교육 프로젝트입니다.</p><p class="rv" style="font-size:13px;line-height:1.6;color:#8b919c;margin-top:8px">* 국내 주요 기업과 공공기관을 대상으로 수행한 프로젝트입니다. 고객 정보 보호 원칙에 따라 모든 사례는 익명 처리하여 수록합니다.</p>
+          </div>
+          <a class="btn btn--ghost rv" href="cases.html">사례 더 보기</a>
+        </div>
+        <ul class="cases" data-rv>
+          <li class="case case--wide rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="1100" height="619" class="thumb__img is-on" src="img/photo/case_01_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_01_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_01_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">리더십</span><h3 class="case__title"><a href="cases.html#case-edu-01">리더십 역량 강화 과정</a></h3><span class="tag tag--kw">실행 역량</span><p class="case__task">조직 목표 달성과 실행 역량을 기르는 리더십 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_02_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_02_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_02_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">리더십</span><h3 class="case__title"><a href="cases.html#case-edu-02">리더십 소통 역량 과정</a></h3><span class="tag tag--kw">피드백 역량</span><p class="case__task">효과적인 소통과 피드백 역량을 기르는 리더십 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_03_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_03_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_03_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">리더십 · AI</span><h3 class="case__title"><a href="cases.html#case-edu-03">성과 관리 · 평가 면담 과정</a></h3><span class="tag tag--kw">평가 면담</span><p class="case__task">성과 관리와 평가 면담을 실습 중심으로 익히는 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_04_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_04_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_04_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">직무</span><h3 class="case__title"><a href="cases.html#case-edu-04">보고서 작성 역량 과정</a></h3><span class="tag tag--kw">보고서 구조</span><p class="case__task">핵심 결론과 판단 근거가 한눈에 읽히도록 보고서 구조를 재구성하는 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_05_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_05_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_05_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">소통</span><h3 class="case__title"><a href="cases.html#case-edu-05">비즈니스 협상 역량 과정</a></h3><span class="tag tag--kw">협상 전략</span><p class="case__task">실무 협상 상황을 바탕으로 협상 전략을 익히는 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case case--wide rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="1100" height="619" class="thumb__img is-on" src="img/photo/case_06_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_06_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_06_3.webp?v=2" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">소통</span><h3 class="case__title"><a href="cases.html#case-edu-06">조직문화 워크숍</a></h3><span class="tag tag--kw">실행 합의</span><p class="case__task">소통과 공감을 바탕으로 실행 합의를 만드는 워크숍</p><div class="case__meta"><span class="tag">맞춤형 워크숍</span></div></div>
+          </li>
+          <li class="case case--wide rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="1100" height="619" class="thumb__img is-on" src="img/photo/case_07_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_07_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_07_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">직무</span><h3 class="case__title"><a href="cases.html#case-edu-07">사내강사 양성 과정</a></h3><span class="tag tag--kw">강의 역량</span><p class="case__task">교안 설계부터 진행 실습까지 다루는 강의 역량 워크숍</p><div class="case__meta"><span class="tag">맞춤형 워크숍</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_08_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_08_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_08_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">AI 실무</span><h3 class="case__title"><a href="cases.html#case-edu-08">AI 활용 업무 자동화 과정</a></h3><span class="tag tag--kw">AI 활용 체계</span><p class="case__task">업무 흐름에 맞춰 AI 활용 체계를 설계하는 워크숍</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_09_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_09_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_09_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">AI 실무</span><h3 class="case__title"><a href="cases.html#case-edu-09">AI 활용 업무 혁신 과정</a></h3><span class="tag tag--kw">실무 적용</span><p class="case__task">AI를 활용해 현업 과제를 해결하는 실무 적용 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_10_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_10_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_10_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">영업</span><h3 class="case__title"><a href="cases.html#case-edu-10">AI 활용 영업 역량 과정</a></h3><span class="tag tag--kw">제안 역량</span><p class="case__task">AI를 활용해 영업과 제안 역량을 강화하는 실습 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+          <li class="case rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="760" height="570" class="thumb__img is-on" src="img/photo/case_11_1.webp?v=2" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_11_2.webp?v=2" alt="" loading="lazy" decoding="async">
+              <img width="760" height="570" class="thumb__img" src="img/photo/case_11_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">AI 실무</span><h3 class="case__title"><a href="cases.html#case-edu-11">AI 활용 업무 자동화 과정</a></h3><span class="tag tag--kw">AI 활용 업무 혁신</span><p class="case__task">업무 안내에 활용하는 AI 도구를 직접 설계하는 과정</p><div class="case__meta"><span class="tag">전략 코칭 &amp; 컨설팅</span></div></div>
+          </li>
+          <li class="case case--wide rv" data-thumb>
+            <div class="thumb" aria-hidden="true">
+              <img width="1100" height="619" class="thumb__img is-on" src="img/photo/case_12_1.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_12_2.webp" alt="" loading="lazy" decoding="async">
+              <img width="1100" height="619" class="thumb__img" src="img/photo/case_12_3.webp" alt="" loading="lazy" decoding="async">
+              <div class="thumb__dots"><i class="is-on"></i><i></i><i></i></div>
+            </div>
+            <div class="case__body"><span class="case__kind">AI 실무</span><h3 class="case__title"><a href="cases.html#case-edu-12">생성형 AI 활용 기초 과정</a></h3><span class="tag tag--kw">기초 역량</span><p class="case__task">생성형 AI의 활용 기준과 기초 역량을 익히는 과정</p><div class="case__meta"><span class="tag">실전 교육 프로그램</span></div></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about-gray sec" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="visual visual--about visual--brand" aria-hidden="true">
+          <video class="scene__vid" autoplay muted loop playsinline preload="metadata" poster="img/video/scene_a_poster.jpg" aria-hidden="true"><source src="img/video/scene_a.webm" type="video/webm"><source src="img/video/scene_a.mp4" type="video/mp4"></video>
+          <video class="scene__vid scene__vid--over" autoplay muted loop playsinline preload="metadata" poster="img/video/hero_alt3_poster.jpg" aria-hidden="true"><source src="img/video/hero_alt3.webm" type="video/webm"><source src="img/video/hero_alt3.mp4" type="video/mp4"></video>
+          <div class="brand__words"><span class="brand__w"><b>IN</b></span><span class="brand__w"><b>SOLUTION</b></span><span class="brand__w"><b>LAB</b></span></div>
+          <span class="visual__mark"><img class="visual__ci" src="img/ci/ci_light.svg" alt="" width="293" height="127"></span>
+        </div>
+        <div data-rv>
+          <span class="tagline rv">역량과 방법론</span>
+          <h2 class="h2 rv" id="about-title">문제의 근본원인을 짚어 내재화로 연결하는 IN-framework와 5W 실행 체계</h2>
+          <p class="about__body rv">사전 현업 분석을 바탕으로 조직 과제에 최적화 된 해결안을 설계하고 제안하며, 실행으로 연결합니다.</p>
+          <div class="mv rv">
+            <div class="mv__row"><span class="tag tag--solid">미션</span><p>지속가능한 성과 창출을 목표로 변화와 성장을 돕는 촉매제</p></div>
+            <div class="mv__row"><span class="tag">비전</span><p>조직과 구성원의 본질적 변화에 집중하여 지속가능한 성장을 함께 만들어가는 최적의 파트너</p></div>
+            <div class="mv__row"><span class="tag">사전 진단과 맞춤 설계</span><p>현업 과제와 사전 설문 결과를 반영하여 조직 환경에 맞는 실습 소재를 설계합니다.</p></div>
+            <div class="mv__row"><span class="tag">실전형 워크숍과 현장 산출물</span><p>퍼실리테이션과 역할 실습, 실전 시뮬레이션으로 현장 적용도를 높이고 의사결정과 업무에 바로 활용하는 기준 문서와 매뉴얼을 완성합니다.</p></div>
+            <div class="mv__row"><span class="tag">보안 · 시스템 환경 맞춤 설계 및 지원</span><p>기관과 기업의 사내 보안 규정 및 보안망·업무 도구 여건 및 시스템 환경을 반영해 실무 적용 방식을 설계하고, 프로젝트 종료 후에도 현장 적용이 가능하도록 지원합니다.</p></div>
+          </div>
+          <div class="btn-row rv">
+            <a class="btn" href="about.html">인솔루션랩 소개<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="fw-title">
+      <div class="wrap">
+        <div class="fw">
+          <div class="fw__grid">
+            <div data-rv>
+              <span class="tagline rv">IN-framework</span>
+              <h2 class="h2 rv" id="fw-title">본질에 집중하는 인솔루션랩의 실천 원칙</h2>
+              <p class="fw__lead rv">기술이 아무리 빠르게 변화해도 성과를 완성하는 마지막 열쇠는 사람과 본질에 있습니다.<br>사명(社名)에 새겨진 글자는 인솔루션랩이 고객과 마주하는 실천 나침반입니다.</p>
+              <ul class="fw__list">
+                <li class="fw__item rv"><span class="fw__char" aria-hidden="true">仁</span><div><h3 class="fw__name"><span class="tag">WHY</span></h3><p>타인을 존중하고 바르게 행동하는 덕의 기초.<br>왜 이 일을 하는지 존재 이유(WHY)를 깊이 물어 신뢰를 쌓습니다.</p></div></li>
+                <li class="fw__item rv"><span class="fw__char" aria-hidden="true">人</span><div><h3 class="fw__name"><span class="tag">WHAT</span></h3><p>사람을 중심에 두고 사람을 위해 푼다는 원칙.<br>인간 중심의 통찰로 장기적 목표(WHAT)를 설계하고 포용합니다.</p></div></li>
+                <li class="fw__item rv"><span class="fw__char" aria-hidden="true">因</span><div><h3 class="fw__name"><span class="tag">HOW</span></h3><p>모든 문제는 그 안에 스스로 해결책을 품고 있다는 신념.<br>문제의 뿌리(HOW)를 직시하며 주도적이고 조화로운 혁신을 만듭니다.</p></div></li>
+              </ul>
+              <div class="fw__foot rv">
+                <p>IN-framework는 인솔루션랩이 일하는 철학적 기반입니다. 인솔루션랩의 5W 방법론은 현업 진단부터 실행과 성과 정착까지 단계별로 수행하는 문제 해결 기준입니다.</p>
+                <p>실행 방법론 · 5W 문제 해결 체계(WHO · WHY · WHAT · HOW · GROW)</p>
+                <a class="btn btn--ghost" href="about.html#5w">실행 방법론 보기</a>
+              </div>
+            </div>
+            <div class="scene scene--fw"><video class="scene__vid" autoplay muted loop playsinline preload="metadata" poster="img/video/scene_b_poster.jpg" aria-hidden="true"><source src="img/video/scene_b.webm" type="video/webm"><source src="img/video/scene_b.mp4" type="video/mp4"></video><svg class="fw__dia" viewBox="0 0 400 400" role="img" aria-label="仁 · 人 · 因 글자가 insolution lab. 을 둘러싼 도식">
+              <defs><filter id="fwsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0B1F3A" flood-opacity=".22"/></filter></defs>
+              <circle class="fw__ring" cx="200" cy="200" r="176" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.5" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <g stroke="rgba(255,255,255,.6)" stroke-width="1.5"><line x1="171.1" y1="126.3" x2="121.9" y2="211.7"/><line x1="151.0" y1="262.0" x2="249.0" y2="262.0"/><line x1="278.1" y1="211.7" x2="228.9" y2="126.3"/></g>
+              <rect x="122" y="154" width="156" height="44" rx="22" fill="none" stroke="#fff" stroke-width="2.5" filter="url(#fwsh)"/>
+              <text x="200" y="182" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">insolution lab.</text>
+              <g class="fw__node"><circle cx="200" cy="76" r="58" fill="none" stroke="#fff" stroke-width="2.5" filter="url(#fwsh)"/><text x="200" y="82" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">仁</text><text x="200" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1">WHY</text></g>
+              <g class="fw__node"><circle cx="93" cy="262" r="58" fill="none" stroke="#fff" stroke-width="2.5" filter="url(#fwsh)"/><text x="93" y="268" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">人</text><text x="93" y="296" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1">WHAT</text></g>
+              <g class="fw__node"><circle cx="307" cy="262" r="58" fill="none" stroke="#fff" stroke-width="2.5" filter="url(#fwsh)"/><text x="307" y="268" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">因</text><text x="307" y="296" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff" letter-spacing="1">HOW</text></g>
+            </svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:0" aria-labelledby="quote-title">
+      <div class="wrap quotes">
+        <span class="tagline" id="quote-title">인솔루션랩의 실행 원칙</span>
+        <div class="qslider" id="qslider" aria-live="polite">
+          <div class="qslide is-on" role="group" aria-roledescription="넘김 칸" aria-label="1 / 2">
+            <blockquote>「인솔루션랩은 정형화된 해답과 지식의 전달을 지양하고, 조직 고유의 맥락에서 실행 가능한 답을 도출합니다.<br>현장의 치열한 맥락을 경청하고 동행하며 신뢰의 역사를 함께 씁니다.」</blockquote>
+          </div>
+          <div class="qslide" role="group" aria-roledescription="넘김 칸" aria-label="2 / 2">
+            <blockquote class="q-in">「인솔루션랩은 획일화된 기성 커리큘럼을 그대로 적용하지 않고,<br>고객사의 산업 특성과 조직 현안에 맞춘 고유한 해결 체계 설계를 바탕으로<br>매 프로젝트마다 현업 진단 결과를 반영해 솔루션을 새롭게 구성하여 제시합니다.<br>현업에서 바로 작동하는 실행 도구와 실질적인 결과물로 책임을 다합니다.」</blockquote>
+          </div>
+        </div>
+        <div class="qctl">
+          <button class="qbtn" type="button" data-q="-1" aria-label="앞 말"><svg width="16" height="16" style="transform:rotate(180deg)"><use href="#arr"/></svg></button>
+          <div class="qdots" role="tablist"><button class="qdot is-on" type="button" aria-label="1번 말"></button><button class="qdot" type="button" aria-label="2번 말"></button></div>
+          <button class="qbtn" type="button" data-q="1" aria-label="다음 말"><svg width="16" height="16"><use href="#arr"/></svg></button>
+          <button class="mpause" type="button" data-pause="quotes" aria-pressed="false" aria-label="지키는 말 넘김 멈춤">멈춤</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec books" style="padding-top:0" aria-labelledby="books-title">
+      <div class="wrap sec__head" data-rv>
+        <div>
+          <span class="tagline rv">연구와 출판</span>
+          <h2 class="h2 rv" id="books-title">과정 개발 및 출판으로 축적한 현장 지식</h2>
+          <p class="rv">인솔루션랩의 과정 개발과 연구 · 출판 아카이브입니다. 공저 출간 도서와 학술 연구, NCS 기반 과정 개발 내용을 한곳에 모았습니다.</p>
+        </div>
+        <a class="btn btn--ghost rv" href="insights.html#books">연구와 출판 보기</a>
+      </div>
+      <div class="marquee marquee--slow" aria-label="공저 도서 목록">
+        <div class="marquee__track">
+          <ul class="marquee__list" id="covers">
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="AI 리더십 2.0"></a><b>AI 리더십 2.0</b><span>에릭스토리 · 2026 · 공저</span></li>
+            <li class="cover cover--l"><a class="cover__link" href="insights.html#books" aria-label="경험의 역습"></a><b>경험의 역습</b><span>에릭스토리 · 2026 · 공저</span></li>
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="생각의 반격"></a><b>생각의 반격</b><span>에릭스토리 · 2026 · 공저 · KASIA Crew</span></li>
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="AI 시대 임원 역할"></a><b>AI 시대 임원 역할</b><span>에릭스토리 · 2026 · 공저</span></li>
+            <li class="cover cover--l"><a class="cover__link" href="insights.html#books" aria-label="AI 대전환 시대, 나는 리더"></a><b>AI 대전환 시대, 나는 리더</b><span>에릭스토리 · 2025 · 공저</span></li>
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="AI 대전환 시대, Who am I"></a><b>AI 대전환 시대, Who am I</b><span>에릭스토리 · 2025 · 공저</span></li>
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="코칭 레볼루션"></a><b>코칭 레볼루션</b><span>에릭스토리 · 2024 · 공저</span></li>
+            <li class="cover"><a class="cover__link" href="insights.html#books" aria-label="리더십 트랜스포메이션"></a><b>리더십 트랜스포메이션</b><span>밥북 · 2022 · 공저</span></li>
+            <li class="cover cover--l"><a class="cover__link" href="insights.html#books" aria-label="나를 바꾼 프랭클린 플래너"></a><b>나를 바꾼 프랭클린 플래너</b><span>바다출판사 · 2007</span></li>
+          </ul>
+          <ul class="marquee__list" aria-hidden="true" id="covers-copy"></ul>
+        </div>
+      </div>
+      <div class="wrap">
+        <!-- 12-06 04:3x 소민님 「연도 강조할 필요 없어 알약 처리 하지 말고 … 발표 우측에 · 2015, … 개발 우측에 · 2019 ~ 2021」 -->
+        <ul class="records" data-rv>
+          <li class="record rv"><b>직무 매뉴얼화가 조직학습역량에 미치는 영향 연구</b><span>한국인사조직학회 추계학술대회 발표 · 2015</span></li>
+          <li class="record rv"><b>L3 영업전문가 과정(국가 인증 NCS 기반 자격 과정)</b><span>과정 개발 및 평가 프로그램 개발 · 2019 ~ 2021</span></li>
+        </ul>
+      </div>
+    </section>
+
+        <section class="sec" id="notice" aria-labelledby="notice-title" hidden data-ready="false">
+      <!-- 값이 오기 전에는 숨김 · 빈칸 글을 화면에 띄우지 않음(SOL 2차 결정 5 · 6) -->
+      <div class="wrap"><div class="sec__head"><h2 class="h2" id="notice-title">인솔루션랩 주요 소식</h2><p class="lead">인솔루션랩의 신규 과정 소식과 주요 안내 사항을 전합니다.</p></div></div>
+    </section>
+
+
+    <section class="sec--band" aria-labelledby="plan-title">
+      <div class="wrap">
+        <div class="band">
+          <svg class="shapes" aria-hidden="true"><use href="#shapes-dark"/></svg>
+          <div class="band__in" data-rv>
+            <h2 class="rv" id="plan-title">2027년 조직 진단 · 컨설팅 · 교육 계획을 검토 중이십니까?</h2>
+            <div class="rv">
+              <p>직무 · 리더십 · 소통 · AI 실무 · 영업 분야의 2027년 핵심 솔루션을 제시합니다.</p>
+              <ul class="band__new"><li><a href="services.html#job-16">실행으로 연결하는 회의 설계와 회의 퍼실리테이션</a></li><li><a href="services.html#job-19">공정 채용을 위한 구조화 면접(BEI) 면접관 교육</a></li><li><a href="services.html#leadership-08">「버크만으로 보는 임원 리더십 · 진정성으로 영향력을 발휘하는 리더」</a></li><li><a href="services.html#ai-09">나만의 AI 비서 설계</a></li><li><a href="services.html#sales-08">핵심 고객 관리</a></li><li><a href="services.html#sales-09">영업 노하우 매뉴얼화 워크숍</a></li><li><a href="services.html#sales-10">영업 리더의 성과 코칭과 활동 피드백</a></li></ul>
+              <a class="btn btn--white" href="contact.html?topic=2027%20%EA%B5%90%EC%9C%A1%20%EC%86%8C%EA%B0%9C%EC%84%9C%20%EC%8B%A0%EC%B2%AD#form">2027 교육 소개서 신청<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec news" id="newsletter" aria-labelledby="news-title">
+      <div class="wrap news__grid" data-rv>
+        <div class="rv">
+          <span class="tag tag--solid">소식지</span>
+          <h2 class="h2" id="news-title">인솔루션랩의 새 소식과 칼럼을 전합니다.</h2>
+        </div>
+        
+        <form class="rv" id="newsletter-form" action="https://formsubmit.co/4e343f9a73a4b261f4983a0391de0d95" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="[인솔루션랩 홈페이지] 소식지 구독 신청">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="thanks.html?type=news">
+          <input type="text" name="_honey" class="hp" tabindex="-1" aria-hidden="true" autocomplete="off">
+          <p class="form__err" role="alert" tabindex="-1" hidden>전송 중 오류가 발생했습니다. 작성하신 내용은 유지되오니 잠시 후 다시 시도해 주시거나, <a href="mailto:insolutionlab@insolutionlab.com?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D">insolutionlab@insolutionlab.com</a> 으로 직접 보내 주십시오.</p>
+          <div class="form__row">
+            <label class="sr-only" for="news-name">성함</label>
+            <input type="text" id="news-name" name="성함" placeholder="성함" required autocomplete="name">
+            <label class="sr-only" for="news-email">이메일 주소</label>
+            <input type="email" id="news-email" name="이메일 주소" placeholder="이메일 주소" required autocomplete="email" inputmode="email">
+            <button class="btn" type="submit">받기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></button>
+          </div>
+          <label class="form__check"><input type="checkbox" name="소식지 수신 및 개인정보 수집 동의" value="동의함" required><span><b>동의함(필수)</b> · 수집 항목(성명, 이메일 주소), 수집 목적(인솔루션랩 소식지 및 전문가 칼럼 정기 발송),<br>보유 기간(구독을 해지하실 때까지 보관하고, 해지하시면 바로 지웁니다). 발송 주기: 월 1~2회<br><a href="privacy.html">개인정보 처리방침 전문 보기</a></span></label>
+        </form>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="waves" aria-hidden="true">
+        <svg class="w1" viewBox="0 0 2880 280" preserveAspectRatio="none"><path d="M0 170 C 240 110 480 110 720 170 S 1200 230 1440 170 S 1920 110 2160 170 S 2640 230 2880 170 V280 H0Z" fill="#E8EEF7"/></svg>
+        <svg class="w2" viewBox="0 0 2880 280" preserveAspectRatio="none"><path d="M0 210 C 240 170 480 250 720 210 S 1200 170 1440 210 S 1920 250 2160 210 S 2640 170 2880 210 V280 H0Z" fill="#D6E1F0"/></svg>
+      </div>
+      <div class="wrap">
+        <div class="cta" data-rv>
+          <svg class="shapes" aria-hidden="true"><use href="#shapes-dark"/></svg>
+          <h2 class="rv" id="closing-title">우리 조직의 과제와 변화, 인솔루션랩과 함께 설계하십시오</h2>
+          <p class="rv">해결하려는 현안과 대상, 일정을 남겨 주시면 인솔루션랩이 조직 환경에 맞는 컨설팅과 교육 실행 구조를 제안합니다.</p>
+          <div class="btn-row rv">
+            <a class="btn btn--white" href="contact.html">교육 · 컨설팅 맞춤 제안 요청하기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html" aria-label="인솔루션랩 홈"><img class="logo__ci" src="img/ci/ci_light.svg" alt="인솔루션랩 INSOLUTIONLAB." width="293" height="127"></a>
+          <p>HRD · 경영 컨설팅 전문 기관 인솔루션랩</p>
+          <dl class="footer__biz">
+            <div><dt>상호</dt><dd>인솔루션랩(INSOLUTION LAB.)</dd></div>
+            <div><dt>대표</dt><dd>이소민</dd></div>
+            <div><dt>사업자등록번호</dt><dd>256-75-00315</dd></div>
+            <div><dt>개인정보 보호책임자</dt><dd>이소민</dd></div>
+          </dl>
+        </div>
+        <div>
+          <p class="footer__title">회사 소개</p>
+          <ul><li><a href="about.html#overview">회사 개요</a></li><li><a href="about.html#framework">IN-framework</a></li><li><a href="about.html#people">전문가 그룹</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__title">사업 영역</p>
+          <ul><li><a href="services.html#consulting">조직 · 경영 컨설팅</a></li><li><a href="services.html#education">기업 교육</a></li><li><a href="services.html#publishing">과정 개발 및 출판</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__title">수행 실적 · Lab. Archive</p>
+          <ul><li><a href="cases.html">수행 실적</a></li><li><a href="칼럼/index.html">전문가 칼럼</a></li><li><a href="insights.html#books">연구와 출판</a></li><li><a href="privacy.html">개인정보 처리방침</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__title">문의</p>
+          <ul><li><a href="mailto:insolutionlab@insolutionlab.com?subject=%5B%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D">insolutionlab@insolutionlab.com</a></li></ul>
+          <a class="btn btn--small btn--white" href="contact.html">문의하기</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 인솔루션랩(INSOLUTION LAB.) · 사업자등록번호 256-75-00315</span>
+        <a href="privacy.html">개인정보 처리방침</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* 머리 줄 · 첫 화면 위에서는 투명 · 내리면 숨고 올리면 흰 바탕으로 나옴 */
+      var nav = document.getElementById('nav');
+      var lastY = window.scrollY;
+      function onScroll() {
+        var y = window.scrollY;
+        if (nav.classList.contains('is-open')) { lastY = y; return; }
+        nav.classList.toggle('is-solid', y > 40);
+        nav.classList.toggle('is-hidden', y > 300 && y > lastY + 2);
+        if (y < lastY - 2) nav.classList.remove('is-hidden');
+        lastY = y;
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* 좁은 화면 메뉴 */
+      var burger = nav.querySelector('.burger');
+      burger.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        burger.setAttribute('aria-expanded', open);
+        burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+        if (!open) onScroll();
+      });
+      nav.querySelectorAll('.menu__link[aria-controls]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var d = document.getElementById(b.getAttribute('aria-controls'));
+          var open = d.classList.toggle('is-open');
+          b.setAttribute('aria-expanded', open);
+        });
+      });
+
+      /* 글줄 차례 등장 */
+      var groups = document.querySelectorAll('[data-rv]');
+      groups.forEach(function (g) {
+        g.querySelectorAll('.rv').forEach(function (el, i) { el.style.transitionDelay = (0.3 + 0.12 * i).toFixed(2) + 's'; });
+      });
+      if (reduce || !('IntersectionObserver' in window)) {
+        document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('in'); });
+      } else {
+        var io = new IntersectionObserver(function (ents) {
+          ents.forEach(function (e) {
+            if (e.isIntersecting) {
+              e.target.querySelectorAll('.rv').forEach(function (el) { el.classList.add('in'); });
+              if (e.target.classList.contains('rv')) e.target.classList.add('in');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        groups.forEach(function (g) { io.observe(g); });
+        document.querySelectorAll('.rv').forEach(function (el) { if (!el.closest('[data-rv]')) io.observe(el); });
+      }
+
+      /* 대문 글귀 열림 · 글귀가 들어온 뒤 윗덩이는 위로, 아랫덩이는 아래로 열리며 흐려지고 가운데서 insolution lab. 이 선명해지며 커짐 · 몇 초 뒤 닫히고 되풀이 */
+      var split = document.getElementById('split');
+      if (split && !reduce) {
+        /* 로고는 두 덩이 사이의 중점에 둠(윗덩이가 두 줄로 접혀도 틈 가운데에 오도록) */
+        var pa = split.querySelector('.split__a'), pb = split.querySelector('.split__b'), lg = split.querySelector('.split__logo');
+        /* 아랫문장은 글자 수가 적어 글자 크기 · 자간을 키워 윗문장과 가로 폭을 맞춤(상자 폭을 넘지 않게) */
+        var ta = pa.querySelector('.split__t'), tb = pb.querySelector('.split__t');
+        window.splitFit = function () { fit(); };
+        function fit() {
+          pb.style.fontSize = ''; pb.style.letterSpacing = '';
+          var box = split.clientWidth, aw = Math.min(ta.getBoundingClientRect().width, box), bw = tb.getBoundingClientRect().width;
+          if (bw < aw) {
+            var fs = parseFloat(getComputedStyle(pb).fontSize) * (aw / bw);
+            pb.style.fontSize = fs + 'px';
+            var bw2 = tb.getBoundingClientRect().width;
+            if (bw2 > box) { pb.style.fontSize = (fs * box / bw2 * .995) + 'px'; bw2 = tb.getBoundingClientRect().width; }
+            var diff = aw - bw2, n = tb.textContent.length - 1;
+            if (diff > 0 && n > 0) pb.style.letterSpacing = (diff / n) + 'px';
+          }
+        }
+        function place() { var mid = (pa.offsetTop + pa.offsetHeight + pb.offsetTop) / 2; lg.style.top = mid + 'px'; }
+        function layout() { fit(); place(); }
+        layout(); window.addEventListener('resize', layout);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+        function later(fn, ms) { setTimeout(function () { if (document.hidden || window.__heroPaused) { later(fn, 1200); return; } fn(); }, ms); }
+        /* 열림 5.5초 → 열린 채 0.8초(2026-11-22 · 3.5초에서 아주 잠깐으로) → 닫힘 5.5초(로고 사라짐과 문장 닫힘이 같은 순간 · CSS --dur 와 같은 값) → 1.5초 쉼 → 되풀이 */
+        /* 12-06 14:4x 소민님 「CI 등장 후 잉크 번지는 효과 수채화 효과 그대로 유지 · CI가 사라지는 효과는 없애 · CI가 크고 선명하게 유지되는 상태에서 5초간 정지(번짐은 계속) · 5초 지나면 자연스럽게 회색 배경으로 반전되면서 두번째 글자 등장 · 회색에서 네이비 넘어가는 것도 동일」 · 열림 5.5초 → CI 선명하게 5초 → 반전 시작(window.heroWash) → 3초 뒤 잉크가 글자 자리를 덮고 제목이 바뀐 다음 둘째 제목이 모여 들어옴(CI 는 작아지거나 흐려지지 않고 그 자리에서 2.4초 동안 옅어짐) → 제목 3.5초 → 되풀이 */
+        window.__splitDrives = true;
+        /* 12-06 15:3x 소민님 「로고 페이드 아웃된 이후에 다음 글자 떠야지 · 겹친 상태 그대로 두는데」 · CI 가 떠 있는 동안 제목은 불투명도 0(흐린 글자도 안 보임) · CI 선명 5초 → 반전 시작 → 1.5초 뒤 CI 페이드 아웃 1.6초(작아짐 · 흐려짐 없음) → 다 사라진 0.2초 뒤에만 글자가 모여 떠오름 → 글자 4초 → 되풀이 */
+        function open() { place(); split.classList.remove('is-leave'); split.classList.add('is-hush'); setTimeout(function () { split.classList.add('is-open'); split.classList.remove('is-hush'); }, 900); later(turn, 900 + 5500 + 5000); } /* 글자를 먼저 0.9초 안에 다 감춘 뒤 로고를 띄움 */
+        function turn() { if (window.heroWash) window.heroWash(); later(fade, 1500); }
+        function fade() { split.classList.add('is-leave'); setTimeout(function () { split.classList.remove('is-open'); setTimeout(function () { split.classList.remove('is-leave'); }, 600); later(open, 5500 + 4000); }, 1800); }
+        later(open, 1500);
+      }
+
+      /* 실천 사례 썸네일 · 그림이 천천히 바뀌고(크로스페이드 + 느린 확대) 마우스를 올리면 다음 그림으로 넘어감 */
+      document.querySelectorAll('[data-thumb]').forEach(function (card, n) {
+        var imgs = card.querySelectorAll('.thumb__img');
+        var dots = card.querySelectorAll('.thumb__dots i');
+        var cur = 0, timer;
+        function show(i) {
+          cur = (i + imgs.length) % imgs.length;
+          imgs.forEach(function (im, k) { im.classList.toggle('is-on', k === cur); });
+          dots.forEach(function (d, k) { d.classList.toggle('is-on', k === cur); });
+        }
+        function start() { if (reduce) return; clearInterval(timer); timer = setInterval(function () { if (!document.hidden && !window.__casesPaused) show(cur + 1); }, 5200 + (n % 4) * 900); }
+        card.addEventListener('mouseenter', function () { show(cur + 1); start(); });
+        card.addEventListener('focusin', function () { show(cur + 1); start(); });
+        if (!reduce) setTimeout(start, (n % 6) * 700);
+      });
+
+      /* 저서 표지 띠 · 뒤 묶음은 앞 묶음을 복사 */
+      var covers = document.getElementById('covers'), copy = document.getElementById('covers-copy');
+      if (covers && copy) { copy.innerHTML = covers.innerHTML; copy.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; }); }
+
+      /* 지키는 말 넘김 · 7초마다 */
+      var slides = document.querySelectorAll('.qslide');
+      var qdots = document.querySelectorAll('.qdot');
+      var qcur = 0, qtimer;
+      function go(n) {
+        qcur = (n + slides.length) % slides.length;
+        slides.forEach(function (s, i) { s.classList.toggle('is-on', i === qcur); });
+        qdots.forEach(function (d, i) { d.classList.toggle('is-on', i === qcur); d.setAttribute('aria-selected', i === qcur); });
+      }
+      function auto() { if (reduce || !slides.length) return; clearInterval(qtimer); qtimer = setInterval(function () { if (!window.__quotesPaused) go(qcur + 1); }, 7000); }
+      document.querySelectorAll('.qbtn').forEach(function (b) { b.addEventListener('click', function () { go(qcur + parseInt(b.dataset.q, 10)); auto(); }); });
+      qdots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); auto(); }); });
+      auto();
+
+      /* 멈춤 · 다시 재생 단추(2026-11-29 합의 회의 묶음 25) */
+      document.querySelectorAll('[data-pause]').forEach(function (b) {
+        var key = b.getAttribute('data-pause'), flag = '__' + key + 'Paused', base = b.getAttribute('aria-label');
+        b.addEventListener('click', function () {
+          var on = !window[flag]; window[flag] = on;
+          b.setAttribute('aria-pressed', on); b.textContent = on ? '다시 재생' : '멈춤';
+          b.setAttribute('aria-label', on ? base.replace('멈춤', '다시 재생') : base.replace('다시 재생', '멈춤'));
+          if (key === 'hero') { var hero = b.closest('.hero'); hero.classList.toggle('is-paused', on); hero.querySelectorAll('.hero__video').forEach(function (hv) { if (on) hv.pause(); else if (hv.classList.contains('is-live')) hv.play(); }); var sp = document.getElementById('split'); if (on && sp) sp.classList.remove('is-open'); }
+        });
+      });
+    })();
+  </script>
+  <script>
+    /* 대문 소식지 양식 · 빈 칸 · 잘못된 메일 · 동의 안 함이면 막고 그 칸으로 초점 · 성공 응답일 때만 감사 쪽 · 실패하면 안내 · 보내는 동안 잠금 */
+    (function () {
+      var f = document.getElementById('newsletter-form'); if (!f) return;
+      var btn = f.querySelector('button[type="submit"]'), err = f.querySelector('.form__err'), to = f.querySelector('input[name="_next"]');
+      var base = location.href.replace(/[#?].*$/, '').replace(/[^\/]*$/, '');
+      to.value = base + to.getAttribute('value');
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!f.checkValidity()) { f.reportValidity(); var first = f.querySelector(':invalid'); if (first) first.focus(); return; }
+        if (btn.disabled) return;
+        btn.disabled = true; btn.setAttribute('aria-busy', 'true'); err.hidden = true;
+        function fail() { btn.disabled = false; btn.removeAttribute('aria-busy'); err.hidden = false; err.focus(); }
+        f.submit();
+      });
+    })();
+  </script>
+  <script>
+    /* 머리 메뉴 키보드 · Esc 로 접고 초점을 단추로 돌림 · 목록 밖으로 나가면 접음 · 같은 쪽 고리를 누르면 폰 메뉴를 접음(2026-11-29 합의 회의 묶음 80 · 81) */
+    (function () {
+      var nav = document.getElementById('nav'); if (!nav) return;
+      var burger = nav.querySelector('.burger');
+      function closeDrop(b) { var d = document.getElementById(b.getAttribute('aria-controls')); if (d) d.classList.remove('is-open'); b.setAttribute('aria-expanded', 'false'); }
+      function closeDrops() { nav.querySelectorAll('.menu__link[aria-controls]').forEach(closeDrop); }
+      function closeMenu() { if (!nav.classList.contains('is-open')) return; nav.classList.remove('is-open'); if (burger) { burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', '메뉴 열기'); } }
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        var open = nav.querySelector('.menu__link[aria-expanded="true"]');
+        if (open) { closeDrops(); open.focus(); return; }
+        if (nav.classList.contains('is-open')) { closeMenu(); if (burger) burger.focus(); }
+      });
+      nav.querySelectorAll('.menu__item').forEach(function (li) {
+        li.addEventListener('focusout', function (e) {
+          if (li.contains(e.relatedTarget)) return;
+          var b = li.querySelector('.menu__link[aria-controls]');
+          if (b && b.getAttribute('aria-expanded') === 'true') closeDrop(b);
+        });
+      });
+      nav.addEventListener('focusout', function (e) { if (e.relatedTarget && !nav.contains(e.relatedTarget)) closeMenu(); });
+      nav.querySelectorAll('#menu a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          var u = new URL(a.href, location.href);
+          if (u.pathname === location.pathname && u.hash) { closeDrops(); closeMenu(); }
+        });
+      });
+    })();
+  </script>
+<script>
+  /* 대문 전환 · 남색 8초 → 글씨 가운데서 회색 원이 둥글게 퍼지며 물듦 → 회색 8초 → 남색 원이 퍼짐 · 무한 */
+  (function () {
+    var hero = document.querySelector('.hero'); if (!hero) return;
+    var ink = hero.querySelector('.ink'), drips = hero.querySelector('.drips'), split = document.getElementById('split');
+    var nav = document.querySelector('.nav');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var HOLD = 8000, DUR = 16000, FEATHER = 520, gray = false; /* 12-06 02:0x 소민님 「아주 서서히 우아하게 매우 느리게 물드는」 · 4.2초 → 16초 */
+    var C = { gray: ['243,244,246', '207,225,248', .88], navy: ['11,31,58', '91,143,216', .86] };
+    var vid = hero.querySelector('.hero__video');
+    if (vid && reduce) { vid.removeAttribute('autoplay'); vid.pause(); }
+    var DOTS = { navy: ['127,178,240', '163,184,245', '255,255,255'], gray: ['120,170,235', '160,180,245', '246,190,150'] };
+    function stopped() { return document.hidden || hero.classList.contains('is-paused'); }
+    function targets() {
+      var list = [split, hero.querySelector('.hero__lead'), hero.querySelector('.hero__sub'), hero.querySelector('.hero__topics-label'), hero.querySelector('.mpause')];
+      Array.prototype.push.apply(list, hero.querySelectorAll('.btn-row .btn'));
+      return list.filter(Boolean);
+    }
+    /* 12-05 22:5x 소민님 「[문제가 풀리는 순간, 조직의 일하는 방식과 성과가 달라집니다] 이 문구는 회색 배경일 때 활용하고, 남색일 때는 [조직의 과제를 진단하고 현장 최적화 솔루션을 설계합니다.] 반영해」 */
+    var TITLE = { navy: ['깊이 있게 진단하고', '현업에 꼭 맞는 해법을 설계합니다'], gray: ['깊이 있게 진단하고', '현업에 꼭 맞는 해법을 설계합니다'] }; /* 12-06 15:2x 소민님 「대문 글자 크기 현재의 3/4 수준으로 축소 · 깊이 있게 진단하고 / 현업에 꼭 맞는 해법을 설계합니다 · 문제가 풀리는 순간 … 삭제」 · 「네이비 그레이 다 같은 문구로 해」 */
+    function swapTitle(toGray) {
+      var ts = split ? split.querySelectorAll('.split__t') : []; if (ts.length < 2) return;
+      var w = toGray ? TITLE.gray : TITLE.navy; if (ts[0].textContent === w[0]) return;
+      split.classList.add('is-swap');
+      setTimeout(function () { ts[0].textContent = w[0]; ts[1].textContent = w[1]; if (window.splitFit) window.splitFit(); split.classList.remove('is-swap'); }, 260);
+    }
+    function setLight(el, on) { if (el === nav) document.body.classList.toggle('hero-light', on); else el.classList.toggle('is-l', on); if (el === split) swapTitle(on); }
+    function ease(t) { return -(Math.cos(Math.PI * t) - 1) / 2; }
+    function dot(x, y, s, pal) {
+      var d = document.createElement('span'); d.className = 'drip';
+      d.style.cssText = 'left:' + x + 'px;top:' + y + 'px;width:' + s + 'px;height:' + s + 'px;--c:' + pal[Math.floor(Math.random() * pal.length)];
+      d.addEventListener('animationend', function () { d.remove(); });
+      drips.appendChild(d);
+    }
+    function splash(x, y, rgb) {
+      for (var k = 0, n = 7 + Math.floor(Math.random() * 6); k < n; k++) {
+        var a = Math.random() * Math.PI * 2, d = 30 + Math.random() * 110, s = 4 + Math.random() * 16;
+        var e = document.createElement('span'); e.className = 'spl';
+        e.style.cssText = 'left:' + x + 'px;top:' + y + 'px;width:' + s + 'px;height:' + s + 'px;--c:' + rgb + ';--dx:' + (Math.cos(a) * d) + 'px;--dy:' + (Math.sin(a) * d) + 'px;animation-delay:' + (Math.random() * 0.12) + 's';
+        e.addEventListener('animationend', function () { this.remove(); });
+        drips.appendChild(e);
+      }
+    }
+    function wash(toGray) {
+      var els = targets().concat(nav ? [nav] : []);
+      if (reduce) { hero.classList.add('wc-fade'); els.forEach(function (el) { setLight(el, toGray); }); hero.classList.toggle('is-gray', toGray); return 1600; }
+      var hr = hero.getBoundingClientRect(), sr = (split || hero).getBoundingClientRect();
+      var W = hr.width, H = hr.height;
+      var cx = sr.left + sr.width / 2 - hr.left, cy = sr.top + sr.height / 2 - hr.top;
+      var far = Math.max(Math.hypot(cx, cy), Math.hypot(W - cx, cy), Math.hypot(cx, H - cy), Math.hypot(W - cx, H - cy));
+      var col = toGray ? C.gray : C.navy, pal = toGray ? DOTS.gray : DOTS.navy, sprayRGB = toGray ? '226,232,240' : '18,48,90';
+      /* 가운데 큰 원 하나 + 화면 곳곳에 차례로 떨어져 둥글게 번지는 물방울 여럿 */
+      var blooms = [{ x: cx, y: cy, R: far + FEATHER, F: FEATHER, t0: 0, d: 1, main: true }];
+      var n = W < 600 ? 3 : 4;
+      for (var i = 0; i < n; i++) {
+        var size = (W < 600 ? 180 : 300) + Math.random() * (W < 600 ? 140 : 260);
+        blooms.push({ x: W * (0.08 + Math.random() * 0.84), y: H * (0.1 + Math.random() * 0.8), R: size, F: size * 0.85, t0: 0.04 + i * (0.4 / n) + Math.random() * 0.04, d: 0.55 + Math.random() * 0.2, hit: false });
+      }
+      var due = els.map(function (el) {
+        var r = el.getBoundingClientRect();
+        return { el: el, x: r.left + r.width / 2 - hr.left, y: r.top + r.height / 2 - hr.top, pad: Math.min(r.width, W) * 0.05, done: false };
+      });
+      var t0 = performance.now();
+      ink.classList.remove('is-fade');
+      hero.classList.toggle('is-gray', toGray);
+      function frame(now) {
+        var t = Math.min(1, (now - t0) / DUR), layers = [], cores = [], live = [];
+        blooms.forEach(function (b) {
+          var k = b.main ? ease(t) : Math.min(1, Math.max(0, (t - b.t0) / b.d));
+          if (k <= 0) return;
+          var r = b.R * (b.main ? k : Math.sin(k * Math.PI / 2)), s1 = Math.max(0, r - b.F), s2 = Math.max(s1, r - b.F * 0.45);
+          live.push({ x: b.x, y: b.y, edge: r - b.F * 0.1 });
+          var at = 'radial-gradient(circle at ' + b.x + 'px ' + b.y + 'px,', end = Math.max(s2 + 1, r);
+          var core = 'rgba(' + col[0] + ',' + col[2] + ')';
+          cores.push(at + core + ' 0,' + core + ' ' + s1 + 'px,rgba(' + col[0] + ',0) ' + s2 + 'px)');
+          layers.push(at + 'rgba(' + col[1] + ',.22) 0,rgba(' + col[1] + ',.22) ' + s2 + 'px,rgba(' + col[1] + ',0) ' + end + 'px)');
+        });
+        /* 속 채움을 모든 테두리 위에 깔아 겹친 자리에 고리가 남지 않게 함 */
+        ink.style.background = cores.concat(layers).join(',');
+        due.forEach(function (d) {
+          if (d.done) return;
+          for (var j = 0; j < live.length; j++) if (Math.hypot(d.x - live[j].x, d.y - live[j].y) + d.pad <= live[j].edge) { d.done = true; setLight(d.el, toGray); break; }
+        });
+        if (t < 1) { requestAnimationFrame(frame); return; }
+        due.forEach(function (d) { if (!d.done) setLight(d.el, toGray); });
+        hero.classList.toggle('is-gray', toGray);
+        ink.classList.add('is-fade');
+        setTimeout(function () { ink.style.background = ''; }, 3200);
+      }
+      requestAnimationFrame(frame);
+      return DUR + 300;
+    }
+    function tick() { var t = 0; if (!stopped()) { gray = !gray; t = wash(gray); } setTimeout(tick, HOLD + t); }
+    window.heroWash = function () { if (stopped()) return 0; gray = !gray; return wash(gray); }; /* 12-06 14:4x 제목 열림 장치가 CI 5초 유지 뒤에 부름 */
+    if (!window.__splitDrives) setTimeout(tick, HOLD);
+    function drip() {
+      if (!stopped() && drips.childElementCount < 4) {
+        var r = hero.getBoundingClientRect();
+        dot(Math.random() * r.width, Math.random() * r.height, 70 + Math.random() * 170, gray ? DOTS.gray : DOTS.navy);
+      }
+      setTimeout(drip, 3500 + Math.random() * 2500);
+    }
+    if (!reduce) drip();
+  })();
+</script>
+<script>
+  /* 배경 영상 세 자리(로고 박스 · 세 원 그림) · 15초 영상의 5초 장면 셋이 같은 순간에 바뀌도록 벽시계에 맞춤 */
+  (function () {
+    var vids = document.querySelectorAll('.scene__vid'); if (!vids.length) return;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function sync(v) { if (v.duration) { var t = (Date.now() / 1000) % 15; if (Math.abs(v.currentTime - t) > 0.25) v.currentTime = t; } }
+    Array.prototype.forEach.call(vids, function (v) {
+      if (reduce) { v.removeAttribute('autoplay'); v.pause(); return; }
+      v.addEventListener('playing', function () { sync(v); });
+      v.addEventListener('seeked', function () { if (v.paused) v.play(); });
+    });
+    var box = document.querySelector('.visual--brand'); var last = -1;
+    if (box && !reduce) setInterval(function () {
+      var k = Math.floor(((Date.now() / 1000) % 15) / 5);
+      if (k !== last) { last = k; box.classList.remove('is-in'); void box.offsetWidth; box.classList.add('is-in'); }
+    }, 200);
+  })();
+</script>
+<script>
+  /* 첫 화면 영상 고르기 · 주소 ?v=2 또는 마지막으로 고른 안을 기억 */
+  (function () {
+    var hero = document.querySelector('.hero'); var pick = hero && hero.querySelector('.vdots'); var vids = hero ? hero.querySelectorAll('.hero__video') : [];
+    if (!pick || vids.length < 2) return;
+    var names = { '1': 'hero_lux1', '2': 'hero_lux2', '3': 'hero_lux3' }; /* 12-06 14:3x 소민님 「1안의 영상 빼」 · 1안을 리뷰7 앞 「빛의 띠」(hero_lux1)로 되돌림 · CI 종이 영상은 회사 소개 카드로 옮김 */ /* 12-06 03:3x 소민님 「1,2,3안 처음부터 다시 · 아주 세련되고 고급지게」 */
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; var want = null;
+    function live() { return hero.querySelector('.hero__video.is-live') || vids[0]; }
+    function setV(v, keep) {
+      if (!/^[123]$/.test(v)) return;
+      hero.setAttribute('data-v', v);
+      pick.querySelectorAll('i').forEach(function (d, k) { d.classList.toggle('is-on', String(k + 1) === v); });
+      var base = 'img/video/' + names[v]; var cur = live();
+      if (cur.querySelector('source').getAttribute('src') === base + '.webm') return;
+      var next = cur === vids[0] ? vids[1] : vids[0]; var src = next.querySelectorAll('source'); want = next;
+      next.setAttribute('poster', base + '_poster.jpg'); src[0].setAttribute('src', base + '.webm'); src[1].setAttribute('src', base + '.mp4'); next.load();
+      function swap() {
+        next.removeEventListener('playing', swap); if (want !== next) return;
+        next.classList.add('is-live'); cur.classList.remove('is-live');
+        setTimeout(function () { if (!cur.classList.contains('is-live')) cur.pause(); }, 1700);
+      }
+      if (reduce || hero.classList.contains('is-paused')) { swap(); return; }
+      next.addEventListener('playing', swap); var pr = next.play(); if (pr && pr.catch) pr.catch(function () { swap(); });
+    }
+    /* 12-06 리뷰7 소민님 「1안 2안 3안이 모두 순차적으로 자동으로 · 거의 10초 간격」 · 10초마다 1→2→3→1 · 손으로 누르면 그 안부터 다시 10초 · 숨은 탭 · 멈춤 중에는 쉼 */
+    var autoTimer = null;
+    function arm() { clearInterval(autoTimer); autoTimer = setInterval(function () { if (document.hidden || hero.classList.contains('is-paused')) return; var cur = parseInt(hero.getAttribute('data-v'), 10) || 1; setV(String(cur % 3 + 1), false); }, 10000); }
+    setV('1'); arm(); /* 12-06 15:3x 고르기 단추를 없애 언제나 1안부터 10초마다 1→2→3→1 */
+  })();
+</script>
+<style>@media (max-width:991.98px){.menu__link[aria-controls] svg{width:20px;height:20px;padding:4px;margin-right:4px;border-radius:50%;background:rgba(10,31,68,.06)}}/* 12-06 04:3x 소민님 「인솔루션랩은 획일화된 … 적용하지 않고, (줄바꿈) … 설계를 바탕으로 (줄바꿈) 매 프로젝트마다 …」 (현재보다 글자크기 1포인트 축소) · 04:3x 「… 제시합니다. (줄바꿈) 현업에서 바로 작동하는 …」 · 시키신 두 자리에서만 바꾸고 고르게 접는 설정은 끔 */
+    .qslide blockquote.q-in{font-size:calc(clamp(21px,2.3vw,32px) - 1pt);text-wrap:wrap}
+  
+    /* 12-06 04:3x 소민님 「전체적으로 쓸데 없는 줄바꿈이 너무 많은데 글 읽기 호흡과 안 맞는다 … 내용 읽기에 방해가 되는 줄바꿈은 모두 하지마」 · 제목 · 설명의 text-wrap balance(첫 줄을 일찍 끊음)를 줄 끝까지 채우는 pretty 로 바꿈 · 소민님이 두 줄로 정하신 #about-title · SOL 이 줄바꿈 넣은 인용(.q-in) · 문장마다 한 줄(.p2line)은 그대로 */
+    :is(h1,h2,h3,h4,p,li,dd,blockquote,.tile__name,.case__title,.ctile__title,.hero__lead,.hero__sub,.card__title):not(#about-title):not(.q-in):not(.p2line):not(.p2line *){text-wrap-style:pretty}
+    /* 12-06 04:3x 소민님 「전체적으로 쓸데 없는 줄바꿈이 너무 많은데 글 읽기 호흡과 안 맞는다 … 내용 읽기에 방해가 되는 줄바꿈은 모두 하지마」 · 한 줄에 드는 칸 설명(.sec__head p 640px) · 마무리 제목(.cta h2 720px) · 마무리 설명(.cta p 620px) · 머리 설명(.hero__lead 900px)을 두 줄로 접던 좁은 max-width 풀기 · 꼬리표를 한 줄로 두고 옆 칸이 240px 보다 좁으면 설명을 꼬리표 아래로 내려 꼬리표 두 줄 막기 */
+    .sec__head p,.cta h2,.cta p,.hero__lead{max-width:none}
+    .mv__row .tag{white-space:nowrap}
+    .mv__row{display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:14px;row-gap:6px}
+    .mv__row .tag{flex:none}
+    .mv__row p{flex:1 1 240px;min-width:0}
+    @media (max-width:640px){.mv__row p{flex-basis:100%}}
+    @media (min-width:641px) and (max-width:1099.98px){.mv__row .tag{white-space:normal}} /* 641~1099 폭은 이름표 칸이 꼬리표보다 좁아 nowrap 이면 가로 넘침 · 이 폭만 접힘 허용 */
+/* 12-06 04:4x 소민님 「스샷1 영역을 스샷 2 영역 아래로 · 위아래 글자크기와 좌측 글자 시작 위치를 맞춰」 · 마무리 칸을 소식지 아래로 · 소식지 꼬리표 · 제목을 2027 띠 글과 같은 크기(clamp 20~26px)와 같은 왼쪽 시작(띠 안쪽 여백 56 · 24 · 18px)으로 · 띠는 소식지와 한 바탕(옅은 파랑) */
+    .sec--band:has(+ .news),.sec--band:has(+ * + .news){background:var(--tint);padding-top:96px}
+    #news-title{font-size:clamp(20px,2vw,26px);line-height:1.35;letter-spacing:-.015em}
+    .news__grid>:first-child{padding-left:56px}
+    .sec--band:has(+ .news),.sec--band:has(+ * + .news){padding-bottom:48px}.sec--band + .news,.sec--band + * + .news{padding-top:0}
+    @media (max-width:767px){.news__grid>:first-child{padding-left:24px}}
+    @media (max-width:360px){.news__grid>:first-child{padding-left:18px}}
+  /* 12-06 04:4x 소민님 「벽지 같잖아 · 글자 내용과 어우러져야 · 애니메이션 · 줌인 줌아웃 패닝 · 주제를 반영한 이미지로」 · feat_1~7 주제 그림(다섯 계단 · 큰 원을 이루는 사람 점 · 온도 파동 말풍선 · 과녁 궤도 · 신경망과 결정 나무 · 사람 칸과 AI 칩 · 봇과 문서) · 다가가고 멀어지며 옆으로 흐름 */
+    /* 12-06 04:5x 소민님 「이 영역에 적용된 애니메이션 효과가 잘 안 드러나. 빠르게 속도 바꿔줘. 지금의 3배 속도로.」 · scardPan 28s → calc(28s / 3) · 엇갈림 -9s → -3s · -17s → calc(-17s / 3) · 04:5x La 5ced7176 「9.33s 는 3.001배」 바로잡음 · 04:5x 소민님 「애니메이션이 그래도 느려 지금의 4배로 속도 더 당겨줘」 → calc(28s / 12) · 엇갈림 -0.75s · calc(-17s / 12) */
+    /* 12-06 05:0x 소민님 「애니메이션 진짜 형편 없다 지금 속도의 절반으로 속도 조절해」 · 한 바퀴 calc(28s / 12) 2.33초 → calc(28s / 6) 4.67초 · 엇갈림도 두 배 */
+    .scard__vis>img{animation:scardPan calc(28s / 6) ease-in-out infinite alternate!important;transform-origin:62% 38%;will-change:transform}
+    @keyframes scardPan{0%{transform:scale(1.04) translate3d(-2%,1%,0)}30%{transform:scale(1.24) translate3d(3%,-2%,0)}60%{transform:scale(1.08) translate3d(-3%,-1%,0)}100%{transform:scale(1.3) translate3d(2%,2%,0)}}
+    .scard:nth-of-type(2n) .scard__vis>img{animation-delay:-1.5s!important}.scard:nth-of-type(3n) .scard__vis>img{animation-delay:calc(-17s / 6)!important}
+    @media (prefers-reduced-motion:reduce){.scard__vis>img{animation:none!important}}
+      /* 12-06 04:5x 소민님 「인 솔루션 랩 각 알약의 글씨 흰색 테두리 흰색으로 바꿔줘」 · 세 알약 글씨 · 테두리 흰색 · 흰 빛 대신 옅은 네이비 그림자로 사진 위 또렷하게 */
+    .brand__words .brand__w b,.brand__words .brand__w:nth-child(2) b,.brand__words .brand__w:nth-child(3) b{color:#fff;border-color:#fff;text-shadow:0 1px 3px rgba(7,21,40,.45),0 0 14px rgba(7,21,40,.25);box-shadow:0 6px 18px rgba(7,21,40,.22)}
+    /* 12-06 04:5x 소민님 「아래 박스가 위의 박스와 양쪽 맞춤이 될 수 있게 좌우 박스 늘려」 · 맺음 박스(.cta) 최대 1000px 풀어 위 2027 띠(.band)와 같은 칸 폭 */
+    .cta{max-width:none}
+</style>
+<script>
+  /* 대분류를 누르면 그 쪽 첫 화면으로 · 모든 폭 · 폰은 오른쪽 꺾쇠 자리(64px)만 펼침(2026-12-06 소민님 · La e8159f00) */
+  (function () {
+    var wide = window.matchMedia("(min-width:992px)");
+    document.querySelectorAll(".menu__link[aria-controls]").forEach(function (b) {
+      var d = document.getElementById(b.getAttribute("aria-controls")); var a = d && d.querySelector("a[href]"); if (!a) return;
+      var to = a.getAttribute("href").split("#")[0];
+      b.addEventListener("click", function (e) { if (!wide.matches && e.clientX > b.getBoundingClientRect().right - 64) return; e.stopImmediatePropagation(); location.href = to; }, true);
+    });
+  })();
+</script>
+<!-- 12-06 05:5x 소민님 「대문의 전문가 컬럼과 메뉴의 전문가 컬럼 모두 스샷1의 엑센추어에 반영된 애니메이션 적용」 · accenture.com 카드 실측(scale 1.04 · 0.55s cubic-bezier(.85,0,0,1) · 그림 자리 왼쪽으로 밀리고 설명이 들어옴 · Expand 단추 올라옴) · 마우스 있는 화면에서만 -->
+<style>
+.acc-back,.acc-cta{display:none}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .acc-card{transition:box-shadow .35s,transform .35s var(--ease),scale .55s cubic-bezier(.85,0,0,1)!important}
+  .acc-card:hover{transform:none!important;scale:1.04;position:relative;z-index:3}
+  .acc-vis>:not(.acc-back){transition:translate .55s cubic-bezier(.85,0,0,1),opacity .3s cubic-bezier(.4,0,.2,1),filter .3s ease,transform 1.1s var(--ease)!important}
+  .acc-card:hover .acc-vis>:not(.acc-back){translate:-100% 0}
+  .acc-vis::after{transition:opacity .3s ease}
+  .acc-card:hover .acc-vis::after{opacity:0}
+  .acc-back{display:flex;align-items:center;position:absolute;inset:-1px;z-index:2;padding:14px 22px;background:#EEF3FA;color:var(--navy-ink,#0B1F3A);font-size:14.5px;line-height:1.6;font-weight:500;translate:100% 0;transition:translate .55s cubic-bezier(.85,0,0,1)}
+  .acc-back p{margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .acc-card:hover .acc-back{translate:0 0}
+  .acc-card:hover .acc-vis{background:#EEF3FA}
+  .acc-card:hover .acc-vis>:not(.acc-back):not(img){opacity:0!important}
+  .acc-body{position:relative}
+  .acc-desc{transition:opacity .3s ease,translate .55s cubic-bezier(.85,0,0,1)}
+  .acc-card:hover .acc-desc{opacity:0;translate:-16px 0}
+  .acc-cta{display:inline-flex;align-items:center;gap:6px;position:absolute;right:22px;bottom:18px;font-size:15px;font-weight:700;color:var(--navy-ink,#0B1F3A);opacity:0;translate:0 14px;transition:translate .55s cubic-bezier(.85,0,0,1),opacity .35s ease}
+  .acc-cta b{font-size:20px;line-height:1;font-weight:500}
+  .acc-card:hover .acc-cta{opacity:1;translate:0 0}
+}
+</style>
+<script>
+(function(){
+  [['.ctile','.ctile__vis','.ctile__body','.ctile__sub'],['.card','.card__vis','.card__body','.card__sub']].forEach(function(s){
+    document.querySelectorAll(s[0]).forEach(function(c){
+      var v=c.querySelector(s[1]),b=c.querySelector(s[2]),d=c.querySelector(s[3]);
+      if(!v||!b||!d||c.classList.contains('acc-card'))return;
+      c.classList.add('acc-card');v.classList.add('acc-vis');b.classList.add('acc-body');d.classList.add('acc-desc');
+      var k=document.createElement('div');k.className='acc-back';k.setAttribute('aria-hidden','true');
+      var p=document.createElement('p');p.textContent=d.textContent.trim();k.appendChild(p);v.appendChild(k);
+      var t=document.createElement('span');t.className='acc-cta';t.setAttribute('aria-hidden','true');t.innerHTML='칼럼 읽기<b>›</b>';b.appendChild(t);
+    });
+  });
+  /* 설명판 높이에 맞춰 보이는 줄 수를 정함 · 넘치면 끝을 줄임표로 */
+  function fit(){document.querySelectorAll('.acc-back').forEach(function(k){var h=k.clientHeight;if(!h)return;var cs=getComputedStyle(k),p=k.firstChild;var n=Math.floor((h-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom))/parseFloat(cs.lineHeight));p.style.webkitLineClamp=Math.max(2,n);if(!k.dataset.small&&p.scrollHeight>p.clientHeight+1){k.dataset.small=1;k.style.fontSize='13px';k.style.paddingTop=k.style.paddingBottom='8px';return fit();}});}
+  fit();addEventListener('resize',fit);addEventListener('load',fit);
+})();
+</script>
+<script src="touch-motion.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* 12-06 리뷰7 · 소민님 「CI를 홈페이지 여기저기에 잘 어울리게 배치 해」 · 머리글 로고 · 바닥글 · 쪽 머리 · 대문 글귀 열림 · 그림 표지 · 크기는 절제(애플 머리글처럼) */
+.logo{display:inline-flex;align-items:center;line-height:0}
+.logo__ci{display:block;height:40px;width:auto}
+.logo__ci--dark{display:none}
+.nav.is-solid .logo__ci--dark,.nav.is-open .logo__ci--dark,body.hero-light .nav:not(.is-solid) .logo__ci--dark{display:block}
+.nav.is-solid .logo__ci--light,.nav.is-open .logo__ci--light,body.hero-light .nav:not(.is-solid) .logo__ci--light{display:none}
+.footer .logo__ci{height:46px}
+.hero__ci{display:block;height:44px;width:auto;margin:0 0 22px}
+.sec__ci{display:block;height:36px;width:auto;margin-bottom:18px}
+.visual__ci{display:block;height:26px;width:auto;opacity:.92}
+/* 대문 글귀가 열리면 가운데에 CI(흰 글자 판) · 넓이는 글귀 상자의 44% 안 · 360px 넘지 않게 */
+.split__logo{width:min(44%,360px);height:auto}
+/* 회색 대문 상태(is-gray)에서는 CI 글자를 남색으로 · 다른 글귀와 같은 2.4초 */
+.split__logo path{transition:fill 2.4s ease,stroke 2.4s ease}
+.hero.is-gray .split__logo path[fill="#FFFFFF"]{fill:var(--navy-ink);stroke:var(--navy-ink)}
+@media (max-width:640px){
+  .logo__ci{height:34px}
+  .footer .logo__ci{height:40px}
+  .hero__ci{height:36px;margin-bottom:18px}
+  .sec__ci{height:32px}
+  .split__logo{width:min(56%,300px)}
+}
