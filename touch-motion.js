@@ -2,12 +2,13 @@
    까닭 · 카드 · 타일 · 표지 움직임이 마우스를 올릴 때(:hover)나 마우스 있는 화면((hover:hover))에서만 켜지게 짜여 있어, 마우스가 없는 폰에서는 한 번도 돌지 않았습니다.
    하는 일 · 터치 화면에서 그 규칙을 「화면 가운데 띠에 들어온 카드」(.is-hov) 규칙으로 옮겨 적고, 스크롤로 카드가 가운데에 오면 PC 의 마우스 올림과 같은 움직임이 켜집니다.
    빼는 것 · 단추 · 메뉴 · 흐르는 띠(올리면 멈춤) · 체크 칸 · 메일 고리는 저절로 켜지면 안 되므로 옮기지 않습니다.
+   2026-12-07 18:4x 소민님 「모바일 강에서 발견되는 오류 수정하라니까 하나도 안했네」 · 칼럼 카드 「그림 빠지고 뒤판 들어오기」(acc-) 는 마우스 전용으로 두고 옮기지 않음 · 폰에서 가운데 카드마다 그림이 카드 폭만큼 밀려 띠만 남고 설명 줄이 사라졌음
    「애니메이션 제거」(prefers-reduced-motion) 를 켠 기기에서는 사이트의 기존 원칙대로 움직이지 않습니다. */
 (function () {
   if (!window.matchMedia || !matchMedia('(hover: none)').matches) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var HOSTS = ['tile', 'case', 'ctile', 'cover', 'biz__card', 'acc-card', 'way', 'area', 'citem', 'fcard', 'card', 'bk', 'band', 'photo'];
-  var SKIP = /(^|[^\w-])(btn|marquee|chk|menu|nav|gnb|direct__mail|way__link)([^\w-]|$)/;
+  var HOSTS = ['tile', 'case', 'ctile', 'cover', 'biz__card', 'way', 'area', 'citem', 'fcard', 'card', 'bk', 'band', 'photo'];
+  var SKIP = /(^|[^\w-])(btn|marquee|chk|menu|nav|gnb|direct__mail|way__link|acc-[\w-]+)([^\w-]|$)/;
   function hostOk(host) {
     if (SKIP.test(host)) return false;
     var last = host.split(/[\s>+~]+/).pop() || '';
@@ -33,7 +34,7 @@
         if (r.selectorText.indexOf(':hover') >= 0) {
           var s = convSel(r.selectorText);
           if (s) out.push(s + '{' + r.style.cssText + '}');
-        } else if (inHoverBlock) {
+        } else if (inHoverBlock && !SKIP.test(' ' + r.selectorText + ' ')) {
           out.push(r.cssText);
         }
       } else if (r.type === 4) {
