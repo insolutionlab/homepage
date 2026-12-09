@@ -65,6 +65,7 @@
     .btn--white:hover{background:var(--tint);border-color:var(--tint)}
     .btn--small{min-height:40px;font-size:15px;padding:4px 20px}
     .btn-row{display:flex;flex-wrap:wrap;gap:16px}
+    .btn.is-wait{opacity:.62;cursor:default;pointer-events:none}.btn .wait{margin-left:10px;padding:2px 9px;border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:12px;font-weight:600}
 
     .tag{display:inline-flex;align-items:center;min-height:26px;padding:3px 14px;border-radius:var(--pill);font-size:13px;font-weight:600;background:var(--tint);color:var(--navy)}
     .tag--glass{background:rgba(255,255,255,.18);color:#fff}
@@ -785,10 +786,10 @@
         <section class="sec" id="resources" aria-labelledby="resources-title">
       <div class="wrap">
         <div class="sec__head" data-rv style="margin-bottom:48px">
-          <span class="tagline rv">브로슈어 신청 · Brochure</span>
-          <h2 class="h2 rv" id="resources-title">2027 컨설팅 · 교육 종합 안내서 사전 신청</h2>
+          <span class="tagline rv">브로슈어 · Brochure</span>
+          <h2 class="h2 rv" id="resources-title">2027 컨설팅 · 교육 종합 안내서</h2>
           
-          <p class="lead rv">조직 진단·컨설팅 서비스와 분야별 핵심 교육 과정을 수록한 2027 종합 안내서 발행 시 가장 먼저 이메일로 받아 보실 수 있습니다.</p>
+          <p class="lead rv">조직 진단·컨설팅 서비스와 분야별 핵심 교육 과정을 수록한 인솔루션랩의 공식 안내 자료를 모았습니다.</p>
         </div>
         <div class="band">
           <div class="band__in">
@@ -797,10 +798,12 @@
               
               <h3 class="rv">2027 인솔루션랩 서비스 · 교육 종합 안내서</h3>
               
-              <p class="rv">조직·경영 컨설팅부터 분야별 실무 교육까지 인솔루션랩의 전체 솔루션을 담은 공식 브로슈어입니다.<br>발행과 동시에 본 페이지에서 바로 다운로드하실 수 있도록 준비하고 있습니다.</p>
+              <p class="rv">조직·경영 컨설팅부터 분야별 실무 교육까지 인솔루션랩의 전체 솔루션을 담은 공식 브로슈어입니다.<br>2027 주요 교육 소개서는 바로 확인하실 수 있으며, 회사소개서는 개정본이 완성되는 대로 연결합니다.</p>
               <div class="btn-row rv">
                 
-                <a class="btn btn--white" href="contact.html?topic=2027%20%EA%B5%90%EC%9C%A1%20%EC%86%8C%EA%B0%9C%EC%84%9C%20%EC%8B%A0%EC%B2%AD#form">발행 시 이메일로 먼저 받아보기<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+                <a class="btn btn--white" href="https://insolutionlab.github.io/course2027/">2027 주요 교육 소개서<span class="ico"><svg width="14" height="14"><use href="#arr"/></svg></span></a>
+                <!-- 12-10 소민님 「회사소개서 다운받기 링크 버튼도 생성해둬. 아직은 연결 안되게」 · 수정본이 나오면 아래 a 에 href 를 넣고 class 의 is-wait 와 aria-disabled · 준비 중 표시를 지움 -->
+                <a class="btn btn--ghost-light is-wait" aria-disabled="true">회사소개서<span class="wait">준비 중</span></a>
               </div>
             </div>
             
