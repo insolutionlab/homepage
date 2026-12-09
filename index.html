@@ -1582,6 +1582,28 @@
 
       /* 대문 글귀 열림 · 글귀가 들어온 뒤 윗덩이는 위로, 아랫덩이는 아래로 열리며 흐려지고 가운데서 insolution lab. 이 선명해지며 커짐 · 몇 초 뒤 닫히고 되풀이 */
       var split = document.getElementById('split');
+      /* 12-10 La 판정 8f81eeff · 동작 줄이기 설정에서도 아랫줄을 윗줄 폭에 맞춤(소민님 「위 글과 아래 글 크기는 달라야 · 좌우 끝선이 맞아야」) · 움직임은 없이 크기 · 자간만 */
+      if (split && reduce) {
+        (function () {
+          var rb = split.querySelector('.split__b'), rta = split.querySelector('.split__a .split__t'), rtb = split.querySelector('.split__b .split__t');
+          if (!rb || !rta || !rtb) return;
+          function rfit() {
+            rb.style.fontSize = ''; rb.style.letterSpacing = '';
+            var box = split.clientWidth, aw = Math.min(rta.getBoundingClientRect().width, box), bw = rtb.getBoundingClientRect().width;
+            if (bw < aw) {
+              var fs = parseFloat(getComputedStyle(rb).fontSize) * (aw / bw);
+              rb.style.fontSize = fs + 'px';
+              var bw2 = rtb.getBoundingClientRect().width;
+              if (bw2 > box) { rb.style.fontSize = (fs * box / bw2 * .995) + 'px'; bw2 = rtb.getBoundingClientRect().width; }
+              var diff = aw - bw2, n = rtb.textContent.length - 1;
+              if (diff > 0 && n > 0) rb.style.letterSpacing = (diff / n) + 'px';
+            }
+          }
+          window.splitFit = rfit;
+          rfit(); window.addEventListener('resize', rfit);
+          if (document.fonts && document.fonts.ready) document.fonts.ready.then(rfit);
+        })();
+      }
       if (split && !reduce) {
         /* 로고는 두 덩이 사이의 중점에 둠(윗덩이가 두 줄로 접혀도 틈 가운데에 오도록) */
         var pa = split.querySelector('.split__a'), pb = split.querySelector('.split__b'), lg = split.querySelector('.split__logo');
