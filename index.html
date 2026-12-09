@@ -658,7 +658,7 @@
     .hero .btn-row .btn{transition:color .5s ease,background-color .5s ease,border-color .5s ease}
     .split__logo text{stroke:var(--navy-2);transition:stroke .5s ease}
     .split__logo text tspan{stroke:var(--navy-soft)}
-    .split.is-l h1,.split.is-l .split__t{color:var(--navy-ink)!important}
+    .split.is-l h1,.split.is-l .split__t{color:var(--navy-ink)!important} .split.is-l .split__b .split__t{color:var(--gray)!important} /* 12-10 03:1x 소민님 「네이비 배경일 때는 열고 닫히는 글자 색이 다르잖아」 · 밝은 바탕에서도 아랫줄 「현업에 꼭 맞는 해법을 설계합니다」 만 회색 */
     .split.is-l .split__logo text{stroke:var(--navy)}
     /* 12-10 01:1x 소민님 「글자 위아래 열리면서 동시에 인솔루션랩 로고 흩뿌려지면서 보이게 · 로고가 갑자기 확대되게 하지 말고 · 스샷2 화면 뒤 정지화면처럼 툭 끊기는 1초 안 보이게」 · 로고는 크기 그대로 가루로 모여 나타나고, 떠 있는 동안 천천히 움직이며, 가루로 흩어지며 사라짐 */
     .hero .split.split .split__logo{visibility:visible;opacity:0;filter:none;transform:translateY(-50%);transition:opacity .9s ease}
@@ -673,7 +673,7 @@
     /* 12-10 01:4x 소민님 「열리는 속도 지금의 2배로 · 닫힐 때도 2배로 느리게 · 흩뿌려지며 사라지기와 닫기 동시에」 · 열림 3.2초 → 6.4초 · 닫힘 5.5초 → 11초 · 닫힘은 처음이 느린 곡선이라 첫 1초에 4px 만 움직여 따로 보였으므로 첫 순간부터 움직이는 곡선으로 */
     .hero .split.split:not(.is-open) .split__a,.hero .split.split:not(.is-open) .split__b{transition:transform 11s cubic-bezier(.22,.55,.3,1),filter 9s cubic-bezier(.3,.45,.5,1),opacity 9s cubic-bezier(.3,.45,.5,1)}
     .split__dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-    .hero__lead.is-l{color:#4B5563}
+    .hero__lead.is-l{color:var(--navy-ink)}
     .hero__sub.is-l,.hero__topics-label.is-l{color:#4B5563}
     .hero .btn--white.is-l{background:var(--navy);border-color:var(--navy);color:#fff}
     .hero .btn--white.is-l .ico{background:#fff;color:var(--navy)}
