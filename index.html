@@ -666,7 +666,9 @@
     .hero .split.split.is-scatter .split__logo{opacity:0;transition:opacity .35s ease}
     @keyframes lgFloat{0%{transform:translateY(-50%)}100%{transform:translateY(calc(-50% - 10px))}}
     /* 12-10 01:2x 소민님 「시작할 때도 위아래 열림 · 흩뿌려지는 입자 1/10 크기로 부드럽게 · 열고 닫는 애니메이션과 흩뿌려지는 애니메이션이 겹치게 · 하나하나 등장하는 게 아니라」 · 열릴 때 글자가 가루 모임과 같은 3.2초 동안 위아래로 벌어지고, 벌어진 뒤 끝에서야 흐려져 사라짐 */
-    .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{transition:transform 3.2s cubic-bezier(.25,.6,.3,1),filter 3.2s cubic-bezier(.7,0,.9,.5),opacity 3.2s cubic-bezier(.7,0,.9,.5)}
+    .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{transition:transform 6.4s cubic-bezier(.25,.6,.3,1),filter 6.4s cubic-bezier(.7,0,.9,.5),opacity 6.4s cubic-bezier(.7,0,.9,.5)}
+    /* 12-10 01:4x 소민님 「열리는 속도 지금의 2배로 · 닫힐 때도 2배로 느리게 · 흩뿌려지며 사라지기와 닫기 동시에」 · 열림 3.2초 → 6.4초 · 닫힘 5.5초 → 11초 · 닫힘은 처음이 느린 곡선이라 첫 1초에 4px 만 움직여 따로 보였으므로 첫 순간부터 움직이는 곡선으로 */
+    .hero .split.split:not(.is-open) .split__a,.hero .split.split:not(.is-open) .split__b{transition:transform 11s cubic-bezier(.22,.55,.3,1),filter 9s cubic-bezier(.3,.45,.5,1),opacity 9s cubic-bezier(.3,.45,.5,1)}
     .split__dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
     .hero__lead.is-l{color:var(--navy-ink)}
     .hero__sub.is-l,.hero__topics-label.is-l{color:#4B5563}
@@ -1604,7 +1606,7 @@
         window.__splitDrives = true;
         /* 12-06 15:3x 소민님 「로고 페이드 아웃된 이후에 다음 글자 떠야지 · 겹친 상태 그대로 두는데」 · CI 가 떠 있는 동안 제목은 불투명도 0(흐린 글자도 안 보임) · CI 선명 5초 → 반전 시작 → 1.5초 뒤 CI 페이드 아웃 1.6초(작아짐 · 흐려짐 없음) → 다 사라진 0.2초 뒤에만 글자가 모여 떠오름 → 글자 4초 → 되풀이 */
         /* 12-10 01:1x 소민님 「글자 위아래 열리면서 동시에 로고 흩뿌려지면서 보이게 · 갑자기 확대 말고 · 스샷2 뒤 정지화면 1초 안 보이게」 · 글자가 열리는 그 순간 가루가 흩어진 자리에서 로고 모양으로 모임(3.2초 · 크기 변화 없음) → 진짜 로고로 바뀌어 5초 동안 천천히 떠 있음 → 반전 시작 → 1.5초 뒤 로고가 가루로 흩어지고(1.8초) 가루가 거의 다 옅어진 1.3초 뒤 글자가 모여 들어옴 · 멈춰 있는 빈 틈 없음 */
-        var hero = split.closest('.hero'), dust = document.createElement('canvas'), dc = dust.getContext('2d'), dots = [], dustRun = 0;
+        var hero = split.closest('.hero'), dust = document.createElement('canvas'), dc = dust.getContext('2d'), dots = [], dustRun = 0, dustLight = false;
         dust.className = 'split__dust'; hero.appendChild(dust);
         function sizeDust() { var r = hero.getBoundingClientRect(), k = Math.min(window.devicePixelRatio || 1, 2); dust.width = r.width * k; dust.height = r.height * k; dc.setTransform(k, 0, 0, k, 0, 0); }
         function sample(done) {
@@ -1615,13 +1617,19 @@
           var im = new Image();
           im.onload = function () {
             var w = Math.round(lr.width), h = Math.round(lr.height), oc = document.createElement('canvas'); oc.width = w; oc.height = h;
-            var ox = oc.getContext('2d'); ox.drawImage(im, 0, 0, w, h); var px = ox.getImageData(0, 0, w, h).data, st = 1, pr = (w > 260 ? 2 : 1.5) * .062;   /* 12-10 01:2x 가루 한 알을 이전(2.48px · 폰 1.86px)의 1/10 로 · 그만큼 촘촘히 뽑음 */
+            var ox = oc.getContext('2d'); ox.drawImage(im, 0, 0, w, h); var px = ox.getImageData(0, 0, w, h).data, st = 1;
+            /* 12-10 01:4x 소민님 「흩뿌려지는 효과 너무 약해 · 지금의 3배 화려하게 · 이전 모래알처럼 화면 전체적으로 흩날리는 거 좋았는데 지금은 글씨에 노이즈 정도」 · 한 자리에 가루 셋(수 3배) · 한 알 0.25px → 평균 0.75px(3배) · 출발 · 도착 자리를 화면 전체로 · 곡선으로 흩날림 · 반짝임 · 회색 배경이면 흰 가루 대신 네이비 */
+            var light = dustLight, navy = ['rgb(18,48,90)', 'rgb(30,77,143)', 'rgb(11,31,58)'];
             dots = [];
             for (var y = 0; y < h; y += st) for (var x = 0; x < w; x += st) {
               var o = ((y | 0) * w + (x | 0)) * 4; if (px[o + 3] < 120) continue;
-              var tx = lr.left - hr.left + x, ty = lr.top - hr.top + y, an = Math.random() * Math.PI * 2, rd = 160 + Math.random() * Math.max(hr.width, 600) * .45;
-              dots.push({ tx: tx, ty: ty, sx: tx + Math.cos(an) * rd, sy: ty + Math.sin(an) * rd * .6, d: Math.random() * .35, c: 'rgb(' + px[o] + ',' + px[o + 1] + ',' + px[o + 2] + ')', r: pr });
+              var c = light && px[o] > 200 && px[o + 1] > 200 ? navy[(Math.random() * 3) | 0] : 'rgb(' + px[o] + ',' + px[o + 1] + ',' + px[o + 2] + ')';
+              for (var k = 0; k < 3; k++) {
+                var tx = lr.left - hr.left + x + (k ? (Math.random() - .5) * 1.4 : 0), ty = lr.top - hr.top + y + (k ? (Math.random() - .5) * 1.4 : 0);
+                dots.push({ tx: tx, ty: ty, sx: hr.width * (-.08 + Math.random() * 1.16), sy: hr.height * (-.08 + Math.random() * 1.16), w: (Math.random() - .5) * 220, d: Math.random() * .35, ph: Math.random() * 6.28, c: c, r: .18 + Math.random() * .42 });
+              }
             }
+            dots.sort(function (m, n) { return m.c < n.c ? -1 : m.c > n.c ? 1 : 0; });   /* 색깔별로 묶어 붓 바꾸는 횟수를 줄임(끊김 막기) */
             done();
           };
           im.onerror = function () { dots = []; done(); };
@@ -1632,12 +1640,13 @@
           var id = ++dustRun, t0 = performance.now(); sizeDust();
           (function frame(now) {
             if (id !== dustRun) return;
-            var T = Math.min((now - t0) / ms, 1), hw = dust.width, hh = dust.height; dc.clearRect(0, 0, hw, hh);
+            var T = Math.min((now - t0) / ms, 1), hw = dust.width, hh = dust.height, pc = ''; dc.clearRect(0, 0, hw, hh); dc.globalCompositeOperation = dustLight ? 'source-over' : 'lighter';
             for (var i = 0; i < dots.length; i++) {
               var p = dots[i], u = Math.max(0, Math.min((T - p.d * (gather ? 1 : .5)) / (1 - p.d * (gather ? 1 : .5)), 1)), e, a;
-              if (gather) { e = ease(u); a = Math.min(u * 1.6, 1); } else { e = u * u; a = 1 - u; }
-              var x = gather ? p.sx + (p.tx - p.sx) * e : p.tx + (p.sx - p.tx) * e, y = gather ? p.sy + (p.ty - p.sy) * e : p.ty + (p.sy - p.ty) * e;
-              if (a <= 0) continue; dc.globalAlpha = a; dc.fillStyle = p.c; dc.fillRect(x - p.r, y - p.r, p.r * 2, p.r * 2);
+              if (gather) { e = ease(u); a = Math.min(u * 1.6, 1); } else { e = u * u; a = 1 - u * u; }
+              var bend = Math.sin(Math.PI * e) * p.w, x = (gather ? p.sx + (p.tx - p.sx) * e : p.tx + (p.sx - p.tx) * e) + bend, y = (gather ? p.sy + (p.ty - p.sy) * e : p.ty + (p.sy - p.ty) * e) + bend * .35;
+              a *= .72 + .28 * Math.sin(now * .005 + p.ph);   /* 반짝임 */
+              if (a <= 0) continue; dc.globalAlpha = a; if (p.c !== pc) { dc.fillStyle = p.c; pc = p.c; } dc.fillRect(x - p.r, y - p.r, p.r * 2, p.r * 2);
             }
             dc.globalAlpha = 1;
             if (T < 1) requestAnimationFrame(frame); else if (end) end();
@@ -1646,21 +1655,21 @@
         function clearDust() { dustRun++; dc.clearRect(0, 0, dust.width, dust.height); }
         function fadeDust(ms) { var id = dustRun; dust.style.transition = 'opacity ' + ms + 'ms ease'; dust.style.opacity = '0'; setTimeout(function () { if (id === dustRun) clearDust(); dust.style.transition = ''; dust.style.opacity = ''; }, ms + 30); }
         function open() {
-          place(); split.classList.remove('is-leave', 'is-scatter', 'is-formed');
+          place(); split.classList.remove('is-leave', 'is-scatter', 'is-formed'); dustLight = hero.classList.contains('is-gray');
           sample(function () {
             split.classList.add('is-open');   /* 글자가 위아래로 열리는 그 순간 가루가 모이기 시작 */
-            run(3200, true, function () { split.classList.add('is-formed'); setTimeout(function () { fadeDust(500); }, 450); });
-            later(turn, 3200 + 5000);
+            run(6400, true, function () { split.classList.add('is-formed'); setTimeout(function () { fadeDust(500); }, 450); });   /* 12-10 01:4x 글자 열림과 같은 6.4초 */
+            later(turn, 6400 + 5000);
           });
         }
-        function turn() { if (window.heroWash) window.heroWash(); later(fade, 1500); }
+        function turn() { dustLight = !hero.classList.contains('is-gray'); if (window.heroWash) window.heroWash(); later(fade, 1500); }   /* 반전될 배경 색에 맞춰 가루 색을 고름 */
         function fade() {
           sample(function () {
             split.classList.add('is-scatter'); split.classList.remove('is-formed');
             split.classList.remove('is-open');   /* 12-10 01:2x 가루가 흩어지는 그 순간 글자도 위아래에서 닫히기 시작(겹침) */
-            run(3000, false, clearDust);
-            setTimeout(function () { split.classList.remove('is-scatter'); }, 3000);
-            later(open, 5500 + 3000);
+            run(6000, false, clearDust);   /* 12-10 01:4x 흩어짐 3초 → 6초 · 글자 닫힘(11초 · 첫 순간부터 움직임)과 같은 순간 시작 */
+            setTimeout(function () { split.classList.remove('is-scatter'); }, 6000);
+            later(open, 11000 + 1500);
           });
         }
         window.__splitDust = clearDust;
