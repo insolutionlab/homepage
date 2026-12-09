@@ -667,7 +667,9 @@
     .hero .split.split.is-scatter .split__logo{opacity:0;transition:opacity .35s ease}
     @keyframes lgFloat{0%{transform:translateY(-50%)}100%{transform:translateY(calc(-50% - 10px))}}
     /* 12-10 01:2x 소민님 「시작할 때도 위아래 열림 · 흩뿌려지는 입자 1/10 크기로 부드럽게 · 열고 닫는 애니메이션과 흩뿌려지는 애니메이션이 겹치게 · 하나하나 등장하는 게 아니라」 · 열릴 때 글자가 가루 모임과 같은 3.2초 동안 위아래로 벌어지고, 벌어진 뒤 끝에서야 흐려져 사라짐 */
-    .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{transition:transform 6.4s cubic-bezier(.25,.6,.3,1),filter 6.4s cubic-bezier(.7,0,.9,.5),opacity 6.4s cubic-bezier(.7,0,.9,.5)}
+    .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{transition:transform 9.6s cubic-bezier(.25,.6,.3,1),filter 9.6s cubic-bezier(.3,.25,.5,1),opacity 9.6s cubic-bezier(.7,0,.9,.5)}
+    .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{filter:blur(22px)}
+    /* 12-10 02:4x 소민님 「글자 열리기 속도를 지금의 1.5배 더 느리게 · 로고 등장하는 과정에서 열리는 글자가 너무 선명해 · 글자 열리는 과정부터 뿌옇게 되도록 · 툭 끊기면 안돼 자연스럽게」 · 열림 6.4초 → 9.6초(로고 가루 모임 6.4초는 그대로) · 흐림은 첫 순간부터 오르는 곡선으로 · 끝 흐림 14px → 22px · 사라짐(투명)은 끝 무렵 그대로라 뿌연 글자가 오래 보임 */
     /* 12-10 01:4x 소민님 「열리는 속도 지금의 2배로 · 닫힐 때도 2배로 느리게 · 흩뿌려지며 사라지기와 닫기 동시에」 · 열림 3.2초 → 6.4초 · 닫힘 5.5초 → 11초 · 닫힘은 처음이 느린 곡선이라 첫 1초에 4px 만 움직여 따로 보였으므로 첫 순간부터 움직이는 곡선으로 */
     .hero .split.split:not(.is-open) .split__a,.hero .split.split:not(.is-open) .split__b{transition:transform 11s cubic-bezier(.22,.55,.3,1),filter 9s cubic-bezier(.3,.45,.5,1),opacity 9s cubic-bezier(.3,.45,.5,1)}
     .split__dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
@@ -1662,7 +1664,7 @@
           sample(function () {
             split.classList.add('is-open');   /* 글자가 위아래로 열리는 그 순간 가루가 모이기 시작 */
             setTimeout(function () { split.classList.add('is-show'); }, 6400 * .7);
-            run(6400, true, function () { split.classList.add('is-formed'); fadeDust(1200); });   /* 12-10 01:4x 글자 열림과 같은 6.4초 */
+            run(6400, true, function () { split.classList.add('is-formed'); fadeDust(1200); });   /* 12-10 01:4x 가루 모임 6.4초 · 12-10 02:4x 글자 열림만 9.6초로 늘어 가루가 다 모인 뒤에도 글자는 뿌옇게 더 벌어짐 */
             later(turn, 6400 + 5000);
           });
         }
