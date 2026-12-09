@@ -162,7 +162,8 @@
     .hero__in{padding:160px 0 48px}
     .hero__text{max-width:960px;margin-inline:auto;text-align:center}
     .hero .tagline{color:var(--navy-soft);font-size:14px;letter-spacing:.04em}
-    .hero h1,.hero .hero-h1{font-size:clamp(19.5px,2.94vw,42px);font-weight:700;line-height:1.22;letter-spacing:-.025em}
+    .hero h1,.hero .hero-h1{font-size:clamp(19.5px,2.94vw,42px);font-weight:300;line-height:1.22;letter-spacing:-.025em}
+    @media (max-width:640px){.hero h1,.hero .hero-h1{font-weight:400}} /* 12-10 03:2x 소민님 「PC 300 · 폰에서만 400 · 위 글과 아래 글 크기는 달라야 해 · 좌우 끝선이 맞아야」 · 아랫줄 크기는 fit() 이 굵기에 따라 다시 잼 */
     .split__b{letter-spacing:0;color:var(--navy-soft)} 
     .split__t{display:inline;font-style:normal;transition:opacity .26s ease,color .5s ease}
     .split.is-swap .split__t{opacity:0}
