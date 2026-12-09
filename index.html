@@ -662,7 +662,8 @@
     .split.is-l .split__logo text{stroke:var(--navy)}
     /* 12-10 01:1x 소민님 「글자 위아래 열리면서 동시에 인솔루션랩 로고 흩뿌려지면서 보이게 · 로고가 갑자기 확대되게 하지 말고 · 스샷2 화면 뒤 정지화면처럼 툭 끊기는 1초 안 보이게」 · 로고는 크기 그대로 가루로 모여 나타나고, 떠 있는 동안 천천히 움직이며, 가루로 흩어지며 사라짐 */
     .hero .split.split .split__logo{visibility:visible;opacity:0;filter:none;transform:translateY(-50%);transition:opacity .9s ease}
-    .hero .split.split.is-formed .split__logo{opacity:1;animation:lgFloat 7s ease-in-out infinite alternate}
+    .hero .split.split.is-show .split__logo{opacity:1;transition:opacity 2.2s cubic-bezier(.4,0,.2,1)}
+    .hero .split.split.is-formed .split__logo{opacity:1;animation:lgFloat 7s ease-in-out infinite alternate} /* 12-10 02:1x 소민님 「흩뿌려지며 로고 등장할 때 색이 툭 바뀜 · 스무스하게」 · 가루가 70% 모였을 때부터 진짜 로고가 2.2초에 걸쳐 차오르고 그동안 가루는 옅어져 두 그림이 겹친 채 넘어감 */
     .hero .split.split.is-scatter .split__logo{opacity:0;transition:opacity .35s ease}
     @keyframes lgFloat{0%{transform:translateY(-50%)}100%{transform:translateY(calc(-50% - 10px))}}
     /* 12-10 01:2x 소민님 「시작할 때도 위아래 열림 · 흩뿌려지는 입자 1/10 크기로 부드럽게 · 열고 닫는 애니메이션과 흩뿌려지는 애니메이션이 겹치게 · 하나하나 등장하는 게 아니라」 · 열릴 때 글자가 가루 모임과 같은 3.2초 동안 위아래로 벌어지고, 벌어진 뒤 끝에서야 흐려져 사라짐 */
@@ -1613,7 +1614,7 @@
           var hr = hero.getBoundingClientRect(), lr = lg.getBoundingClientRect(); if (!lr.width) { dots = []; done(); return; }
           var cl = lg.cloneNode(true), src = lg.querySelectorAll('path'), cp = cl.querySelectorAll('path');
           cp.forEach(function (q, i) { var c = getComputedStyle(src[i]); q.setAttribute('fill', c.fill); q.setAttribute('stroke', c.stroke); });
-          cl.removeAttribute('class'); cl.setAttribute('width', lr.width); cl.setAttribute('height', lr.height); cl.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          cl.removeAttribute('class'); cl.removeAttribute('style'); cl.setAttribute('width', lr.width);   /* 멈춰 둔 위치 값이 가루 그림에 따라가 가루가 위로 밀리지 않게 */ cl.setAttribute('height', lr.height); cl.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
           var im = new Image();
           im.onload = function () {
             var w = Math.round(lr.width), h = Math.round(lr.height), oc = document.createElement('canvas'); oc.width = w; oc.height = h;
@@ -1646,6 +1647,7 @@
               if (gather) { e = ease(u); a = Math.min(u * 1.6, 1); } else { e = u * u; a = 1 - u * u; }
               var bend = Math.sin(Math.PI * e) * p.w, x = (gather ? p.sx + (p.tx - p.sx) * e : p.tx + (p.sx - p.tx) * e) + bend, y = (gather ? p.sy + (p.ty - p.sy) * e : p.ty + (p.sy - p.ty) * e) + bend * .35;
               a *= .72 + .28 * Math.sin(now * .005 + p.ph);   /* 반짝임 */
+              if (gather && T > .7) { var q = (T - .7) / .3; a *= 1 - .75 * q * q * (3 - 2 * q); }   /* 진짜 로고가 차오르는 만큼 가루를 옅게(겹쳐 그려져 밝게 뜬 색이 툭 바뀌지 않게) */
               if (a <= 0) continue; dc.globalAlpha = a; if (p.c !== pc) { dc.fillStyle = p.c; pc = p.c; } dc.fillRect(x - p.r, y - p.r, p.r * 2, p.r * 2);
             }
             dc.globalAlpha = 1;
@@ -1656,10 +1658,11 @@
         function fadeDust(ms) { var id = dustRun; dust.style.transition = 'opacity ' + ms + 'ms ease'; dust.style.opacity = '0'; setTimeout(function () { if (id === dustRun) clearDust(); dust.style.transition = ''; dust.style.opacity = ''; }, ms + 30); }
         function open() {
           lg.style.transform = ''; lg.style.animation = '';
-          place(); split.classList.remove('is-leave', 'is-scatter', 'is-formed'); dustLight = hero.classList.contains('is-gray');
+          place(); split.classList.remove('is-leave', 'is-scatter', 'is-formed', 'is-show'); dustLight = hero.classList.contains('is-gray');
           sample(function () {
             split.classList.add('is-open');   /* 글자가 위아래로 열리는 그 순간 가루가 모이기 시작 */
-            run(6400, true, function () { split.classList.add('is-formed'); setTimeout(function () { fadeDust(500); }, 450); });   /* 12-10 01:4x 글자 열림과 같은 6.4초 */
+            setTimeout(function () { split.classList.add('is-show'); }, 6400 * .7);
+            run(6400, true, function () { split.classList.add('is-formed'); fadeDust(1200); });   /* 12-10 01:4x 글자 열림과 같은 6.4초 */
             later(turn, 6400 + 5000);
           });
         }
@@ -1668,7 +1671,7 @@
           /* 12-10 02:0x 소민님 「흩뿌려지는 애니 등장하기 직전 약 0.5초 글자가 아래로 늘어나는 오류」 · 떠 있던 로고가 is-formed 가 빠지는 순간 10px 아래 제자리로 뛰어 0.35초 옅어지는 동안 가루(떠 있던 자리)와 두 겹으로 어긋났음 · 떠 있던 그 자리에 멈춰 두고 가루를 뜸 */
           lg.style.transform = getComputedStyle(lg).transform; lg.style.animation = 'none';
           sample(function () {
-            split.classList.add('is-scatter'); split.classList.remove('is-formed');
+            split.classList.add('is-scatter'); split.classList.remove('is-formed', 'is-show');
             split.classList.remove('is-open');   /* 12-10 01:2x 가루가 흩어지는 그 순간 글자도 위아래에서 닫히기 시작(겹침) */
             run(6000, false, clearDust);   /* 12-10 01:4x 흩어짐 3초 → 6초 · 글자 닫힘(11초 · 첫 순간부터 움직임)과 같은 순간 시작 */
             setTimeout(function () { split.classList.remove('is-scatter'); }, 6000);
@@ -1720,7 +1723,7 @@
           var on = !window[flag]; window[flag] = on;
           b.setAttribute('aria-pressed', on); b.textContent = on ? '다시 재생' : '멈춤';
           b.setAttribute('aria-label', on ? base.replace('멈춤', '다시 재생') : base.replace('다시 재생', '멈춤'));
-          if (key === 'hero') { var hero = b.closest('.hero'); hero.classList.toggle('is-paused', on); hero.querySelectorAll('.hero__video').forEach(function (hv) { if (on) hv.pause(); else if (hv.classList.contains('is-live')) hv.play(); }); var sp = document.getElementById('split'); if (on && sp) { sp.classList.remove('is-open', 'is-formed', 'is-scatter'); if (window.__splitDust) window.__splitDust(); } }
+          if (key === 'hero') { var hero = b.closest('.hero'); hero.classList.toggle('is-paused', on); hero.querySelectorAll('.hero__video').forEach(function (hv) { if (on) hv.pause(); else if (hv.classList.contains('is-live')) hv.play(); }); var sp = document.getElementById('split'); if (on && sp) { sp.classList.remove('is-open', 'is-formed', 'is-scatter', 'is-show'); if (window.__splitDust) window.__splitDust(); } }
         });
       });
     })();
