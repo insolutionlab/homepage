@@ -664,7 +664,7 @@
     .hero .split.split .split__logo{visibility:visible;opacity:0;filter:none;transform:translateY(-50%);transition:opacity .9s ease}
     .hero .split.split.is-show .split__logo{opacity:1;transition:opacity 2.2s cubic-bezier(.4,0,.2,1)}
     .hero .split.split.is-formed .split__logo{opacity:1;animation:lgFloat 7s ease-in-out infinite alternate} /* 12-10 02:1x 소민님 「흩뿌려지며 로고 등장할 때 색이 툭 바뀜 · 스무스하게」 · 가루가 70% 모였을 때부터 진짜 로고가 2.2초에 걸쳐 차오르고 그동안 가루는 옅어져 두 그림이 겹친 채 넘어감 */
-    .hero .split.split.is-scatter .split__logo{opacity:0;transition:opacity .35s ease}
+    .hero .split.split.is-scatter .split__logo{opacity:0;transition:opacity 1.8s cubic-bezier(.4,0,.6,1)}
     @keyframes lgFloat{0%{transform:translateY(-50%)}100%{transform:translateY(calc(-50% - 10px))}}
     /* 12-10 01:2x 소민님 「시작할 때도 위아래 열림 · 흩뿌려지는 입자 1/10 크기로 부드럽게 · 열고 닫는 애니메이션과 흩뿌려지는 애니메이션이 겹치게 · 하나하나 등장하는 게 아니라」 · 열릴 때 글자가 가루 모임과 같은 3.2초 동안 위아래로 벌어지고, 벌어진 뒤 끝에서야 흐려져 사라짐 */
     .hero .split.split.is-open .split__a,.hero .split.split.is-open .split__b{transition:transform 9.6s cubic-bezier(.25,.6,.3,1),filter 9.6s cubic-bezier(.3,.25,.5,1),opacity 9.6s cubic-bezier(.7,0,.9,.5)}
@@ -1649,7 +1649,8 @@
               if (gather) { e = ease(u); a = Math.min(u * 1.6, 1); } else { e = u * u; a = 1 - u * u; }
               var bend = Math.sin(Math.PI * e) * p.w, x = (gather ? p.sx + (p.tx - p.sx) * e : p.tx + (p.sx - p.tx) * e) + bend, y = (gather ? p.sy + (p.ty - p.sy) * e : p.ty + (p.sy - p.ty) * e) + bend * .35;
               a *= .72 + .28 * Math.sin(now * .005 + p.ph);   /* 반짝임 */
-              if (gather && T > .7) { var q = (T - .7) / .3; a *= 1 - .75 * q * q * (3 - 2 * q); }   /* 진짜 로고가 차오르는 만큼 가루를 옅게(겹쳐 그려져 밝게 뜬 색이 툭 바뀌지 않게) */
+              if (gather && T > .7) { var q = (T - .7) / .3; a *= 1 - .75 * q * q * (3 - 2 * q); }
+              if (!gather && T < .3) { var q2 = T / .3; a *= .25 + .75 * q2 * q2 * (3 - 2 * q2); }   /* 12-10 03:2x 소민님 「2번째 인솔루션랩 글자 흩뿌려질 때 색이 툭 바뀜」 · 흩어질 때도 모일 때처럼 겹침 · 가루는 옅게 시작해 1.8초에 걸쳐 차오르고 진짜 로고는 같은 1.8초 동안 옅어짐 */   /* 진짜 로고가 차오르는 만큼 가루를 옅게(겹쳐 그려져 밝게 뜬 색이 툭 바뀌지 않게) */
               if (a <= 0) continue; dc.globalAlpha = a; if (p.c !== pc) { dc.fillStyle = p.c; pc = p.c; } dc.fillRect(x - p.r, y - p.r, p.r * 2, p.r * 2);
             }
             dc.globalAlpha = 1;
