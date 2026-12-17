@@ -445,8 +445,7 @@
     .people__side{position:sticky;top:104px}
     .visual--director{aspect-ratio:4/5;background:radial-gradient(90% 70% at 20% 10%,#2A5A9C 0%,transparent 60%),linear-gradient(160deg,#12305A 0%,#0B1F3A 100%)}
     .visual--director .visual__mark{right:auto;left:28px}
-    .people__photo{display:block;margin-top:20px;width:200px;max-width:60%;height:auto;border-radius:16px;background:#fff;box-shadow:0 6px 20px rgba(11,31,58,.12)}
-    @media (max-width:991px){.people__photo{width:160px}}
+    .people__photo{display:block;margin-top:20px;width:200px;max-width:60%;height:auto;border-radius:16px;background:#fff}
     .visual__cap{position:absolute;left:28px;top:24px}
     .visual__name{position:absolute;left:28px;right:28px;top:50%;transform:translateY(-50%);color:#fff;font-size:clamp(40px,4.4vw,64px);font-weight:700;line-height:1.1;letter-spacing:-.03em}
     .visual__name small{display:block;margin-top:14px;font-size:15px;font-weight:600;letter-spacing:0;color:rgba(255,255,255,.66)}
@@ -586,6 +585,8 @@
     .visual:not(.visual--director){height:auto!important;aspect-ratio:640 / 256.0!important}
     @media (max-width:767.98px){.visual--director{aspect-ratio:350 / 116.5!important}.visual:not(.visual--director){aspect-ratio:350 / 140.0!important}}
      .visual--director .visual:not(.visual--director){overflow:hidden}
+    /* 12-17 13:4x 소민님 「스샷 1의 가로 폭을 스샷 2 정도 사이즈로 · 아래 사진의 가로 폭도 그 수정한 것에 맞춰 키우고 · 이미지 그림자 처리 없애」 · 두 화면에서 잰 폭 541 → 441(81.5%) · 높이는 그대로 */
+    @media (min-width:992px){.visual--director{width:81.5%;aspect-ratio:441 / 338!important}.people__photo{width:81.5%;max-width:none}}
   
     /* 12-06 03:3x 1440 폭에서 칸 높이 256px 보다 글자가 커 위아래 잘림 · 크기와 간격을 칸에 맞춤 · 아래 표지와 겹치지 않게 위로 */
     .mono{top:46%;gap:clamp(8px,1.2vw,14px)}
@@ -993,7 +994,7 @@
               <span class="visual__mark" aria-hidden="true"><img class="visual__ci" src="img/ci/ci_light.svg" alt="" width="293" height="127"></span>
             </div>
             <!-- 12-17 13:3x 소민님 「왼쪽 이름 하단에 이미지 넣어. 마우스 우측 누르면 저장 될 수 있게. 그림 너무 크지 않게」 · 본인 프로필 사진(소민님이 직접 지정) -->
-            <img class="people__photo" src="img/photo/leesomin_profile.jpg" alt="이소민 소장 프로필 사진" width="600" height="696" loading="lazy" decoding="async">
+            <img class="people__photo" src="img/photo/leesomin_profile.jpg" alt="이소민 소장 프로필 사진" width="883" height="1024" loading="lazy" decoding="async">
           </div>
 
           <article class="profile" data-rv>
